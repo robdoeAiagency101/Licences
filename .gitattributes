@@ -1,0 +1,3 @@
+* text=auto
+readme.md merge=union
+atmospheric_truth_telemetry.log filter=lfs diff=lfs merge=lfs -text
