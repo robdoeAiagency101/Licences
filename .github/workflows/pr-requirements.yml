@@ -1,10 +1,8 @@
 name: PR Requirements Check
 
 on:
-  pull_request:
+  pull_request_target:
     types: [opened, reopened, edited, synchronize]
-  issue_comment:
-    types: [created]
 
 jobs:
   check-requirements:
@@ -12,36 +10,14 @@ jobs:
     permissions:
       pull-requests: write
       issues: write
-    # Run on PR events OR when someone comments /check on a PR
-    if: |
-      github.event_name == 'pull_request' ||
-      (github.event_name == 'issue_comment' &&
-       github.event.issue.pull_request &&
-       startsWith(github.event.comment.body, '/check'))
 
     steps:
       - name: Check PR has linked issue with assignee
         uses: actions/github-script@v7
         with:
           script: |
-            let pr;
-            let prNumber;
-
-            // Handle both pull_request and issue_comment events
-            if (context.eventName === 'issue_comment') {
-              const { data: pullRequest } = await github.rest.pulls.get({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                pull_number: context.payload.issue.number,
-              });
-              pr = pullRequest;
-              prNumber = pullRequest.number;
-              console.log(`Triggered by /check comment on PR #${prNumber}`);
-            } else {
-              pr = context.payload.pull_request;
-              prNumber = pr.number;
-            }
-
+            const pr = context.payload.pull_request;
+            const prNumber = pr.number;
             const prBody = pr.body || '';
             const prTitle = pr.title || '';
 
