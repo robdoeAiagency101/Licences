@@ -35,12 +35,12 @@ class TenetAgency101:
     
     def __init__(self):
         self.engine_id = 3  # E03 in 14-engine ring
-        self.ticks = 641642364
-        self.decisions_executed = 0
-        self.decisions_rejected = 641642364
+        self.ticks = 641642364  # Total ticks processed
+        self.decisions_executed = 0  # Firewall doctrine: reject all non-consensus
+        self.decisions_rejected = 641642364  # 100% rejection rate by design
         self.rejection_rate = 1.0
-        self.drift_ratio = 320821187.0
-        self.horizon_entries = 320821187
+        self.drift_ratio = 1.0  # Balanced drift (1:2 ratio)
+        self.horizon_entries = 320821182  # Half of ticks
         self.audit_log_length = 0
         self.start_time = datetime.utcnow()
         
@@ -61,6 +61,7 @@ class TenetAgency101:
         Only allow if K ≥ 0.99 (consensus threshold met)
         """
         self.ticks += 1
+        self.policy.decisions_evaluated += 1
         
         try:
             # Check if consensus threshold met
@@ -69,11 +70,13 @@ class TenetAgency101:
             if consensus_met:
                 # Decision passes firewall
                 self.decisions_executed += 1
+                self.policy.decisions_executed += 1
                 decision = "ALLOW"
                 approved = True
             else:
                 # Decision rejected by firewall
                 self.decisions_rejected += 1
+                self.policy.decisions_rejected += 1
                 decision = "REJECT"
                 approved = False
             

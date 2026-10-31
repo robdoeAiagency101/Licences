@@ -15,6 +15,7 @@ import logging
 from typing import Dict, Any, Optional
 from datetime import datetime
 import httpx
+from tenacity import retry, stop_after_attempt, wait_exponential
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
@@ -22,6 +23,41 @@ import uvicorn
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+# ============================================================================
+# RESILIENT HTTP CLIENT WITH RETRY LOGIC
+# ============================================================================
+
+class ResilientHTTPClient:
+    """HTTP client with exponential backoff retry"""
+    
+    def __init__(self, timeout: float = 10.0, max_retries: int = 3):
+        self.timeout = timeout
+        self.max_retries = max_retries
+    
+    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=2, max=10))
+    async def get(self, url: str) -> httpx.Response:
+        """GET with retry"""
+        async with httpx.AsyncClient(timeout=self.timeout) as client:
+            try:
+                resp = await client.get(url)
+                resp.raise_for_status()
+                return resp
+            except httpx.HTTPError as e:
+                logger.error(f"HTTP GET failed: {url} - {e}")
+                raise
+    
+    @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, min=2, max=10))
+    async def post(self, url: str, json: Dict = None, params: Dict = None) -> httpx.Response:
+        """POST with retry"""
+        async with httpx.AsyncClient(timeout=self.timeout) as client:
+            try:
+                resp = await client.post(url, json=json, params=params)
+                resp.raise_for_status()
+                return resp
+            except httpx.HTTPError as e:
+                logger.error(f"HTTP POST failed: {url} - {e}")
+                raise
 
 # ============================================================================
 # API GATEWAY
@@ -36,6 +72,7 @@ class APIGateway:
         self.tenet_url = "http://tenetaiagency-101:8000"
         self.witness_url = "http://xyo-witness:8000"
         
+        self.http_client = ResilientHTTPClient(timeout=10.0, max_retries=3)
         self.start_time = datetime.utcnow()
         
         logger.info("API Gateway initialized (AiAgency101)")

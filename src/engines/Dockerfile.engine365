@@ -2,14 +2,12 @@
 # Architect: AiAgency101
 # Temporal Anchor & Tile Decomposition
 
-FROM python:3.11-slim
+FROM python:3.11-alpine
 
 WORKDIR /app
 
 # Install system dependencies
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    curl \
-    && rm -rf /var/lib/apt/lists/*
+RUN apk add --no-cache curl
 
 # Copy requirements
 COPY requirements.engine365.txt .
@@ -21,7 +19,7 @@ RUN pip install --no-cache-dir -r requirements.engine365.txt
 COPY src/engines/engine_365_days.py .
 
 # Create non-root user
-RUN useradd -m -u 1000 engine365 && chown -R engine365:engine365 /app
+RUN adduser -D -u 1000 engine365 && chown -R engine365:engine365 /app
 USER engine365
 
 # Health check
