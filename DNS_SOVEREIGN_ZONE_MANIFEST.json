@@ -1,8 +1,8 @@
 {
     "Entity":  "robdoe.Inc PTY TLD",
     "DoctrineCode":  "2600",
-    "TimestampEpoch":  "1793561962.26741",
-    "TimestampISO":  "2026-11-01T19:39:22.2674123+11:00",
+    "TimestampEpoch":  "1793562067.00067",
+    "TimestampISO":  "2026-11-01T19:41:07.0006658+11:00",
     "GatewayIP":  "34.68.218.70",
     "DnsMerkleRoot":  "b086d7f8d7c5861005f85f2003673e7e832534204f0a99459894474547bb4737",
     "Records":  [
