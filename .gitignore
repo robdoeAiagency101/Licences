@@ -1,4 +1,3 @@
-*.olean
-_target/
-lake-packages/
-.lake/
+node_modules/
+Licences/
+package-lock.json
