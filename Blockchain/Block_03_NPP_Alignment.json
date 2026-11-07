@@ -1,0 +1,25 @@
+﻿{
+    "Index":  3,
+    "Timestamp":  "2026-11-07 14:57:36 +11:00",
+    "DomainGateway":  "robdoe.org.au",
+    "PreviousHash":  "1b57f197051ff07b2eb8b9682066e3bdd6671f493c450878043c3408b5a7d45e",
+    "AssetPools":  {
+                       "ECHO_Pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                       "HYPE_Pool":  "10,600.0 HYPE (Active Yield)",
+                       "CHECK_Pool":  "753.0 CHECK (Attestation Check)",
+                       "GECKO_Pool":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                       "BTC_Pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                       "BNB_Pool":  "500.0 BNB (Liquid Reserve)"
+                   },
+    "DNS_Infrastructure":  {
+                               "BTC_Cname":  "anchor.ledger.robdoe.inc",
+                               "APRA_Gateway":  "instant.gsb.apra.gov.au.robdoe.inc",
+                               "Auth_TXT":  "invariant-base-key=932808725;drift=0%",
+                               "SPF_Record":  "v=spf1 include:npp.robdoe.inc-all"
+                           },
+    "InvariantBaseKey":  932808725,
+    "Drift":  "0%",
+    "HyperSealHash":  "0x7270e691ee7623d49aa60eabf4c6ab8d7331801bf",
+    "Status":  "NPP_INFRASTRUCTURE_ALIGNED_AND_SEALED",
+    "BlockHash":  "9593604406d2ac3cf3cdb7e91513448736bb439530d0e33f5f13b797ee154513"
+}

@@ -1,0 +1,10 @@
+﻿{
+    "Index":  2,
+    "Timestamp":  "2026-11-07 14:54:20 +11:00",
+    "DomainGateway":  "robdoe.org.au",
+    "PreviousHash":  "25a024a4d57f26ed5a08ce95756df5ccc9d7118865d837361cf380735150b50c",
+    "MerkleRootHash":  "12a755d36888ce7c83827a5bc1cff46339d10f40532cbfd7303905f850238616",
+    "LeafCount":  19,
+    "Status":  "MERKLE_ROOT_MATCHED_AND_SEALED",
+    "BlockHash":  "1b57f197051ff07b2eb8b9682066e3bdd6671f493c450878043c3408b5a7d45e"
+}
