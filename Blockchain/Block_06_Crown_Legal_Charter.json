@@ -1,0 +1,17 @@
+﻿{
+    "Index":  6,
+    "Timestamp":  "2026-11-07 15:04:32 +11:00",
+    "SovereignWitness":  "The Crown (royal.uk Legal Framework Alignment)",
+    "PrimaryDomain":  "robdoe.org.au",
+    "ExecutionEngine":  "aiagency101.xyo",
+    "PreviousHash":  "49e1347d229768097e697803637ad1c67062cbd82dd4d7565a160e2af417a287",
+    "GoverningStructure":  "52 Matriarchs Governance / 18 Field Operators / 2 Exec Nodes",
+    "StatutoryFramework":  {
+                               "LegalEntity":  "Company Limited by Guarantee Structure",
+                               "FinancialAudit":  "Multi-Pool Reserve Decoupling (APRA Gateway Verified)",
+                               "CharityStatus":  "ACNC \u0026 ATO Statutory Equivalence Standard"
+                           },
+    "OperationalDuty":  "Honest Stewardship, Immutable State Logging, and Fiduciary Integrity",
+    "Status":  "CROWN_CHARTER_BOUND_AND_EXECUTED",
+    "BlockHash":  "b84e90e4c303dafeff539e9a1962c59bd10cbc2752618919a4935812e476d11b"
+}
