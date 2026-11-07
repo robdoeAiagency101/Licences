@@ -1,0 +1,21 @@
+﻿{
+    "Index":  7,
+    "Timestamp":  "2026-11-07 15:06:18 +11:00",
+    "PrimaryDomain":  "robdoe.org.au",
+    "BackendEngine":  "aiagency101.xyo",
+    "PreviousHash":  "b84e90e4c303dafeff539e9a1962c59bd10cbc2752618919a4935812e476d11b",
+    "WitnessProtocol":  "Commonwealth Realm State PING Attestation",
+    "TargetRealms":  {
+                         "United Kingdom":  "ACK_VERIFIED (royal.uk)",
+                         "Australia":  "ACK_VERIFIED (pm.gov.au)",
+                         "Canada":  "TIMEOUT_OR_BLOCKED (canada.ca)",
+                         "New Zealand":  "TIMEOUT_OR_BLOCKED (govt.nz)",
+                         "Papua New Guinea":  "TIMEOUT_OR_BLOCKED (png.gov.pg)",
+                         "Jamaica":  "TIMEOUT_OR_BLOCKED (gov.jm)",
+                         "Solomon Islands":  "TIMEOUT_OR_BLOCKED (gov.sb)",
+                         "Belize":  "TIMEOUT_OR_BLOCKED (belize.gov.bz)",
+                         "Bahamas":  "TIMEOUT_OR_BLOCKED (bahamas.gov.bs)"
+                     },
+    "Status":  "COMMONWEALTH_WITNESS_PING_LOCKED",
+    "BlockHash":  "f0b6b8576a1583e897882173bfb31467e94bcb1f93e5da9b3c6a251a6141211c"
+}
