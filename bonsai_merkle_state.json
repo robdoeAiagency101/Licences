@@ -1,7 +1,0 @@
-{
-    "invariant": 932808725,
-    "architecture": "pure_in_memory_git_dag",
-    "storage_policy": "never_delete_only_absorb",
-    "status": "disk_contention_bypassed",
-    "timestamp": "2026-11-08 17:21:02"
-}
