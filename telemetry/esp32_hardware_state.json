@@ -1,0 +1,7 @@
+{
+    "node_id":  "robdoe-win-powershell51",
+    "protocol":  "esp32",
+    "entropy_source":  "serial_telemetry_bridge",
+    "status":  "active_telemetry",
+    "hardware_timestamp":  "1794291679"
+}

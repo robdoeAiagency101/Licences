@@ -1,0 +1,13 @@
+﻿{
+    "EntityName":  "Robdoe PtyTld (Charity Division)",
+    "Namespace":  "robdoe-inc-charity.com.au",
+    "RegistrationStatus":  "SOVEREIGN_PROFESSIONAL_REGISTERED",
+    "PrimaryAsset":  "1QUINT Equity Reserve",
+    "TargetIP":  "34.68.218.70",
+    "OperationMode":  "Autonomous 1-of-1 Direct Execution",
+    "InvariantKey":  "932808725",
+    "Coherence":  1,
+    "Drift":  "0%",
+    "Timestamp":  "2026-11-10 03:29:14",
+    "RecordCount":  1
+}

@@ -1,0 +1,39 @@
+﻿{
+    "CorporateGovernance":  {
+                                "HostIPBinding":  "34.68.218.70",
+                                "RegisteredDomain":  "robdoe-inc-charity.com.au",
+                                "GovernanceStandard":  "Corporations Act 2001 (Cth) \u0026 ACNC Act 2012 (Cth)",
+                                "StatutoryStatus":  "ABSOLUTE_GOVERNANCE_PHASE_LOCKED",
+                                "OperatingDivision":  "Charity Division (PTY TLD Manifold)",
+                                "EntityName":  "Robdoe Pty Ltd",
+                                "RegulatoryBodies":  [
+                                                         "ASIC",
+                                                         "ACNC"
+                                                     ],
+                                "Jurisdiction":  "New South Wales, Australia"
+                            },
+    "MandatoryCharityCharters":  {
+                                     "IndigenousSupport":  "Frictionless Indigenous Community Support, Aid Routing, \u0026 Land Sovereign Respect",
+                                     "SovereignVoice":  "Women\u0027s Uncompromised Sovereign Voice \u0026 Community Representation Exclusively",
+                                     "EconomicParity":  "Absolute Equal Women\u0027s Pay \u0026 Economic Parity Enforcement Across All Sectors"
+                                 },
+    "CryptographicVerification":  {
+                                      "MerkleDagRoot":  "0x01ccaa9949acc93b1a391eccf1a38cf75786737e0514ee569f1e8cbb93608d1e",
+                                      "MathematicalFormula":  "z == z^2 + C",
+                                      "QuartzKeyfobToken":  {
+                                                                "Hex":  "000000005D6B4D8E",
+                                                                "Binary":  "01011101011010110100110110001110",
+                                                                "Epoch":  1794295195
+                                                            },
+                                      "InvariantBaseKey":  932808725,
+                                      "ExecutionRuntime":  "Pure Byzantine BFT (Zero EVM Simulation)",
+                                      "DriftMetric":  "0.00% (Strict Mathematical Equilibrium)",
+                                      "BftConsensusSeal":  "0x878d40ee9ff46309d8e19bc8612036f105cf5cd38a0bd6fec77652c233fe3347"
+                                  },
+    "AssetAndWitnessRegistry":  {
+                                    "ActiveLatticePools":  "72/72 Byzantine Secured",
+                                    "ExternalWitnesses":  "Decoupled, Immutable, and Real-Time Audited",
+                                    "PrimaryReserve":  "1QUINT Equity Backed"
+                                },
+    "Timestamp":  "2026-11-10 07:19:55"
+}

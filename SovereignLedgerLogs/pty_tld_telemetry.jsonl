@@ -1,0 +1,10 @@
+﻿{"Timestamp":"2026-11-10 07:21:14","Cycle":"1/10","ActiveNode":"NAMESPACE_RESOLVER","CPU":"8%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:16","Cycle":"2/10","ActiveNode":"COMMUNITY_AID_DAG","CPU":"6%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:19","Cycle":"3/10","ActiveNode":"INFRA_SUPPORT_NODE","CPU":"7%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:21","Cycle":"4/10","ActiveNode":"ROBDOE_PTY_TLD_VAULT","CPU":"8%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:23","Cycle":"5/10","ActiveNode":"NAMESPACE_RESOLVER","CPU":"1%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:25","Cycle":"6/10","ActiveNode":"COMMUNITY_AID_DAG","CPU":"5%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:28","Cycle":"7/10","ActiveNode":"INFRA_SUPPORT_NODE","CPU":"13%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:30","Cycle":"8/10","ActiveNode":"MERKLE_ROOT_LATTICE","CPU":"32%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:32","Cycle":"9/10","ActiveNode":"ROBDOE_PTY_TLD_VAULT","CPU":"10%","RAM":"51.6%","Status":"SECURE"}
+{"Timestamp":"2026-11-10 07:21:34","Cycle":"10/10","ActiveNode":"NAMESPACE_RESOLVER","CPU":"9%","RAM":"51.6%","Status":"SECURE"}
