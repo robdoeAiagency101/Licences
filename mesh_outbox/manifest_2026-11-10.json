@@ -1,11 +1,11 @@
 {
-    "timestamp":  "2026-11-10T06:27:56Z",
+    "timestamp":  "2026-11-10T06:28:58Z",
     "domain_primary":  "robdoe.com",
     "domain_secondary":  "roberdoe.pw",
     "merkle_root_sha256":  "db11cfe6b46af20a5d56133ddd0eb121df5e985ab4516a52efca6c9a56624c46",
     "merkle_root_sha512":  "1531ceee7db3e304f340f3f6697fa5df620e13976ea0487791ddab21e04902484a7b1d324f7b65925f0c493aa6661ce9035e57666851797d10e45aa91911fae3",
     "esp32_telemetry_hash":  "1dde3afc9630b8c79b23bb35edbfa52b4b0cd152bcdc0ddcf4f9730ea3be77d7",
-    "log_checksum":  "feb069d2a3e111b5a5ca4edf70d2737b8b5ef1643e4548a4c9fbdbeb4052dc6a",
+    "log_checksum":  "966c56c1e1573dad5cbbb97ae10988cad2d5823c5b06300eff2e0f073e58d5cf",
     "state_delta":  "STABLE (No root drift)",
     "signature_path":  "C:\\Users\\Admin\\.sovereign_state\\morning_merkle_root.sig"
 }
