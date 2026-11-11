@@ -1,14 +1,7 @@
 ﻿{
-    "ChannelState":  "ACTIVE_BRIDGE",
-    "Protocol":  "PowerShell 5.1 Native Direct Pipe",
-    "InvariantKey":  932808725,
-    "Coherence":  1,
-    "Drift":  "0%",
-    "ConnectedNodes":  [
-                           "Local_Vault",
-                           "robdoe-inc-charity.com.au",
-                           "1QUINT_Reserve",
-                           "Omni_Witness_Array"
-                       ],
-    "Timestamp":  "2026-11-10 03:14:04"
+    "SourceManifold":  "C:\\ESHAY",
+    "TargetWorkspace":  "C:\\robdoe-Inc-Charity",
+    "Domain":  "robdoe.com",
+    "Status":  "Phase-Locked \u0026 Bridged",
+    "Timestamp":  "2026-11-11T16:54:57Z"
 }
