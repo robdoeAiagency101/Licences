@@ -1,0 +1,2 @@
+{"Sequence":0,"Port":"COM6","RawData":"ACK_BUS_IDLE_READY","Timestamp":"2026-11-11T20:03:17Z"}
+{"Sequence":1,"Port":"COM6","Payload":"ACK_ESP32_HANDSHAKE_VERIFIED","Timestamp":"2026-11-11T20:04:27Z"}

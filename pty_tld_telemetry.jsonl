@@ -1,0 +1,10 @@
+{
+    "Operator":  "Eric Hadfield",
+    "Entity":  "ROBDOE PTY TLD",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "ArtifactCount":  63,
+    "MerkleRoot":  "52C707962E2921B2E9D324693F67CFBF282492A28569E70DE87B1821EBBD13E6",
+    "ExpectedSeal":  "b91f3424131718d4eb725fa54f4512f904a159e387a390e431c21a51c0829966",
+    "ComplianceDrift":  "0% Drift",
+    "Timestamp":  "2026-11-11T20:02:23Z"
+}

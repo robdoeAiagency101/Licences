@@ -1,67 +1,12 @@
 ﻿{
-    "RootDirectory":  "C:\\robdoe-Inc-Charity",
-    "Timestamp":  "2026-11-09 14:54:44",
-    "TotalFiles":  10,
-    "Manifests":  [
-                      {
-                          "FileName":  ".unit_darkmatter_hash",
-                          "LengthBytes":  67,
-                          "LastWriteTime":  "2026-11-08 14:30:34",
-                          "SHA256Short":  "842D06E170D04115..."
-                      },
-                      {
-                          "FileName":  "72_Node_Manifest.csv",
-                          "LengthBytes":  4345,
-                          "LastWriteTime":  "2026-11-07 14:55:03",
-                          "SHA256Short":  "C77F1CE8F50E0B5A..."
-                      },
-                      {
-                          "FileName":  "AgencyManifest_Seal.json",
-                          "LengthBytes":  1808,
-                          "LastWriteTime":  "2026-11-07 22:34:58",
-                          "SHA256Short":  "F658DE27C2732C54..."
-                      },
-                      {
-                          "FileName":  "chain_ledger.jsonl",
-                          "LengthBytes":  133,
-                          "LastWriteTime":  "2026-11-07 22:34:58",
-                          "SHA256Short":  "FB1EE2230C5708B6..."
-                      },
-                      {
-                          "FileName":  "fractal_merkle_seal.log",
-                          "LengthBytes":  1442,
-                          "LastWriteTime":  "2026-11-07 21:17:50",
-                          "SHA256Short":  "B45F7FB3CF66C677..."
-                      },
-                      {
-                          "FileName":  "MerkleManifest_Seal.json",
-                          "LengthBytes":  1402,
-                          "LastWriteTime":  "2026-11-07 22:37:03",
-                          "SHA256Short":  "BE02606F46F514CF..."
-                      },
-                      {
-                          "FileName":  "merkle_chain_ledger.jsonl",
-                          "LengthBytes":  142,
-                          "LastWriteTime":  "2026-11-07 22:37:03",
-                          "SHA256Short":  "719FB3C699DA610B..."
-                      },
-                      {
-                          "FileName":  "SovereignDarkMatterUnitManifest.json",
-                          "LengthBytes":  486602,
-                          "LastWriteTime":  "2026-11-08 14:30:35",
-                          "SHA256Short":  "690D062DC03D36FB..."
-                      },
-                      {
-                          "FileName":  "sovereign_engine.py",
-                          "LengthBytes":  0,
-                          "LastWriteTime":  "2026-11-08 16:10:29",
-                          "SHA256Short":  "E3B0C44298FC1C14..."
-                      },
-                      {
-                          "FileName":  "state_audit.log",
-                          "LengthBytes":  1703,
-                          "LastWriteTime":  "2026-11-07 17:30:44",
-                          "SHA256Short":  "68EB097EA976D8C9..."
-                      }
-                  ]
+    "Entity":  "Robdoe Pty Tld",
+    "Workspace_Root":  "C:\\robdoe-Inc-Charity",
+    "Timestamp":  "2026-11-11T21:18:00Z",
+    "Total_Tracked_Files":  71,
+    "Master_Merkle_Hash":  "0xb0869566eccfc80c2311c838841ce74dfe008ac82333f617fcc936582197ba4e",
+    "ICANN_Shadow_DAG_Anchor":  "0x26e44bac4294f223205b8dd1824d7c9f6dded7726ae885697fbefec1c6168aba",
+    "Liquidity_Horizon_USD":  943500000,
+    "Engine_Version":  "PowerShell 5.1 Master v16.0.0",
+    "Drift_Ratio":  "0%",
+    "Status":  "UNIFIED_SOVEREIGNTY_LOCKED"
 }

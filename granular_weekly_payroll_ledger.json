@@ -1,0 +1,30 @@
+﻿{
+    "Entity":  "Robdoe Pty Tld",
+    "Timestamp":  "2026-11-11T20:25:29Z",
+    "Horizon_Years":  72,
+    "Total_Weeks":  3744,
+    "Total_Participants":  72,
+    "Weekly_Per_Person":  67.307692307692307692307692308,
+    "Grand_Total_Pool":  18144000,
+    "Tiers":  {
+                  "Women_Tier":  {
+                                     "Lifetime_Total":  13104000,
+                                     "Weekly_Pool":  3500,
+                                     "Annual_Pool":  182000,
+                                     "Count":  52
+                                 },
+                  "Shareholders_Tier":  {
+                                            "Lifetime_Total":  3024000,
+                                            "Weekly_Pool":  807.6923076923076923076923077,
+                                            "Annual_Pool":  42000,
+                                            "Count":  12
+                                        },
+                  "Domain_Roles_Tier":  {
+                                            "Lifetime_Total":  2016000,
+                                            "Weekly_Pool":  538.46153846153846153846153846,
+                                            "Annual_Pool":  28000,
+                                            "Count":  8
+                                        }
+              },
+    "Status":  "LOCKED_GRANULAR_ZERO_DRIFT"
+}
