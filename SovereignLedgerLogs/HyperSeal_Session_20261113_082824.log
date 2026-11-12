@@ -3660,3 +3660,71 @@ Write-Host "========================================================" -Foregroun
 [*] Staging all workspace files and sovereign logs...
 
 [*] Committing changes with sovereign seal...
+[main 1114545] SOVEREIGN_NEXUS_AUTO_SYNC: State anchored at 2026-11-13 08:59:34 [0% Drift]
+ 38 files changed, 3199 insertions(+), 476 deletions(-)
+ create mode 100644 EntityManifests/ACNC_Compliance/charity_governance_manifest.json
+ create mode 100644 EntityManifests/NPP_Compliance/NPP_Infrastructure_Seal_Manifest.json
+ create mode 100644 EntityManifests/README.md
+ create mode 100644 EntityManifests/dockerhub_bio.txt
+ create mode 100644 EntityManifests/entity_profile.json
+ create mode 100644 Exports/Public_Portals/index.html
+ create mode 100644 Exports/master_charity_report_20261113_072809.json
+ create mode 100644 Exports/master_state_20261113_072929.json
+ create mode 100644 Matrix-Ledger/MATRIX_JURY_LOGS.json
+ create mode 100644 Run-Ascension.ps1
+ create mode 100644 Run-CharityTrinity.ps1
+ create mode 100644 Run-MasterController.ps1
+ create mode 100644 Run-RegionalMeshAgent.ps1
+ create mode 100644 SovereignLedgerLogs/HyperSeal_Session_20261113_082824.log
+ create mode 100644 SovereignLedgerLogs/HyperSeal_Session_20261113_082911.log
+ create mode 100644 SovereignLedgerLogs/HyperSeal_Session_20261113_083021.log
+ create mode 100644 SovereignLedgerLogs/HyperSeal_Session_20261113_083114.log
+ create mode 100644 SovereignLedgerLogs/HyperSeal_Session_20261113_083143.log
+ create mode 100644 SovereignLedgerLogs/chain_ledger.jsonl
+ create mode 100644 SovereignLedgerLogs/charity_wealth_tangle.jsonl
+ create mode 100644 SovereignLedgerLogs/scan_report_20261113_072536.json
+ create mode 100644 Verify-SovereignState.ps1
+ create mode 100644 Verify-SovereignVault.ps1
+ create mode 100644 __pycache__/consensus.cpython-314.pyc
+ create mode 100644 chain_ledger.jsonl.bak
+ create mode 100644 com6_hardware_audit_20261113_064942.json
+ create mode 100644 evm_witness_ecosystem_ledger.jsonl
+ create mode 100644 lattice/docker_blockchain.jsonl
+ create mode 100644 robdoe_cockpit.js
+ create mode 100644 vault_audit_attestation.jsonl
+[SUCCESS] Commit created successfully.
+[*] Pushing state to remote repository...
+========================================================
+ STATUS : SOVEREIGN GIT SYNC PUSH COMPLETE
+========================================================
+PS C:\robdoe-Inc-Charity> # 1. Stage and commit any loose/untracked work so nothing is left out
+git add -A
+if (git status --porcelain) {
+    git commit -m "Snapshot: Final local state alignment"
+}
+
+# 2. Walk every commit from root to HEAD and tag it with its exact Merkle Tree hash
+$index = 1
+$commits = git log --reverse --format="%H|%T|%s"
+
+foreach ($line in $commits) {
+    $parts = $line -split '\|', 3
+    $commitHash = $parts[0]
+    $treeHash   = $parts[1]
+    $subject    = $parts[2]
+    
+    $tagName = ("seq-{0:D3}-root-{1}" -f $index, $treeHash)
+    
+    # Create annotated tag pointing to the exact commit (-f updates if already exists)
+    git tag -a -f $tagName $commitHash -m "Seq: $index | TreeRoot: $treeHash | Commit: $commitHash | Msg: $subject"
+    $index++
+}
+
+# 3. Also write the current live index tree hash and verify the final HEAD state
+$liveRoot = (git write-tree).Trim()
+Write-Host "`nAll $($index - 1) commits tagged and aligned." -ForegroundColor Green
+Write-Host "Current Live Index Root Hash: $liveRoot" -ForegroundColor Cyan
+
+# 4. Print out the aligned tag-to-commit ledger
+git tag -n1
+
