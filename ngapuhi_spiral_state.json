@@ -1,0 +1,675 @@
+﻿{
+    "Equation":  "z = z^2 + em^2",
+    "Consensus":  "72-pool Ngāpuhi Spiral Matrix",
+    "EmConstant":  0.42,
+    "TotalBounded":  111,
+    "TimestampUtc":  "2026-11-05T19:36:10.8022416Z",
+    "Points":  [
+                   {
+                       "X":  -0.8333,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.8333,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.8333,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.8333,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.6667,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.5,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.3333,
+                       "Y":  1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  -0.1667,
+                       "Y":  1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.1667,
+                       "Y":  1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.3333,
+                       "Y":  1,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  -0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.5,
+                       "Y":  0.8333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  -0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  -0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  0,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  0.5,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.6667,
+                       "Y":  0.6667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.8333,
+                       "Y":  -0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.8333,
+                       "Y":  -0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.8333,
+                       "Y":  0.1667,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   },
+                   {
+                       "X":  0.8333,
+                       "Y":  0.3333,
+                       "Status":  "Bounded",
+                       "Iters":  72
+                   }
+               ]
+}

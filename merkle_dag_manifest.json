@@ -1,0 +1,1555 @@
+﻿{
+    "Name":  "awesomerobdoe-green-software.robdoe",
+    "Type":  "Directory",
+    "Path":  "C:\\awesomerobdoe-green-software.robdoe",
+    "Size":  4342567,
+    "Hash":  "3bd9e87d76fa4d33b2e2abd97b2bfb9995214acdf3097a999730aee7d028b2db",
+    "Children":  [
+                     {
+                         "Name":  ".github",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\.github",
+                         "Size":  1939,
+                         "Hash":  "2231da88546303d8a7765fa1247199c75e16d0b922c069251c59ea127d044beb",
+                         "Children":  [
+                                          {
+                                              "Name":  "workflows",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\.github\\workflows",
+                                              "Size":  1939,
+                                              "Hash":  "b5dec47ff84a7c4656336c4ec3ecbde38c764bf19d2b16280422448b547ed459",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "astro-sync-deploy.yml",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\.github\\workflows\\astro-sync-deploy.yml",
+                                                                   "Size":  1939,
+                                                                   "Hash":  "eaa020e0f60b25b784267fb4104fa95888e0e173572640ae16cc8e5d0a72a0fc",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "awesomerobdoe-green-software.robdoe",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe",
+                         "Size":  1715263,
+                         "Hash":  "7a5aa9400b329808f967d985bf6bc25c7c62fe1f1ba19e0c62dd85cdffafbfce",
+                         "Children":  [
+                                          {
+                                              "Name":  ".github",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\.github",
+                                              "Size":  1939,
+                                              "Hash":  "bf888f75e86c533341d2b5afaa6b0e078fe44927ee67215b26b7c0a7d0e7bfc8",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "workflows",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\.github\\workflows",
+                                                                   "Size":  1939,
+                                                                   "Hash":  "88e098031dd19b3e39601781afc9425e2521efef810c191bb2418897361a9fc5",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "astro-sync-deploy.yml",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\.github\\workflows\\astro-sync-deploy.yml",
+                                                                                        "Size":  1939,
+                                                                                        "Hash":  "59cd01fa814eb66db92ebab6c6904fb8d19371a9a4247064eac29c09f518f917",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "manifests",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\manifests",
+                                              "Size":  1571,
+                                              "Hash":  "9483e2dabc3365a7599863abcdd702e35acefff6350ff22ca3f823d81935b50b",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "global_deed_matrix.json",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\manifests\\global_deed_matrix.json",
+                                                                   "Size":  578,
+                                                                   "Hash":  "5837ee51260385110c8ed08d91a9ccda5592ab1ba33060ba971f2abfd12e4131",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "topology_map.json",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\manifests\\topology_map.json",
+                                                                   "Size":  993,
+                                                                   "Hash":  "6670be4f236160d7808db86c59892398962596c63f2152b8b1482e68cce20466",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "public",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public",
+                                              "Size":  1276223,
+                                              "Hash":  "166d9a0f961fe29ac8ca2a303879d09080d461a63402605d5489e0c38dd35963",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "fonts",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\fonts",
+                                                                   "Size":  46572,
+                                                                   "Hash":  "7d71e085f7b6aa85e15de9ee018f5205988243af862db45be6a9ea8a18fe4d9a",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "atkinson-bold.woff",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\fonts\\atkinson-bold.woff",
+                                                                                        "Size":  23780,
+                                                                                        "Hash":  "328c2059509d55e836076bf35568ac322d8fa9213205fcf2f562012e4d265272",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "atkinson-regular.woff",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\fonts\\atkinson-regular.woff",
+                                                                                        "Size":  22792,
+                                                                                        "Hash":  "0b412b14d54d5fdb8a4a7ce5e9e662859ef862ad63b5fbdce7778c4222a07f3e",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  ".nojekyll",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\.nojekyll",
+                                                                   "Size":  2,
+                                                                   "Hash":  "a181c5b44ba6efd19124e34c44022588704ab0b2b01a0aa8ff0af6f53ea8cd3f",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "AGS_Logo.svg",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\AGS_Logo.svg",
+                                                                   "Size":  112743,
+                                                                   "Hash":  "4c891918184802b0953d572a6cdeca6afec65fdd93a997dfefe77e313e43afb5",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "AGS_Logo_old.svg",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\AGS_Logo_old.svg",
+                                                                   "Size":  28928,
+                                                                   "Hash":  "ae9054a28a984e2b55e3991a657e7744ac4aafadd9ffaae02206dd31cf8bf23b",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "aws-logo-placeholder.png",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\aws-logo-placeholder.png",
+                                                                   "Size":  17053,
+                                                                   "Hash":  "d09197835c10bc82603be72ee33c8362a01ea14f95330ccdf3f6bae3f7b0b4d5",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "CNAME",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\CNAME",
+                                                                   "Size":  34,
+                                                                   "Hash":  "c85c485b0f11a5d2fb2cd327d54514d5f099ac0ca76498b54a76cb36780679c3",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "contribute-icon.png",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\contribute-icon.png",
+                                                                   "Size":  393919,
+                                                                   "Hash":  "f8f9a572cd675fd4caa4e8cb19117745bcd834c8584e9d20f6cbe553074cf91d",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "favicon.svg",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\favicon.svg",
+                                                                   "Size":  1902,
+                                                                   "Hash":  "30e5c5d47c6966fd34116c1c8a2242adfe3cda363800ebade9781a96f594f9a1",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "favicon_old.svg",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\favicon_old.svg",
+                                                                   "Size":  758,
+                                                                   "Hash":  "da87bc2238d958eeac87ae8f988997019cd5b528a58d140f836228e73d0b570a",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "logo.png",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\logo.png",
+                                                                   "Size":  105785,
+                                                                   "Hash":  "74874e22b238091169cdb2d97d75096ba09953480aa481a742b26050a3bdd145",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "placeholder.png",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\placeholder.png",
+                                                                   "Size":  2770,
+                                                                   "Hash":  "9b89d29250fe2c2663740cf209d48277862189b6817b9c552dd570aee3a6e300",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "search-icon.png",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\public\\search-icon.png",
+                                                                   "Size":  565757,
+                                                                   "Hash":  "f58969d1c583dc46e3776fea3f7ec2050d79e115d0892620777bb0550268798f",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "src",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src",
+                                              "Size":  103914,
+                                              "Hash":  "a209ca35f3afd76ab57d0a386c67b2595949f01a1c15949abf9edbe58864203b",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "assets",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\assets",
+                                                                   "Size":  46572,
+                                                                   "Hash":  "99e0668a716a14096a93c8761cc5a481fe8aaf20c352ec46c6f60191f29266e0",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "fonts",
+                                                                                        "Type":  "Directory",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts",
+                                                                                        "Size":  46572,
+                                                                                        "Hash":  "200af1c19a96c9615d82b0521eb60c85008fdb81280f5fa789fac1ff8127d11e",
+                                                                                        "Children":  [
+                                                                                                         {
+                                                                                                             "Name":  "atkinson-bold.woff",
+                                                                                                             "Type":  "File",
+                                                                                                             "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts\\atkinson-bold.woff",
+                                                                                                             "Size":  23780,
+                                                                                                             "Hash":  "78919dc8211c32d046bf3e57c0039fad04a5983e925bf557540791a1564e0cf3",
+                                                                                                             "Children":  null
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "Name":  "atkinson-regular.woff",
+                                                                                                             "Type":  "File",
+                                                                                                             "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts\\atkinson-regular.woff",
+                                                                                                             "Size":  22792,
+                                                                                                             "Hash":  "e93accf45daf495df604ca9d1749f50c511c762103debee7355e856da1577e88",
+                                                                                                             "Children":  null
+                                                                                                         }
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "components",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components",
+                                                                   "Size":  16103,
+                                                                   "Hash":  "2a503859cbc2f2faf92138de61840d2efdfa6c9dc15e559c97f40e3694d80256",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "ui",
+                                                                                        "Type":  "Directory",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\ui",
+                                                                                        "Size":  2052,
+                                                                                        "Hash":  "931ad7b456b00c02af06678580cca427e67972c809253605120b5e225b357f36",
+                                                                                        "Children":  [
+                                                                                                         {
+                                                                                                             "Name":  "accordion.tsx",
+                                                                                                             "Type":  "File",
+                                                                                                             "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\ui\\accordion.tsx",
+                                                                                                             "Size":  2052,
+                                                                                                             "Hash":  "f60c44434ec28c93986e3f9df5cfd12d2485bc6a8a316f2f898c7413dc7a0251",
+                                                                                                             "Children":  null
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "BaseHead.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\BaseHead.astro",
+                                                                                        "Size":  1751,
+                                                                                        "Hash":  "bd4d6c4c05bf84c17e8e950261f646c5f47f0fe2f6805fdd6d57f219115d0c46",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "DirectoryPage.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\DirectoryPage.astro",
+                                                                                        "Size":  957,
+                                                                                        "Hash":  "5b32a3a8795f5d4363d23623671c4cfb9d2a3836583d928e09c54613e4c3943c",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "Dropdown.tsx",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\Dropdown.tsx",
+                                                                                        "Size":  1260,
+                                                                                        "Hash":  "750bfa926e69f7b592ca377833139662664c9830e6fa264d07c2741118988c73",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "Filters.tsx",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\Filters.tsx",
+                                                                                        "Size":  3135,
+                                                                                        "Hash":  "7fcc8519a3455fd84e87c1810482495f1b64523633cb1e8834ab01f52755d2ac",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "Footer.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\Footer.astro",
+                                                                                        "Size":  3900,
+                                                                                        "Hash":  "d142197896b4ceb6d1313900b0d73d5fd7c559ecd65f4f5d559ed9c0f8927f28",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "FormattedDate.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\FormattedDate.astro",
+                                                                                        "Size":  433,
+                                                                                        "Hash":  "2acff0361d16bf763842a2ec2a9138b96faf3a9868f14bd43d843eafc5a85fe9",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "Header.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\Header.astro",
+                                                                                        "Size":  2061,
+                                                                                        "Hash":  "e4b991deba1163dd0e11e5d41984ad1c7a51d7db09b631bff5cfd58f41a1d996",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "HeaderLink.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\components\\HeaderLink.astro",
+                                                                                        "Size":  554,
+                                                                                        "Hash":  "67bf2d6398f80bfc7b6cacae07bcbcb2d6a514714fbc495874006a36a31e7c1f",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "lib",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\lib",
+                                                                   "Size":  654,
+                                                                   "Hash":  "2dbd0845ea96f8a1e5979ed953ae4f3f6d47a9891ba7f89a58c51634dda16202",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "paths.ts",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\lib\\paths.ts",
+                                                                                        "Size":  477,
+                                                                                        "Hash":  "678f14ccbd5828ede6746f48432121650a7983fd61cacb64bc2409e01d2382e8",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "utils.ts",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\lib\\utils.ts",
+                                                                                        "Size":  177,
+                                                                                        "Hash":  "09ae0f4874c356e6980313c7f383f1a726dd73f0a03aeffdbdbeb845b69a0a85",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "pages",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages",
+                                                                   "Size":  7248,
+                                                                   "Hash":  "74b154fb25053411a3254c4a9193de088ee094f86009eebd3112cd9ff5edb780",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "blog",
+                                                                                        "Type":  "Directory",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\blog",
+                                                                                        "Size":  2002,
+                                                                                        "Hash":  "1e962c0cc396c0993fdb28e7bbb00ad07930d552e42ed4ea8ba93ddf40e72f60",
+                                                                                        "Children":  [
+                                                                                                         {
+                                                                                                             "Name":  "index.astro",
+                                                                                                             "Type":  "File",
+                                                                                                             "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\blog\\index.astro",
+                                                                                                             "Size":  2002,
+                                                                                                             "Hash":  "3a17f3b6d325a3dfd230bf9ac34db0357389f10b861c0d0aa54e5f1f9261665a",
+                                                                                                             "Children":  null
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "directory",
+                                                                                        "Type":  "Directory",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\directory",
+                                                                                        "Size":  2004,
+                                                                                        "Hash":  "8fade4d1dc9239ce54d4a7a7eafd20dc87da36c37fa929201515cf8cd4b66458",
+                                                                                        "Children":  [
+                                                                                                         {
+                                                                                                             "Name":  "index.astro",
+                                                                                                             "Type":  "File",
+                                                                                                             "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\directory\\index.astro",
+                                                                                                             "Size":  2004,
+                                                                                                             "Hash":  "fac7af9323254e9ff66f2b8fb46caf1bc3ca6a7e5e6a458ab50d02734ea28c51",
+                                                                                                             "Children":  null
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "contribute.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\contribute.astro",
+                                                                                        "Size":  1253,
+                                                                                        "Hash":  "32d7b61d8828c22e212dc683231b2afbc55abb4b35e506dba14a2ebfeb22bc8e",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "index.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\pages\\index.astro",
+                                                                                        "Size":  1989,
+                                                                                        "Hash":  "ccc27abe88259ff2f34dd0d2286b8e2c47a39b85cbd32f3ffd0c8a1add78f237",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "styles",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\styles",
+                                                                   "Size":  5309,
+                                                                   "Hash":  "6655eb4aed76a6d8abf57f524218a5b5adf2439e7ef9fa1f05d1fde6e493e4ef",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "global.css",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\styles\\global.css",
+                                                                                        "Size":  5309,
+                                                                                        "Hash":  "4d005312581c52796d933918c36ab54a75d98ea4516d5db3960fd34783c3b43d",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "consts.ts",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\consts.ts",
+                                                                   "Size":  306,
+                                                                   "Hash":  "4620a8ccbe13c01733ec5ddf630994280cb4f21861067e27ef31028468a0d620",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "elemental_matrix_profile.json",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\elemental_matrix_profile.json",
+                                                                   "Size":  939,
+                                                                   "Hash":  "9d58bf5ec0d721bfdf6a49987a89ae0a9a5908f8485faae4871185ff29ec303c",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "env.d.ts",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\env.d.ts",
+                                                                   "Size":  85,
+                                                                   "Hash":  "5e3e4564c748947fa9c503ee0cc43450a940190c87152da57760096534ee84c3",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "kinetic_recycler.py",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\kinetic_recycler.py",
+                                                                   "Size":  1978,
+                                                                   "Hash":  "fbfc26981234060322bc9c9db9262cde67d27805871621185fb9bf5f47cf3ac2",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "Layout.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\Layout.astro",
+                                                                   "Size":  242,
+                                                                   "Hash":  "f94e5a14b8dcc11acf4fc19968e0be3d301ab750e28cbde5699b315eaa59d8ef",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "NotionSearch.tsx",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\NotionSearch.tsx",
+                                                                   "Size":  10916,
+                                                                   "Hash":  "9b1c9f69cbe524ac898ea34471951210d2681ab826065f36179b664e311d30db",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "notionToAlgolia.js",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\notionToAlgolia.js",
+                                                                   "Size":  9053,
+                                                                   "Hash":  "03cfbcff6ecd3df2bbeecd8ed03b5250530d34a41d1c7ba631043f5914f372e3",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "swarm_grid_engine.py",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\swarm_grid_engine.py",
+                                                                   "Size":  3029,
+                                                                   "Hash":  "bfe89f6faf379b79bb4a7468f06b3c7035ea6e3ef34a6689d352252ea4d6b8f0",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "sync_engine.py",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\src\\sync_engine.py",
+                                                                   "Size":  1480,
+                                                                   "Hash":  "bb3a615970ee59f901512f8b7f3611a285a7b39cc324df4fb81f4176a3a81a22",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  ".gitattributes",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\.gitattributes",
+                                              "Size":  36,
+                                              "Hash":  "ebf7fa4cd24c484e89d37284706185ea3f188e0197582ccbf9a8ac167cc5d319",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  ".gitignore",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\.gitignore",
+                                              "Size":  586,
+                                              "Hash":  "465e588469490f8c84100d14236c47fed533015029fd05508ea427a252877e3f",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "AGENTS.md",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\AGENTS.md",
+                                              "Size":  1602,
+                                              "Hash":  "e695d3abd63694a682d195508855efb8376118463394fca101b90fbdb1ee381b",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "astro.config.mjs",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\astro.config.mjs",
+                                              "Size":  720,
+                                              "Hash":  "11911cbb1e0e6bce2cec5db07279cec794b98d8ea73584299fb6df64f9cba338",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "CLAUDE.md",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\CLAUDE.md",
+                                              "Size":  1602,
+                                              "Hash":  "4809db5e53ca03a6926f3d4072ba6c85520a8857d120a5ed093bc10c5dfc5c04",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "code-of-conduct.md",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\code-of-conduct.md",
+                                              "Size":  3311,
+                                              "Hash":  "d6a0e8f10ae0cd2e24a47abf31de906c096abdd6d97f25b7e9869aa8a3c5278b",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "contributing.md",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\contributing.md",
+                                              "Size":  2142,
+                                              "Hash":  "e67ec9b19e810aa7d6dc134db1bc84ee9257694e5f67b769239591351e9aa0d6",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "index.js",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\index.js",
+                                              "Size":  915,
+                                              "Hash":  "962d617a28255544e1f3f8ce29a21a20e9fcab7c6028a2c9ee5bb66365abf809",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "license",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\license",
+                                              "Size":  2344,
+                                              "Hash":  "6d4a2329c296e2af20b88482e8004d3ceaeb45093978c0f09c8193c64c995e14",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "package-lock.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\package-lock.json",
+                                              "Size":  282271,
+                                              "Hash":  "456e4763ca22ce69cc34dca1984210c3e71c521244a7526af449ae4c49602182",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "package.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\package.json",
+                                              "Size":  1093,
+                                              "Hash":  "304ed8c752f6aea7fb9564d0edeb3bf9716a8bd8ae594541d211452165d2c912",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "postcss.config.js",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\postcss.config.js",
+                                              "Size":  86,
+                                              "Hash":  "889f96294d80ad9e9ee5fc2b72ef1ed185d99f8f8b1dd609fbb7e5935d2e5254",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "readme.md",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\readme.md",
+                                              "Size":  33979,
+                                              "Hash":  "ecbc3541087fef49e4081679f1d0ee65d86837eabd5234fee95e45ff29db6777",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "tailwind.config.js",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\tailwind.config.js",
+                                              "Size":  620,
+                                              "Hash":  "5937240f92adc1b900d01a47efc240850d2ab77386cb4ba201048d9004ddfebe",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "tsconfig.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\tsconfig.json",
+                                              "Size":  275,
+                                              "Hash":  "6e9421dee0178436014d789931578e98ba4af68c2cfa79b70f7a389009c519e7",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "unstoppable-code.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\awesomerobdoe-green-software.robdoe\\unstoppable-code.json",
+                                              "Size":  34,
+                                              "Hash":  "f6df1b32b92ad7165d909d95a053ade602da6f1f810f547dedc46349f1c6a30a",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "manifests",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\manifests",
+                         "Size":  22315,
+                         "Hash":  "7be3aedcf830a4f68a94e4246c27f0df3df3976b62ff547f2e3ac0e5a521b7d1",
+                         "Children":  [
+                                          {
+                                              "Name":  "global_deed_matrix.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\manifests\\global_deed_matrix.json",
+                                              "Size":  16497,
+                                              "Hash":  "770b0a5583c99cec20c825086b897b33fec4f9ba57ab407baa0290b267c65eff",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "immutable_geonet_ledger.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\manifests\\immutable_geonet_ledger.json",
+                                              "Size":  1915,
+                                              "Hash":  "ec9aea97f3968a85ac99d6a41588a10e157f8e0d77f2339deba9bbe4d53b1124",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "kinetic_recycle_stream.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\manifests\\kinetic_recycle_stream.json",
+                                              "Size":  1812,
+                                              "Hash":  "d2d9ed9cb22624c499a09a163e10ec9b00f39ab12b32d72a8adcd1a3a4b3dc0d",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "ON_CHAIN_WITNESS_RECEIPT.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\manifests\\ON_CHAIN_WITNESS_RECEIPT.json",
+                                              "Size":  2091,
+                                              "Hash":  "f88f221640c9f672cdb32f2f84c70dbbae1f84a2b5dbfb0e81ee39cafb332ed4",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "NEMOSIS",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS",
+                         "Size":  12043,
+                         "Hash":  "ae9b53c95b2605db38e8ab9e05a73de227f8802568576438f08017346e5ba986",
+                         "Children":  [
+                                          {
+                                              "Name":  "grid_live_unified.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\grid_live_unified.json",
+                                              "Size":  2879,
+                                              "Hash":  "aafd41ce86e47a809d53a15143792889d26f655a014edf7bec1cd5fcea7c1211",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "kuramoto_10mhz_feed.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\kuramoto_10mhz_feed.json",
+                                              "Size":  6213,
+                                              "Hash":  "7d82b4fa30ffbcf4befb7a1ab0cd4da1a3b72f4860dfcb761836e3ae68b1e640",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "magnetic_field_report.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\magnetic_field_report.json",
+                                              "Size":  388,
+                                              "Hash":  "be69c87e7a1e3849e0920f731f6cc9b9a292891ec75e07e7371676219da0caf4",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "magnetic_synchronisatron_report.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\magnetic_synchronisatron_report.json",
+                                              "Size":  340,
+                                              "Hash":  "38e3090f9a6456dd3bf0189044dea77e542ebdd981508d39e09c7b976574a3d9",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "robclawd.lock",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\robclawd.lock",
+                                              "Size":  982,
+                                              "Hash":  "5f86044502018b8636af6f96bbbd1159d28d269f5fa2f80bbfd56a0cb4da7344",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "sovereign_displacement.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\sovereign_displacement.json",
+                                              "Size":  986,
+                                              "Hash":  "a6ff616763b99e65b457513b69b2843f50f3742dfa43bb138855e4d84df6621e",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "state_vector.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\state_vector.json",
+                                              "Size":  252,
+                                              "Hash":  "327244312fb225e4743da62f386a8c4f3d14dd19fa66b0c8a2053b5823ddc692",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "swarm_packet.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMOSIS\\swarm_packet.json",
+                                              "Size":  3,
+                                              "Hash":  "9328e67c89113da7a6efd0fb69ccc6f65a4c7262beae23b621f869251664d57a",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "NEMSEER",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER",
+                         "Size":  12043,
+                         "Hash":  "87fa078ef00906e5ef2f510ca712b7b18810b181454bdd7a52864b922a2860af",
+                         "Children":  [
+                                          {
+                                              "Name":  "grid_live_unified.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\grid_live_unified.json",
+                                              "Size":  2879,
+                                              "Hash":  "ddf94f7a3972c60aeebebaf65708e63a8dee378d3bf0d23f4673b994bb2c68ae",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "kuramoto_10mhz_feed.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\kuramoto_10mhz_feed.json",
+                                              "Size":  6213,
+                                              "Hash":  "6750ea690f7acee3b00aa433728b530650209261dddfb47f6f32ffcd868082bd",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "magnetic_field_report.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\magnetic_field_report.json",
+                                              "Size":  388,
+                                              "Hash":  "be69c87e7a1e3849e0920f731f6cc9b9a292891ec75e07e7371676219da0caf4",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "magnetic_synchronisatron_report.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\magnetic_synchronisatron_report.json",
+                                              "Size":  340,
+                                              "Hash":  "38e3090f9a6456dd3bf0189044dea77e542ebdd981508d39e09c7b976574a3d9",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "robclawd.lock",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\robclawd.lock",
+                                              "Size":  982,
+                                              "Hash":  "6fd1e8fda2ecb87adbe7beb82ad569d2e0cfa6b22742d09cf880ec5839dde90f",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "sovereign_displacement.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\sovereign_displacement.json",
+                                              "Size":  986,
+                                              "Hash":  "347ae31e20c5bed66ac24232dd89ab98f6a6f5990592ac2c45c68b952e982662",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "state_vector.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\state_vector.json",
+                                              "Size":  252,
+                                              "Hash":  "02d359508c5676b1a6d6c079aa8c8afb73044d4e733725f0d004004e943c191c",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "swarm_packet.json",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\NEMSEER\\swarm_packet.json",
+                                              "Size":  3,
+                                              "Hash":  "62182d6c16c194b732595464b6c77502117eb3b152a07381a663eea8e8d2a294",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "openclaw-contrib",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\openclaw-contrib",
+                         "Size":  9792,
+                         "Hash":  "cd2c28dc67864bdf9801523873546429b46302e8cbeeb8d6b5c999bca69f97c0",
+                         "Children":  [
+                                          {
+                                              "Name":  "robert-ehf-green-full.ps1",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\openclaw-contrib\\robert-ehf-green-full.ps1",
+                                              "Size":  9792,
+                                              "Hash":  "9eeb92474bd8a438a5ffe96d044fc8bcf0bd6abb821c8e58db66c6f67e981bc2",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "public",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public",
+                         "Size":  1276223,
+                         "Hash":  "93a9900277ab964d277904f4334010c83611064d5449252febd8c195a7f99a12",
+                         "Children":  [
+                                          {
+                                              "Name":  "fonts",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\fonts",
+                                              "Size":  46572,
+                                              "Hash":  "38d009f36c174687e1d3eda499466755ade0f172a0520090e81951b8489f7fb0",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "atkinson-bold.woff",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\fonts\\atkinson-bold.woff",
+                                                                   "Size":  23780,
+                                                                   "Hash":  "2560e82a33a43ae29d0fb9c692c920dd84ea0fb78ed569eeefaff89c67d5fd9f",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "atkinson-regular.woff",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\fonts\\atkinson-regular.woff",
+                                                                   "Size":  22792,
+                                                                   "Hash":  "81e4fb1b260114c9921b690baf67fb9808d95f0becf4a6a5d0b25238f270d841",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  ".nojekyll",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\.nojekyll",
+                                              "Size":  2,
+                                              "Hash":  "2596e0034576b8e5e6ad9d8e4731f2f01d3b83962ccbdba4f3345a06b6e48997",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "AGS_Logo.svg",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\AGS_Logo.svg",
+                                              "Size":  112743,
+                                              "Hash":  "577c7ecbf5644c9abbdeff2cfef2a3ad3179237375361ceecc017a0a1960f8fe",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "AGS_Logo_old.svg",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\AGS_Logo_old.svg",
+                                              "Size":  28928,
+                                              "Hash":  "a7c462391703aebe630501a38dc7a1a9d62b645463d38595e2178eb132bbebcf",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "aws-logo-placeholder.png",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\aws-logo-placeholder.png",
+                                              "Size":  17053,
+                                              "Hash":  "4bff89e23093c05d1416d16e5a4e14ea7332f1cfd0b9439d7e5f00a34c9f45c4",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "CNAME",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\CNAME",
+                                              "Size":  34,
+                                              "Hash":  "1447bbebed60fd08b855bd3640693a446e50785862c405c9ec531e968406c5a7",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "contribute-icon.png",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\contribute-icon.png",
+                                              "Size":  393919,
+                                              "Hash":  "992bc6f947c6a6ee024f7c07ca343e422a9251fcdf4a9d16f84c46caca8fd1b4",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "favicon.svg",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\favicon.svg",
+                                              "Size":  1902,
+                                              "Hash":  "bf10b9ab67696b748e5d946a566e4f4f36ee02e56299f2f834869d1123441906",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "favicon_old.svg",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\favicon_old.svg",
+                                              "Size":  758,
+                                              "Hash":  "8527e657242ec5b19fa091b8b649845ce7bcd3a78a6f3b9026f2fc175c2d31e2",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "logo.png",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\logo.png",
+                                              "Size":  105785,
+                                              "Hash":  "97f4c901f6b723c6e0409bf3e03e7b37d2ddc6fd0d380f70335e1515562384b7",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "placeholder.png",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\placeholder.png",
+                                              "Size":  2770,
+                                              "Hash":  "ddd54c6efaf3ac3a4d3b49100f0c613d993fb305190196f096ae288ff244b0cd",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "search-icon.png",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\public\\search-icon.png",
+                                              "Size":  565757,
+                                              "Hash":  "661199706b3e22a1cbfae953c094ba960362409abc2be6e5d164d07a7d718bbb",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  "src",
+                         "Type":  "Directory",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src",
+                         "Size":  114292,
+                         "Hash":  "6139abbed04b25f84edec5bc5a18d61c897bfb949b58ef0a1876ea145d40a23d",
+                         "Children":  [
+                                          {
+                                              "Name":  "assets",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\assets",
+                                              "Size":  46572,
+                                              "Hash":  "7687710231b4e1b4f27ac6d2693628d69cc1efe1319c352c2e0cc152e1934fe8",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "fonts",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts",
+                                                                   "Size":  46572,
+                                                                   "Hash":  "2ae21b7782a80bb018e23dc207ad70652a176594ce0a171b98444fcbc61a9792",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "atkinson-bold.woff",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts\\atkinson-bold.woff",
+                                                                                        "Size":  23780,
+                                                                                        "Hash":  "e4579e904bf30677483322a308ea847534b9e17faa6832567fbdeb815d87d4e2",
+                                                                                        "Children":  null
+                                                                                    },
+                                                                                    {
+                                                                                        "Name":  "atkinson-regular.woff",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\assets\\fonts\\atkinson-regular.woff",
+                                                                                        "Size":  22792,
+                                                                                        "Hash":  "10189712f39da2065a5f4e990e062bd4d4b3e2180a7219f0249f423c82fc6d3a",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "components",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components",
+                                              "Size":  16103,
+                                              "Hash":  "3ca04e1a74b9a4f703321b8b985e9e5548766951a48669fded371dbbcb01c49d",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "ui",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\ui",
+                                                                   "Size":  2052,
+                                                                   "Hash":  "313447226659a86611222fa86a3c02ed756cb6c491a6e6296989f68306860f31",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "accordion.tsx",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\ui\\accordion.tsx",
+                                                                                        "Size":  2052,
+                                                                                        "Hash":  "46b1827b26e759690c0f2dee6d7cbbebb6698b4f4531affc599cd4accd46fd7c",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "BaseHead.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\BaseHead.astro",
+                                                                   "Size":  1751,
+                                                                   "Hash":  "4c13bb2f13060038d61e04f80eb8849bf5f4c13a0777d56cebd0a0cfa03909af",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "DirectoryPage.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\DirectoryPage.astro",
+                                                                   "Size":  957,
+                                                                   "Hash":  "202944fa6a9121968c7b622179a9c66de357cb5391435d85524e28d685b16ef7",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "Dropdown.tsx",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\Dropdown.tsx",
+                                                                   "Size":  1260,
+                                                                   "Hash":  "46de44b1a75f2c2c30a06b0b19c6075d24158090ebe641a2f505911d4aa09e17",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "Filters.tsx",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\Filters.tsx",
+                                                                   "Size":  3135,
+                                                                   "Hash":  "1e7b5f141e4f116d2e9ac9694c625ab77266ee7b1573fc4f09034315e44b3ca9",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "Footer.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\Footer.astro",
+                                                                   "Size":  3900,
+                                                                   "Hash":  "7f3929f03a20a09db58e6c36e7716484375ba8cdd936c288ec49d9eb13d1b027",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "FormattedDate.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\FormattedDate.astro",
+                                                                   "Size":  433,
+                                                                   "Hash":  "0480461b2ebe5c231651f899b336511f6b0b315b5d40c45cb8e7a71a6e9a95e7",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "Header.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\Header.astro",
+                                                                   "Size":  2061,
+                                                                   "Hash":  "1b80628274c9004ad217c24df476a49cf7c4ac28fa10308a178965556903c397",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "HeaderLink.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\components\\HeaderLink.astro",
+                                                                   "Size":  554,
+                                                                   "Hash":  "67c5e9b485bf44c64f2d6544fcdb262f7ddc6bf9ed51dbd031fbbd7ad0222a1f",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "lib",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\lib",
+                                              "Size":  654,
+                                              "Hash":  "435760007d1d6a46786e23304779a890b9716a27ece0fad569913d5ea036379f",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "paths.ts",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\lib\\paths.ts",
+                                                                   "Size":  477,
+                                                                   "Hash":  "45f096f4fdacd38449b282756ad80714f1672708c54008cc9929752783aab7dc",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "utils.ts",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\lib\\utils.ts",
+                                                                   "Size":  177,
+                                                                   "Hash":  "3051d4745886428b5747ee647812ae2efbd2b8e8db1d42a7a4864c8e7df25fbe",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "pages",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages",
+                                              "Size":  7248,
+                                              "Hash":  "96ffe08dbfc0de79d62c2e2f337c75292fbe534f5d17460fd40a9f5b98a3921a",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "blog",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\blog",
+                                                                   "Size":  2002,
+                                                                   "Hash":  "01fc92c63f4d405394de9c8d3d3f8c85bd0dde5563acdeabe4c62bd066606cbe",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "index.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\blog\\index.astro",
+                                                                                        "Size":  2002,
+                                                                                        "Hash":  "fe893a0a26abe8b6d9b2e51f043fd0289be4b31f346b9ae37f4500e9dc70983d",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "directory",
+                                                                   "Type":  "Directory",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\directory",
+                                                                   "Size":  2004,
+                                                                   "Hash":  "36b8e3c0932663fdae5051992a0a9b284170f20f169cb799fca8ebadd9d81023",
+                                                                   "Children":  [
+                                                                                    {
+                                                                                        "Name":  "index.astro",
+                                                                                        "Type":  "File",
+                                                                                        "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\directory\\index.astro",
+                                                                                        "Size":  2004,
+                                                                                        "Hash":  "354f3a1a0229eba96e9d1ec2ada7d7c62dc94a4315b3fcb340f6f6d86372f396",
+                                                                                        "Children":  null
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "Name":  "contribute.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\contribute.astro",
+                                                                   "Size":  1253,
+                                                                   "Hash":  "861e97aa522c487b12ce60689112fda9b35e26d92fe0319aa51fe88f47ba5a32",
+                                                                   "Children":  null
+                                                               },
+                                                               {
+                                                                   "Name":  "index.astro",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\pages\\index.astro",
+                                                                   "Size":  1989,
+                                                                   "Hash":  "082000ae344a3ed22df8e79538be64f347a2889684cc93d37181d565616143d7",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "styles",
+                                              "Type":  "Directory",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\styles",
+                                              "Size":  5309,
+                                              "Hash":  "97ab90d73e31a4b9a36b3f97b99d2ee11918c0f8fa5ab22da580febf58711850",
+                                              "Children":  [
+                                                               {
+                                                                   "Name":  "global.css",
+                                                                   "Type":  "File",
+                                                                   "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\styles\\global.css",
+                                                                   "Size":  5309,
+                                                                   "Hash":  "a79ddcd3dd4b9bc42f3de5784cb5869275db4d11df2272c296c3870785bd1e11",
+                                                                   "Children":  null
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "Name":  "chromatic_flow_core.ps1",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\chromatic_flow_core.ps1",
+                                              "Size":  7346,
+                                              "Hash":  "6f265c523ed18cf3619622272a1af5924272072d4d92da33aeaa873e227f30a1",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "consts.ts",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\consts.ts",
+                                              "Size":  306,
+                                              "Hash":  "4268762efaf74a6c16fee249d98873799f4960e18238374664594dc636537e5e",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "earth_resonance_matrix.py",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\earth_resonance_matrix.py",
+                                              "Size":  3729,
+                                              "Hash":  "3ba4c7ace3b2a5feaea330dbf8cd218e28393c6ece4893b4aba6ca29ab04d87e",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "env.d.ts",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\env.d.ts",
+                                              "Size":  85,
+                                              "Hash":  "0780af32ce1ebdd20f12f94f91107107e11e1df76619825b5e88dfdc908d6042",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "grid_hardware_bridge.py",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\grid_hardware_bridge.py",
+                                              "Size":  4518,
+                                              "Hash":  "c13e4592ff9d35c5254f9cb0e70f49367257d35f4ae4b4b3445bfa2812a5df0d",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "Layout.astro",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\Layout.astro",
+                                              "Size":  242,
+                                              "Hash":  "d66a31365ec0a7633588dc8ddbd48801a96248c2cd4c8e862d6c2e9c54b46fd4",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "NotionSearch.tsx",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\NotionSearch.tsx",
+                                              "Size":  10916,
+                                              "Hash":  "9de27b6bee765a1b1ab51c337c237e76f47f01f3940ea120b3c9423edd018f3d",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "notionToAlgolia.js",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\notionToAlgolia.js",
+                                              "Size":  9053,
+                                              "Hash":  "919e3fef646b60d42790ebfb59a0df86b413b411af44a57b273c5922b633d517",
+                                              "Children":  null
+                                          },
+                                          {
+                                              "Name":  "world_telemetry_topology.py",
+                                              "Type":  "File",
+                                              "Path":  "C:\\awesomerobdoe-green-software.robdoe\\src\\world_telemetry_topology.py",
+                                              "Size":  2211,
+                                              "Hash":  "e1ecc93d63345e35341c88b0ea422f9d136da068d03b5769cf9be253329746c1",
+                                              "Children":  null
+                                          }
+                                      ]
+                     },
+                     {
+                         "Name":  ".gitattributes",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\.gitattributes",
+                         "Size":  36,
+                         "Hash":  "b81ede14a8a1370a332a08bc9e2be580d4f02176394072205054f599f46f3078",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  ".gitignore",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\.gitignore",
+                         "Size":  579,
+                         "Hash":  "bf24a4a20fec65e5fdaa8691b426a123605e91ef85880f4ec932aa1180efc98d",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "astro.config.mjs",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\astro.config.mjs",
+                         "Size":  720,
+                         "Hash":  "88541dd96c75fcf29a2c6d5b5046b5cea8217aadfc6cd52cefd518e1ededd6eb",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "code-of-conduct.md",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\code-of-conduct.md",
+                         "Size":  3311,
+                         "Hash":  "61c498734d6903ef562ad896f931fd849bebedab625e2e8f29acf292bc2048fb",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "contributing.md",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\contributing.md",
+                         "Size":  1744,
+                         "Hash":  "2b5d224a67b46b0660870242104020666bd773382d3150e6aa475e48f9b45701",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "c_drive_state_manifest.log",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\c_drive_state_manifest.log",
+                         "Size":  3,
+                         "Hash":  "e53c4c7f58f23d33710fc77e4399a0790721434cc348f29f88fd57e43b393797",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "EULA_CRYPTOGRAPHIC.md",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\EULA_CRYPTOGRAPHIC.md",
+                         "Size":  1418,
+                         "Hash":  "aa5ebccfeb89c23cccc81de0cf37ded816e930dfd65848c9963b1a5260f6de8e",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "index.js",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\index.js",
+                         "Size":  915,
+                         "Hash":  "98ce186d4bf9aab2cfa638255f0bbabf7826d15bae81d3191d1cab2f1d5eb218",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "kuramoto_10mhz_feed.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\kuramoto_10mhz_feed.json",
+                         "Size":  4458,
+                         "Hash":  "c4f22a296b6000d35e6fa6f4b91ad59fdc8f17483ce3b17587d30a466a810381",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "kuramoto_workspace_state.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\kuramoto_workspace_state.json",
+                         "Size":  15213,
+                         "Hash":  "f2f8ffceed151437066e95a5387eeae5a7ceaf2a1027988cdf72d541c847fdbe",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "license",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\license",
+                         "Size":  2344,
+                         "Hash":  "5b4f3e93058f64be3e706a1aeb78190c21f94e68224694f6833fcc881f4aa24d",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "LICENSE_ROBDOE.md",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\LICENSE_ROBDOE.md",
+                         "Size":  1418,
+                         "Hash":  "4795aa9073550558744fefe5b45a3e791426a48a5f2641a1f221ad1cc3948671",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "magnetic_engine.py",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\magnetic_engine.py",
+                         "Size":  2021,
+                         "Hash":  "e76295cac88bd9cd96a5f738b2b8856e9794deff8b5857145bdcb7ca17ab22e2",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "magnetic_realtime_stream.log",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\magnetic_realtime_stream.log",
+                         "Size":  796606,
+                         "Hash":  "d2eee2ea222bb2211d7e8ae0a921a992b39e321a86944dd50836d9a023a217b7",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "magnetic_synchronisatron.py",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\magnetic_synchronisatron.py",
+                         "Size":  2122,
+                         "Hash":  "4cd174f3106f0d52fc0203be9614309a26eea1c3a2ade0698acd111bb9b2610f",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "magnetic_synchronisatron_report.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\magnetic_synchronisatron_report.json",
+                         "Size":  340,
+                         "Hash":  "63cc9fe27a1cf6a1e5dcfe88ea1c98ff6e12007e8695a95d02875b15ebe096a4",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "package-lock.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\package-lock.json",
+                         "Size":  282271,
+                         "Hash":  "1119da590efcf4e70e26530c2ba6c75b0e9665348a1de9cd434b873d341ab4d8",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "package.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\package.json",
+                         "Size":  1093,
+                         "Hash":  "2b1878fb6c59973c0d9d584c2a6150051410e4c6fdba3f219365b5bce9e61884",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "postcss.config.js",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\postcss.config.js",
+                         "Size":  86,
+                         "Hash":  "c2c8e9172224b90b9dd21494ad24e9bd9a25b5f7eed6c768ffc616f14349053f",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "readme.md",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\readme.md",
+                         "Size":  33979,
+                         "Hash":  "2da38d3417217d49f8c07230378a03cd04c8f6236f64e87138b22c8da5308015",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robclawd.lock",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robclawd.lock",
+                         "Size":  71,
+                         "Hash":  "f04d6ca0fcdf4f04d3e6d899af2094609a7890c2bbcd15794d231d0005360309",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_applied.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_applied.ps1",
+                         "Size":  1358,
+                         "Hash":  "019ef4ed6e40342a8744939f183b20017670ba1454a05d9a925f585af5af50a2",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_full_system.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_full_system.ps1",
+                         "Size":  3117,
+                         "Hash":  "d0c55f5d80d08a80d160ac6a040984ba109eb5cdeb85a18b1a3bf0fb8ddaf4be",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_steps_anchor_lanes.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_steps_anchor_lanes.ps1",
+                         "Size":  1867,
+                         "Hash":  "3c37ba07cb7ba42f39478a08b71531293635afcb04b722f9b44eb2844a8d28a3",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_steps_greens.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_steps_greens.ps1",
+                         "Size":  1770,
+                         "Hash":  "97f546d13eb9bc473d35b903fd33cfce583dffb0db7034f00ad1fbe3de0a4c38",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_steps_recycle.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_steps_recycle.ps1",
+                         "Size":  1988,
+                         "Hash":  "4911a72093f2f1b5674818f0753a18249e267f81bef8bd031d50a10579fca0dd",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_steps_telemetry.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_steps_telemetry.ps1",
+                         "Size":  1873,
+                         "Hash":  "beeac5e029bcd86ed37f768c1495c46905021daabb4c84b44f6abaadcf8b0c9f",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_steps_zero_loop.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_steps_zero_loop.ps1",
+                         "Size":  2024,
+                         "Hash":  "191959bf24686bb666a03982b08239bec3059daba4dc38e6407d58a2347db6bf",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_swarm_equation.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_swarm_equation.ps1",
+                         "Size":  3983,
+                         "Hash":  "8788089f3d2a0646b168b31b888cbe44ceba39f6521bb9b0eddc717386127c14",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robdoe_swarm_equation_runner.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robdoe_swarm_equation_runner.ps1",
+                         "Size":  1737,
+                         "Hash":  "4f7652423ea549022596703a7d2939a4509374619ed5c7f13f803a8e614f3a61",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robert-12stack.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robert-12stack.ps1",
+                         "Size":  2243,
+                         "Hash":  "827ced0893821842a10413205e9c3620c942a30063bb39780a2a474ccc6264e9",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "robert-ehf-green.ps1",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\robert-ehf-green.ps1",
+                         "Size":  5054,
+                         "Hash":  "a7d061d971651d5def7bd6f249257e1e2f5fbb2f11010d2e119f1d3b48d2816c",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "tailwind.config.js",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\tailwind.config.js",
+                         "Size":  620,
+                         "Hash":  "deb9c48f6ba415f1480c4d6c0b71da92020d5979dbfa028f8be93d67c7bfebe6",
+                         "Children":  null
+                     },
+                     {
+                         "Name":  "tsconfig.json",
+                         "Type":  "File",
+                         "Path":  "C:\\awesomerobdoe-green-software.robdoe\\tsconfig.json",
+                         "Size":  275,
+                         "Hash":  "f73bf6716df057cb0508bc17b65e6c3de9247f5d17b08b52f2aac97a7bbef12c",
+                         "Children":  null
+                     }
+                 ]
+}
