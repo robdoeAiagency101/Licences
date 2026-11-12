@@ -1,7 +1,5 @@
 ﻿{
-    "SourceManifold":  "C:\\ESHAY",
-    "TargetWorkspace":  "C:\\robdoe-Inc-Charity",
-    "Domain":  "robdoe.com",
-    "Status":  "Phase-Locked \u0026 Bridged",
-    "Timestamp":  "2026-11-11T16:54:57Z"
+    "Last_Sync":  "2026-11-13T06:41:32.554+11:00",
+    "Latest_Block":  "DD3EF22EA32B37A0C5E6148DC5505A3F1174517BD4727D759F8F207FA2900026",
+    "Status":  "ACTIVE_COMPLIANT"
 }

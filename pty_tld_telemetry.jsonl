@@ -8,3 +8,52 @@
     "ComplianceDrift":  "0% Drift",
     "Timestamp":  "2026-11-11T20:02:23Z"
 }
+{
+    "Operator":  "Eric Hadfield",
+    "Entity":  "ROBDOE PTY TLD",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "ArtifactCount":  75,
+    "MerkleRoot":  "8D5273F95B8B8A450502C95608978186AF0646EB9FE3DBCE1BEF3DBD02BBF7E6",
+    "ExpectedSeal":  "b91f3424131718d4eb725fa54f4512f904a159e387a390e431c21a51c0829966",
+    "ComplianceDrift":  "0% Drift",
+    "Timestamp":  "2026-11-12T22:37:53Z"
+}
+{"Timestamp":"2026-11-12 22:52:30.410","Level":"INFO","Message":"Validating workspace boundary: C:\\robdoe-Inc-Charity"}
+{"Timestamp":"2026-11-12 22:52:30.423","Level":"INFO","Message":"Initiating recursive hash indexing across sealed artifacts..."}
+{"Timestamp":"2026-11-12 22:52:30.469","Level":"OK","Message":"Indexed artifact: entity_manifest.json [SHA256: 5576CDB668E88C89...]"}
+{"Timestamp":"2026-11-12 22:52:30.488","Level":"OK","Message":"Indexed artifact: Advanced_Sovereign_Charity_Manifest.json [SHA256: 31B4269C80C5A850...]"}
+{"Timestamp":"2026-11-12 22:52:30.508","Level":"OK","Message":"Indexed artifact: Byzantine_Sovereign_Manifest.json [SHA256: BA28199CC52C4BB3...]"}
+{"Timestamp":"2026-11-12 22:52:30.533","Level":"OK","Message":"Indexed artifact: bridge_state.json [SHA256: 80A3820D65E5FD33...]"}
+{"Timestamp":"2026-11-12 22:52:30.558","Level":"OK","Message":"Indexed 4 core sovereign artifacts."}
+{"Timestamp":"2026-11-12 22:52:30.587","Level":"OK","Message":"Computed Workspace Merkle Root: 1D7F2C2502118590DAFD12D8627BA5573E27430B5D947635F39456306EFD561C"}
+{"Timestamp":"2026-11-12 22:52:30.606","Level":"OK","Message":"Telemetry logged successfully to: C:\\robdoe-Inc-Charity\\pty_tld_telemetry.jsonl"}
+{
+    "Operator":  "Eric Hadfield",
+    "Entity":  "ROBDOE PTY TLD",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "ArtifactCount":  75,
+    "MerkleRoot":  "93B57F5D54B6C0790A7E833A469E25AA15AA1CC87771841D7226BD9B3A353AD7",
+    "ExpectedSeal":  "b91f3424131718d4eb725fa54f4512f904a159e387a390e431c21a51c0829966",
+    "ComplianceDrift":  "0% Drift",
+    "Timestamp":  "2026-11-12T22:53:10Z"
+}
+{
+    "Operator":  "Eric Hadfield",
+    "Entity":  "ROBDOE PTY TLD",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "ArtifactCount":  78,
+    "MerkleRoot":  "BBFBAF74716121874AB6275B28C72FE6F4134FC5BE95C95FC11A885FA8AC7CB7",
+    "ExpectedSeal":  "b91f3424131718d4eb725fa54f4512f904a159e387a390e431c21a51c0829966",
+    "ComplianceDrift":  "0% Drift",
+    "Timestamp":  "2026-11-13T06:51:33Z"
+}
+{
+    "Operator":  "Eric Hadfield",
+    "Entity":  "ROBDOE PTY TLD",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "ArtifactCount":  81,
+    "MerkleRoot":  "B7700327DD93ED36109C197F0A170130BB0FB15B670A6B6C44CB555CB6C3F0D0",
+    "ExpectedSeal":  "b91f3424131718d4eb725fa54f4512f904a159e387a390e431c21a51c0829966",
+    "ComplianceDrift":  "0% Drift",
+    "Timestamp":  "2026-11-13T06:55:03Z"
+}
