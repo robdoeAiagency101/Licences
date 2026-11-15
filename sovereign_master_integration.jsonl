@@ -1,0 +1,21 @@
+﻿{
+    "timestamp":  "2026-11-15T11:37:11.056Z",
+    "operator":  "RobDoe Pty Ltd",
+    "primary_oracle":  "RobDoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "workspace_path":  "C:\\robdoe-Inc-Charity",
+    "substrate_path":  "C:\\E14",
+    "invariant_key":  932808725,
+    "formula_verification":  "Z==Z^2+C (0% Drift)",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)"
+                 },
+    "integration_status":  "Fully Synchronized \u0026 Cryptographically Locked"
+}
+{"timestamp":"2026-11-15T12:00:28.551Z","entity":"RobDoe Pty Tld","core_namespace":"AIAGENCY101.XYO","charity_path":"C:\\robdoe-Inc-Charity","audit_salt":"2BC0EFEEA7501228A83547443A398BF6","consensus_state":"LOCKED_FORWARD_ONLY","reserves_locked":{"gecko":10000,"check":753,"bnb":500,"btc":79.08,"echo":500,"hype":10600}}

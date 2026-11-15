@@ -1,0 +1,144 @@
+{
+    "cycle_id":  1,
+    "timestamp_utc":  "2026-11-13T02:27:00Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.39,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "162ea16092bc182e5e408d2aee66b76ac883b344127a261762b4edb0aa62655e"
+}
+{
+    "cycle_id":  2,
+    "timestamp_utc":  "2026-11-13T02:27:05Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.362,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "23481ac94ac9f88289ef38f40c4ef255400d00baf22f28bd54d657912d02d31a"
+}
+{
+    "cycle_id":  3,
+    "timestamp_utc":  "2026-11-13T02:27:10Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.366,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "edd8f38da99c72c8dfa8492b0013e3899be1430a0a3c5ffa08d5ba7b22d682ef"
+}
+{
+    "cycle_id":  4,
+    "timestamp_utc":  "2026-11-13T02:27:15Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.359,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "85c1ac70571959c288b2da1289aa948663134b393ccc1dcb67260f1ee9d26283"
+}
+{
+    "cycle_id":  5,
+    "timestamp_utc":  "2026-11-13T02:27:20Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.368,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "22f694cf182ddf3f9f4ba2173c8d6e536ddefaddb24745417d89b478fd2b54ae"
+}
+{
+    "cycle_id":  6,
+    "timestamp_utc":  "2026-11-13T02:27:25Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.364,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "ff79dc77ff04dda26ca94f6bde5764a5e3c34e7355d3bc4e87910c9ef6937d9c"
+}
+{
+    "cycle_id":  7,
+    "timestamp_utc":  "2026-11-13T02:27:30Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.397,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "cfb2e268048a7ae6ff06acb5aec1334b91baed6792c57799de4299cc3e88fded"
+}
+{
+    "cycle_id":  8,
+    "timestamp_utc":  "2026-11-13T02:27:35Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.393,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "656b3f617af1bbe2be448cbaba193b4fb082d6eb9a191287d451cb432e0b0cda"
+}
+{
+    "cycle_id":  9,
+    "timestamp_utc":  "2026-11-13T02:27:40Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.391,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "95831e3c7dfba3c03cd7421cdd8dea3486d505e04e3531d7cc9369ba3beffaa0"
+}
+{
+    "cycle_id":  10,
+    "timestamp_utc":  "2026-11-13T02:27:45Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.398,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "dd4296ad04c12a7c95bd4ddc41d6f47c6bfc18b14a3c8dc8d90fc03350a624de"
+}
+{
+    "cycle_id":  11,
+    "timestamp_utc":  "2026-11-13T02:27:50Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.389,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "cfd6bc0e312fa155d2ef4aa3a958e5f92186328156bfc61703c620645a136439"
+}
+{
+    "cycle_id":  12,
+    "timestamp_utc":  "2026-11-13T02:27:55Z",
+    "circadian_phase":  0.5983,
+    "hydraulic_flux_psi":  54.91,
+    "damp_fabric_ratio":  0.397,
+    "chon_core_ratio":  "96% CHON / 4% Dark Matter",
+    "neural_delta_mhz":  0.2,
+    "ehf_carrier_ghz":  60,
+    "chakra_vector_string":  "Root-194.18Hz|Sacral-210.42Hz|Solar-126.22Hz|Heart-136.10Hz|Throat-141.27Hz|ThirdEye-221.23Hz|Crown-172.06Hz|Causal-245.50Hz|SoulStar-272.20Hz|Gateway-288.00Hz|Galactic-312.50Hz|Core-341.30Hz|Multi-384.00Hz|Source-432.00Hz",
+    "tick_sha256_seal":  "5a51d30fc11d9a57224cc9dcb03bc846ac33efcee617f6398ff4003deb36e859"
+}

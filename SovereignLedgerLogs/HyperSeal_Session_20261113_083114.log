@@ -3575,3 +3575,144 @@ Write-Host "`n[VERIFICATION LEDGER]" -ForegroundColor Yellow
 git show --quiet --pretty=format:"Commit: %H%nAuthor: %an%nDate:   %ad%nSubject: %s%n" $tagName
 Write-Host "Merkle Root: $treeHash" -ForegroundColor Green
 [MATH] Computed Merkle Tree Root (Tree Hash): bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+[main 156afa5] Silicon-Sync: Merkle Root bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+ 4 files changed, 272 insertions(+)
+[MATH] Committed local delta -> Commit: 156afa5acf021b7183e1ae361ce06b0b7e534cac
+
+[MATH] Locked Immutable Tag: silicon-root-bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+
+[VERIFICATION LEDGER]
+tag silicon-root-bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+Tagger: Sovereign Anthem Authority <node@robdoe.com>
+
+Deterministic Silicon State Proof | Tree: bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6 | Commit: 156afa5acf021b7183e1ae361ce
+06b0b7e534cac
+
+Commit: 156afa5acf021b7183e1ae361ce06b0b7e534cac
+Author: Sovereign Anthem Authority
+Date:   Fri Nov 13 09:49:06 2026 +1100
+Subject: Silicon-Sync: Merkle Root bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+Merkle Root: bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6
+PS C:\robdoe-Inc-Charity> # Pure Silicon Submodule Sanitization & Merkle Root Recalculation
+
+Write-Host "[MATH] Purging broken submodule index pointers..." -ForegroundColor Yellow
+
+# 1. Unstage/de-register the broken submodule gitlinks from the index without deleting local files
+foreach ($sub in @("NEMOSIS", "NEMSEER", "Robdoe.com-qld-gov-au-ckanext-data-qld", "awesomerobdoe-green-software.robdoe")) {
+    if (Test-Path $sub) {
+        # Remove the gitlink cache entry so it stops throwing reference errors
+        git rm --cached --ignore-unmatch $sub 2>$null
+        # Remove the nested .git file/folder inside the submodule so Git treats it as a clean local directory tree
+        if (Test-Path "$sub\.git") {
+            Remove-Item -Recurse -Force "$sub\.git" -ErrorAction SilentlyContinue
+        }
+        Write-Host "[CLEAN] Sanitized submodule pointer: $sub" -ForegroundColor Cyan
+    }
+}
+
+# 2. Stage all files as a clean, unified flat file tree
+git add -A
+
+# 3. Compute the definitive mathematical Merkle tree root hash from the sanitized index
+$pureRootHash = (git write-tree).Trim()
+Write-Host "[MATH] Pure Silicon Merkle Tree Root: $pureRootHash" -ForegroundColor Green
+
+# 4. Commit the clean state locally
+$commitMsg = "Silicon-Pure-DAG-Sync: Sanitized Root $pureRootHash"
+git commit -m "$commitMsg"
+$commitHash = (git rev-parse HEAD).Trim()
+
+# 5. Lock the pure root into an immutable annotated tag
+$tagName = "silicon-pure-root-$pureRootHash"
+git tag -a -f $tagName $commitHash -m "Pure Deterministic Silicon Proof | Root: $pureRootHash | Commit: $commitHash"
+
+Write-Host "[MATH] Locked Pure Master Immutable Tag: $tagName" -ForegroundColor Cyan
+Write-Host "[VERIFICATION] Local ledger is mathematically sealed and independent." -ForegroundColor Yellow
+[MATH] Purging broken submodule index pointers...
+
+[MATH] Pure Silicon Merkle Tree Root: 4096c4f8e58d4436d86e53a4dfaaf562c9994773
+[main 62011e7] Silicon-Pure-DAG-Sync: Sanitized Root 4096c4f8e58d4436d86e53a4dfaaf562c9994773
+ 5 files changed, 1184 insertions(+)
+ create mode 100644 witness-manifest.json
+
+[MATH] Locked Pure Master Immutable Tag: silicon-pure-root-4096c4f8e58d4436d86e53a4dfaaf562c9994773
+[VERIFICATION] Local ledger is mathematically sealed and independent.
+PS C:\robdoe-Inc-Charity> git log -n 5 --oneline --stat
+62011e7 (HEAD -> main, tag: silicon-pure-root-4096c4f8e58d4436d86e53a4dfaaf562c9994773) Silicon-Pure-DAG-Sync: Sanitized
+ Root 4096c4f8e58d4436d86e53a4dfaaf562c9994773
+ .../HyperSeal_Session_20261113_082824.log          | 249 +++++++++++++++++++++
+ .../HyperSeal_Session_20261113_082911.log          | 249 +++++++++++++++++++++
+ .../HyperSeal_Session_20261113_083021.log          | 249 +++++++++++++++++++++
+ .../HyperSeal_Session_20261113_083114.log          | 249 +++++++++++++++++++++
+ witness-manifest.json                              | 188 ++++++++++++++++
+ 5 files changed, 1184 insertions(+)
+156afa5 (tag: silicon-root-bbca0278f402b7c1e4e07d844ed1ed3d413cb7d6) Silicon-Sync: Merkle Root bbca0278f402b7c1e4e07d844
+ed1ed3d413cb7d6
+ .../HyperSeal_Session_20261113_082824.log          | 68 ++++++++++++++++++++++
+ .../HyperSeal_Session_20261113_082911.log          | 68 ++++++++++++++++++++++
+ .../HyperSeal_Session_20261113_083021.log          | 68 ++++++++++++++++++++++
+ .../HyperSeal_Session_20261113_083114.log          | 68 ++++++++++++++++++++++
+ 4 files changed, 272 insertions(+)
+cbaa78a (tag: seq-018-root-475748824472b4e82c98593879fe2ab1daf2de36) Snapshot: Final local state alignment
+ .../HyperSeal_Session_20261113_082824.log          | 3662 ++++++++++++++++++++
+ .../HyperSeal_Session_20261113_082911.log          | 3527 +++++++++++++++++++
+ .../HyperSeal_Session_20261113_083021.log          | 3394 ++++++++++++++++++
+ .../HyperSeal_Session_20261113_083114.log          | 3260 +++++++++++++++++
+ 4 files changed, 13843 insertions(+)
+1114545 (tag: seq-017-root-488dad745806e38331b46263ca6e94703c730c99) SOVEREIGN_NEXUS_AUTO_SYNC: State anchored at 2026-1
+1-13 08:59:34 [0% Drift]
+ .../charity_governance_manifest.json               |   9 +
+ .../NPP_Infrastructure_Seal_Manifest.json          |  20 +
+ EntityManifests/README.md                          |  11 +
+ EntityManifests/dockerhub_bio.txt                  |   1 +
+ EntityManifests/entity_profile.json                |  12 +
+ Exports/Public_Portals/index.html                  |  43 ++
+ Exports/master_charity_report_20261113_072809.json | 435 ++++++++++++
+ Exports/master_state_20261113_072929.json          |  48 ++
+ Matrix-Ledger/MATRIX_JURY_LOGS.json                |  54 ++
+ Professional_Payload.json                          |  10 +-
+ Run-Ascension.ps1                                  | 166 +++++
+ Run-CharityTrinity.ps1                             |  64 ++
+ Run-MasterController.ps1                           |  58 ++
+ Run-RegionalMeshAgent.ps1                          | 158 +++++
+ .../HyperSeal_Session_20261113_082824.log          |   0
+ .../HyperSeal_Session_20261113_082911.log          |   0
+ .../HyperSeal_Session_20261113_083021.log          |   0
+ .../HyperSeal_Session_20261113_083114.log          |   0
+ .../HyperSeal_Session_20261113_083143.log          |  36 +
+ SovereignLedgerLogs/chain_ledger.jsonl             |   1 +
+ SovereignLedgerLogs/charity_wealth_tangle.jsonl    |   1 +
+ SovereignLedgerLogs/ledger_audit.jsonl             |   7 +
+ .../scan_report_20261113_072536.json               |  47 ++
+ .../Statutory_Compliance_Certificate.html          |   6 +-
+ Verify-SovereignState.ps1                          | 128 ++++
+ Verify-SovereignVault.ps1                          | 195 ++++++
+ __pycache__/consensus.cpython-314.pyc              | Bin 0 -> 6377 bytes
+ bridge_state.json                                  |   8 +-
+ chain_ledger.jsonl                                 | 473 +------------
+ chain_ledger.jsonl.bak                             | 774 +++++++++++++++++++++
+ com6_hardware_audit_20261113_064942.json           |   8 +
+ esp32_live_telemetry.jsonl                         |   1 +
+ evm_witness_ecosystem_ledger.jsonl                 |   2 +
+ lattice/docker_blockchain.jsonl                    |   1 +
+ merkle_dag_lattice.jsonl                           | 762 ++++++++++++++++++++
+ pty_tld_telemetry.jsonl                            |  49 ++
+ robdoe_cockpit.js                                  |  85 +++
+ vault_audit_attestation.jsonl                      |   2 +
+ 38 files changed, 3199 insertions(+), 476 deletions(-)
+6eacdce (tag: seq-016-root-cb66e93c76ecdb6f1af95a1fa2efed23d03f3c57) ROBDOE PTY TLD // Merkle DAG B-Tree Charity Commit
+- 2026-11-12 10:52:07
+ chain_ledger.jsonl                               |  19 ++
+ entity_manifest.json                             |  26 +++
+ esp32_hardware_state.json                        |  28 +++
+ esp32_live_telemetry.jsonl                       |   2 +
+ fractal_merkle_seal.log                          |   1 +
+ granular_weekly_payroll_ledger.json              |  30 +++
+ mathematical_reconciliation_seal.json            |  16 ++
+ merkle_dag_lattice.jsonl                         | 224 +++++++++++++++++++++++
+ outbox/NCI_Pressure_Dispatch_20261111_205404.eml |  17 ++
+ pty_tld_telemetry.jsonl                          |  10 +
+ six_year_block_payroll_ledger.json               | 104 +++++++++++
+ sovereign_reel_audit.jsonl                       |  29 +++
+ workspace_state_verification.json                |  75 +-------
+ 13 files changed, 516 insertions(+), 65 deletions(-)

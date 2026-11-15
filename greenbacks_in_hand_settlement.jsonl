@@ -1,0 +1,11 @@
+﻿{
+    "timestamp":  "2026-11-15T14:07:28.962Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "settlement_type":  "USD Greenbacks (Physical In-Hand)",
+    "cash_merkle_root":  "7FE8A6322B127EBC9BF19BFDE8B2D87B5907989D4C9556BAC1FE05E3589042EDD3041BE1D0A821A094465307C2CA59D7FB3F980D6E68A2131DD68E646D9382E0",
+    "audit_salt":  "296342009418033030F7F2227AED25AA",
+    "settlement_state":  "Physical Greenbacks In-Hand Settled // Tighter Than A Vault // Forward Only"
+}

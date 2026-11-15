@@ -1,0 +1,13 @@
+﻿{
+    "timestamp":  "2026-11-15T10:43:20.322Z",
+    "operator":  "Robdoe Pty Tld",
+    "apex_oracle":  "RobDoe.com",
+    "total_shards":  25,
+    "token_standards":  [
+                            "ERC-721 (Unique Sovereign Deed Shards)",
+                            "ERC-1155 (Multi-Utility Telemetry \u0026 Asset Bundles)"
+                        ],
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "fractal_sub_hash":  "37d39ec537f02b35c00c2b2151e99e6147f2a88836543821c689d775b6a00003",
+    "distribution_state":  "Decentralized, Sharded \u0026 On-Chain Bound"
+}

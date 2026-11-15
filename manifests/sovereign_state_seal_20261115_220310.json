@@ -1,0 +1,980 @@
+﻿{
+    "seal_timestamp":  "2026-11-15T11:03:10.594Z",
+    "operator":  "RobDoe Pty Ltd",
+    "workspace":  "C:\\robdoe-Inc-Charity",
+    "total_files":  162,
+    "artifacts":  [
+                      {
+                          "path":  ".unit_darkmatter_hash",
+                          "length":  67,
+                          "last_written":  "2026-11-08T03:30:34Z",
+                          "sha512":  "84CA785FF8D1D3BBB5B358F5EE288C1105628B3D15EACAD06520F9EEFFA3EEC1DF698CE9E59F0C995E4E949A293561EEAE114ED5C50C54D07A653C4098D3114E"
+                      },
+                      {
+                          "path":  "0w_kinetic_chon_propagation_manifest.json",
+                          "length":  477,
+                          "last_written":  "2026-11-14T09:17:06Z",
+                          "sha512":  "82DCC85AB2770474CE6B9CAE040DD0CAAEC21564E5DA3FFE2906827B5999A38730F31FE0FA68241162CACDF79C59D210DB2684C16C9CC4EC0D2161515A62FF13"
+                      },
+                      {
+                          "path":  "1quint_macro_micro_loop.jsonl",
+                          "length":  432,
+                          "last_written":  "2026-11-15T10:51:28Z",
+                          "sha512":  "9349BA4CCD0768C8FA4674CA6F59910A443C21ACEBF3F5E51DE76DFB0C7A21540F5014EA6EF35198CD5896313B5A0098DE858C732D1D6CB8D7BF64EA3BE07727"
+                      },
+                      {
+                          "path":  "1qunit-engine-runtime-ledger.json",
+                          "length":  7670,
+                          "last_written":  "2026-11-13T02:27:55Z",
+                          "sha512":  "2BF1D60CE50A5984FD7F2BD363F86AF11345A4F776A28C4E4CFF1681DA6279C7F0F08D524D2189051CBE2434FD04FB5295EF934080779DC0EC0B102A83CBE475"
+                      },
+                      {
+                          "path":  "72_Node_Manifest.csv",
+                          "length":  4345,
+                          "last_written":  "2026-11-07T03:55:03Z",
+                          "sha512":  "26E5F9344333167CA52163365ACA5A4928EED5C83302593A1400BD03A2299EE6A2155CD6EDF12EB41A888DF07B65722C715C4ED0B12302D8CF716AD30A9A8150"
+                      },
+                      {
+                          "path":  "Advanced_Sovereign_Charity_Manifest.json",
+                          "length":  331,
+                          "last_written":  "2026-11-10T08:54:10Z",
+                          "sha512":  "C110248F8B14E4C1F08FB6ED483C2460F13EEE8BB1FD51257C97A92AD66C5E57D8D011648161D3CC1D1CC66B9FB1FA7330E7EF8BF801ADB4BF8963D9F466F63A"
+                      },
+                      {
+                          "path":  "AgencyManifest_Seal.json",
+                          "length":  1808,
+                          "last_written":  "2026-11-07T11:34:58Z",
+                          "sha512":  "665FF7D829F3AF0B2C9C7D66891C85F8DAD724D7E73C29E3C0E90E0C635E36FBB21D051994D01081FC51B1B556744A9AE68525EF846113B3FEB88B9C7B003F8E"
+                      },
+                      {
+                          "path":  "alignment_tight_verification.jsonl",
+                          "length":  307,
+                          "last_written":  "2026-11-15T10:48:47Z",
+                          "sha512":  "18334E25BDF3B578733FE3830FB75A7CD0388D9681CD1F5D8A741706C9933185CD104DFD715598FB594D5A612FB2657F623D3E1FBC72CDF831F92CC7843BEEC5"
+                      },
+                      {
+                          "path":  "all_25_domains_onchain_proof.jsonl",
+                          "length":  931,
+                          "last_written":  "2026-11-15T10:40:40Z",
+                          "sha512":  "153CC0C96AF40B11ECE2901C97E7F6489CFAF74FBA445267E2FB7A5C442C8898899446B354687A78F5BA5F22193537C99F4E969DF2412C1C1AD7958B3D971D1B"
+                      },
+                      {
+                          "path":  "atmospheric_genesis_anchor.jsonl",
+                          "length":  725,
+                          "last_written":  "2026-11-15T10:28:06Z",
+                          "sha512":  "56FBA286E5A5E01A52B36F0B01F0F44896888CE46DB3BEF12795EDDADCABDFB7B2E5FD530DA9F7E67DD4014E117B54E44286B399657F6B32D62192058A88C58C"
+                      },
+                      {
+                          "path":  "bridge_state.json",
+                          "length":  186,
+                          "last_written":  "2026-11-12T19:41:32Z",
+                          "sha512":  "46C441F97E51A72EE6C8909E5D9FD2C44862F5AC59E43248E54817F91AE0FBA7FF7C6CBBF0D9C9FEDBC918D9AA53FA53F2BDD39697B72AA6D052F529C322294A"
+                      },
+                      {
+                          "path":  "btree_lattice_index.json",
+                          "length":  162829,
+                          "last_written":  "2026-11-15T09:49:08Z",
+                          "sha512":  "679023F34859C85C94FEA9641B68DAE6926310A3A2106FD7512BDF311E03890553B3DF47B415FB2FADE5035698DDE78977B0057E65B21A8D4EF50F29E8515897"
+                      },
+                      {
+                          "path":  "Byzantine_Sovereign_Manifest.json",
+                          "length":  2463,
+                          "last_written":  "2026-11-09T17:08:15Z",
+                          "sha512":  "3A88CA6D67B897F191ECB932E140BE14E7755FD79BBB12965BD2EC234C62C27975AFBFD83940E75D5F46E56A8F2FBD097DA95215CF8146B6C97A5A3F27F0D508"
+                      },
+                      {
+                          "path":  "chain.truth",
+                          "length":  6058,
+                          "last_written":  "2026-11-15T09:55:19Z",
+                          "sha512":  "536BC203C213D8B042261332C2EF2A23CFDE13332B6BB56464493254015D8182AE197DE0746146B387665E216E2541D829BEADBB6192C5360CE3BAA6A731F3FE"
+                      },
+                      {
+                          "path":  "chain_ledger.jsonl",
+                          "length":  2118,
+                          "last_written":  "2026-11-12T21:58:03Z",
+                          "sha512":  "34C558090DAA038D80BB45587C6227F70B2A60B12201B88C91D7787C1943A1F5C0BC48FB98A5D3C89373812450212697CBCC53A0F99DAF34AE50370A518B4C6C"
+                      },
+                      {
+                          "path":  "chain_ledger.jsonl.bak",
+                          "length":  150022,
+                          "last_written":  "2026-11-12T20:55:35Z",
+                          "sha512":  "04AD0423BDB372421367136CBD1BCF891841EF11E271DEBFF0FFBA1DF1BFE808170829E50539F79AFE27B05289D141168A03E9599BF880E93FD031DDD4B6C620"
+                      },
+                      {
+                          "path":  "chakra-damp-sync-ledger.json",
+                          "length":  4572,
+                          "last_written":  "2026-11-13T02:08:41Z",
+                          "sha512":  "8BE1086DE42428DC654429BBA34589BF2C3F95757FE7479F7C2C4232B483429A39FE4B8398FF62150E74A4E0ED97A087413177E97B34003902EE677250002479"
+                      },
+                      {
+                          "path":  "channel_alignment_state.json",
+                          "length":  1055,
+                          "last_written":  "2026-11-15T09:29:04Z",
+                          "sha512":  "D3E2F3338EF43829E89F7B00FF6474719046594EC08F3FEEC2F8C9858A9E6CE9D8B3E77A47EEF6BFD6226C2A96E600B42E51DC1D3C213992EF35F1E1B1FBEA4B"
+                      },
+                      {
+                          "path":  "circadian-bioelectric-clarity-ledger.json",
+                          "length":  569,
+                          "last_written":  "2026-11-15T10:14:22Z",
+                          "sha512":  "766BA36087E9D0B4E9BA9F2770747B894C2043060128DD6A3AC2ECE4DF1A51EF34CF6260583138BB650D0E36F1610A8334FA7A72965A790277B68F05037030BF"
+                      },
+                      {
+                          "path":  "clean_state_verification.jsonl",
+                          "length":  216,
+                          "last_written":  "2026-11-15T10:56:07Z",
+                          "sha512":  "DF0993C3BE6DAC74D6301ED0F29E451F32A515890AD74E0FA8160A0F20B743423BF8D3B6B41608C067CA3DBFE3FA23EC9D0E2B6A0D9CE7CD0388FCDFE545DC4A"
+                      },
+                      {
+                          "path":  "collatz_3n1_contrajectory.jsonl",
+                          "length":  338,
+                          "last_written":  "2026-11-15T10:52:16Z",
+                          "sha512":  "8903ED37DE86BF4E70CB861A356E06E13B47F4C48E93CF93138D4CAE31FF785D8C66C1E7F4E239A8A806C6C2FBD85C17C1633A5F76360DF3F3A74A15BA51FBD9"
+                      },
+                      {
+                          "path":  "collatz_amplitude_rarity.jsonl",
+                          "length":  280,
+                          "last_written":  "2026-11-15T10:53:43Z",
+                          "sha512":  "AE12F2DFF7B6B14D831F18772A883FDAAE3DFA83CEF24E6EE81E3E4A12429C92635C051330C3FF029173DB268D6CFDE4587BE3C7854C9E177CD7BEF026E2DBC6"
+                      },
+                      {
+                          "path":  "com6_hardware_audit_20261113_064942.json",
+                          "length":  200,
+                          "last_written":  "2026-11-12T19:49:48Z",
+                          "sha512":  "F95D2F0C6EEDDA6433E115A7895D909FDFAC90CD9247E5D6ACCE8B1EB140C8E87A9CF61754F2802BC302988DE0D037EAD0A14B81BCE02812427B9E4300200BD5"
+                      },
+                      {
+                          "path":  "entity_manifest.json",
+                          "length":  640,
+                          "last_written":  "2026-11-12T11:02:39Z",
+                          "sha512":  "F5BFC78CFF9C14DAC21FE4E10398621893825D7B8775BC8EB8979F11E13E82B6297678435C1CCA5364502D8D12B12CD81F82FA7698CDE07822BD920D34A6E40F"
+                      },
+                      {
+                          "path":  "esp32_hardware_state.json",
+                          "length":  929,
+                          "last_written":  "2026-11-11T09:02:49Z",
+                          "sha512":  "D6AE12CA35BBE4E6272261A344D73B63AF1F68F2CE9ED0DF0E36FDA5EDEF5AA44A5093A9C308303ECED62F46D1350B0548DDA361D23283B93F46934169A1B7DC"
+                      },
+                      {
+                          "path":  "esp32_live_telemetry.jsonl",
+                          "length":  368,
+                          "last_written":  "2026-11-12T12:40:41Z",
+                          "sha512":  "5E6A43DD50F3ED391A7CF680CF2391ACE7CCB68BB55A6AAB90143A169A4F1AF59DA37C673CAD09516E62188740DE61C3BFB7F57878BBAA91E8986740A7F450DE"
+                      },
+                      {
+                          "path":  "evm_witness_ecosystem_ledger.jsonl",
+                          "length":  437,
+                          "last_written":  "2026-11-12T12:43:16Z",
+                          "sha512":  "9A7C7DB134FD91CE8C3FEC23DBCFCE2695D148A93AD046DDF5207217D773F54BA8C7A94A6C2C43081D5B578913B82458998059A9BF67616488C49104FBEAE85D"
+                      },
+                      {
+                          "path":  "Executive_Audit_Summary.txt",
+                          "length":  1098,
+                          "last_written":  "2026-11-10T05:41:14Z",
+                          "sha512":  "F7AD6B0FAACA4541C6BAAB6F985116C01472D7576950F058386271CA68C875C15C1EF05EE727058A37933CA02C2195F661D9F018B47DF58D9B97D2C2805FCA4F"
+                      },
+                      {
+                          "path":  "fractal_merkle_seal.log",
+                          "length":  1881,
+                          "last_written":  "2026-11-11T09:04:58Z",
+                          "sha512":  "1F9F461CC49A8E59F1C14A2BDE55B9FEBC1BB8E3A7A2CD98D3C21D8BEF5D3B4512E069A2BA4E174196C2999C292D12EE0C68BA0A0FEE8ECA5F77DA7F32EA9DC1"
+                      },
+                      {
+                          "path":  "fractal_tanne_dreamtime_teleport.jsonl",
+                          "length":  1021,
+                          "last_written":  "2026-11-15T10:57:45Z",
+                          "sha512":  "58A19F4137BB11BBD36BC13B887C1DFD783BFB02C6308707B4BD2C529D806CAA535B2447705AE78CE9296B9EAE75A3EF7A1B02335F87E6915E61E10B46F80A0C"
+                      },
+                      {
+                          "path":  "genesis_block.json",
+                          "length":  290,
+                          "last_written":  "2026-11-09T16:08:42Z",
+                          "sha512":  "13FE120C4E1535981A7D26330C0B7D8E1D8A22F7BADB3E2C469B223B96F03BA2B3EC39E4F08549941D1E795561E305EE10F0B74E71629079181408AA36E12705"
+                      },
+                      {
+                          "path":  "genesis_mint_royal_witness.jsonl",
+                          "length":  474,
+                          "last_written":  "2026-11-15T10:46:18Z",
+                          "sha512":  "970B06DEAD5CE5845323FFD17F3AD48D825D453A43ABC766A572348284EFB325ACCB4CDCB0A0A96562F60B3026FB4468B3F81760CBD0E018075A7C8381038879"
+                      },
+                      {
+                          "path":  "git_domain_tags_ledger.jsonl",
+                          "length":  282,
+                          "last_written":  "2026-11-15T10:50:13Z",
+                          "sha512":  "D2B6CAA357359A652EF087BEB811F8962A65788A56B9D5ED77A2B9715E2F8DC21FB771379323A405734A9AA4EE4C7DD0D40624E01E74F99C29DCCCDC9A96803E"
+                      },
+                      {
+                          "path":  "granular_weekly_payroll_ledger.json",
+                          "length":  1415,
+                          "last_written":  "2026-11-11T09:25:30Z",
+                          "sha512":  "1B153B1189B7E402701A366F274D8960DC54ABA1A64D82967022FBB0EF9BBE69B91264014A9C687B18DED72F69C36C3855623179B59D4017974AA3F42EAA659A"
+                      },
+                      {
+                          "path":  "Invoke-AutonomousSovereignSealer.ps1",
+                          "length":  10913,
+                          "last_written":  "2026-11-15T09:47:13Z",
+                          "sha512":  "1C2BC9A878E1A84997F87AB3F403C11FEC694F6ABB073183C208BDDC05D85F38B9CCDE1283A73E51EAA8BEC8C63881C64CE18FFABB0D460EFA947300D8E474B0"
+                      },
+                      {
+                          "path":  "irrigation_thermodynamic_lattice.jsonl",
+                          "length":  273,
+                          "last_written":  "2026-11-15T10:41:38Z",
+                          "sha512":  "02FB34BFAE48650009854ECECB4A166413BB8CD6F799CE26508C1C313DDC7A0BC05DD94B66D20227CB40A684C75A799BB6A0B5F07FF73B941C016FA1A4798EA8"
+                      },
+                      {
+                          "path":  "ledger.json",
+                          "length":  463,
+                          "last_written":  "2026-11-09T16:29:14Z",
+                          "sha512":  "99B3F697BED4D968212DDFE1A1AD02A04092F002CEB54DC01195A35C86FBBDE034CA86E03D145CFA6590FFD2803EA455949FEE9D23CC117FC8EA8AD9F28F18D9"
+                      },
+                      {
+                          "path":  "license_rhythm_embedded.jsonl",
+                          "length":  618,
+                          "last_written":  "2026-11-15T10:58:39Z",
+                          "sha512":  "C1037C730D1352D18E155430C20EF3DCF11A134E5F556255961F5BD275EF53DFEF473F8E3BCBFC9DA3570E789B9AD03C3707EAD477D2E05E5D95A782BDA24640"
+                      },
+                      {
+                          "path":  "master-1qunit-bridge-ledger.json",
+                          "length":  782,
+                          "last_written":  "2026-11-13T02:36:42Z",
+                          "sha512":  "3FD14F94E57B721B037AD8BCAC3EEEADCF4E80C732F32D4D01B7CD0028021C1140CAAAC817CBE707FC9C8A4BB2FBFACA2A1F8E232DB7EC0D50B387EE8353FB63"
+                      },
+                      {
+                          "path":  "master_alignment_lock.jsonl",
+                          "length":  287,
+                          "last_written":  "2026-11-15T10:49:24Z",
+                          "sha512":  "A710058684EE8E664D88EF1F0047D27088C163FC0B9262B916CFF69B72E2DCC802AACFFBE83464733B88A069701CAC9127B47A9252EFDFB7C1E3032C53E78710"
+                      },
+                      {
+                          "path":  "Master_EcoSystem_Unified_Manifest.json",
+                          "length":  3610,
+                          "last_written":  "2026-11-15T10:28:39Z",
+                          "sha512":  "35792C801DA4C7F8F6DE910D273E6DFB01B0AB001D466FFEE9B445C1BF972C8E49C281A7BEB97D650F322ECA8C9ADC3E1BDA7B8648E5922F5A165EAE507D78AF"
+                      },
+                      {
+                          "path":  "master_root_hash_alignment_seal.jsonl",
+                          "length":  476,
+                          "last_written":  "2026-11-15T10:33:16Z",
+                          "sha512":  "38EAE606920D7B4FEF989C80C38E9B4E5844091637B48BD11B3BCC4C5EEDC0DFA6B1B51FF0D147085395D835435022BF2132EBFFD7A582C1FB86FF323978566C"
+                      },
+                      {
+                          "path":  "Master_Sovereign_Harness.ps1",
+                          "length":  4276,
+                          "last_written":  "2026-11-09T17:03:11Z",
+                          "sha512":  "D7A376D0D0E6468583EE400E4CDC8A447596E7370CABBA28C1E87289019AF04BEE40BF843691009141F99DCC877AA584FBB285207845423BBC9DDBFFD8DAE3F3"
+                      },
+                      {
+                          "path":  "Master_Sovereign_Harness_PS51.ps1",
+                          "length":  8046,
+                          "last_written":  "2026-11-11T06:09:14Z",
+                          "sha512":  "9EF7AF637909E2541C37447273339274B5100E2F12750EC6E0B1E268099387B5270388AE22B68CD00110F7A19F0BB0E81936E73B9B101B0B972C12FCB3169998"
+                      },
+                      {
+                          "path":  "mathematical_reconciliation_seal.json",
+                          "length":  653,
+                          "last_written":  "2026-11-11T09:28:00Z",
+                          "sha512":  "D128493B8BB2BE6FA2B770F4D9A92648D3140DF4E1E7FB71B27036B5B7EE02BE1A8123D1AAA3B2A2A509AEBC056CF4C1612BBFF2810FDBB615B54F34529F7655"
+                      },
+                      {
+                          "path":  "MerkleManifest_Seal.json",
+                          "length":  1402,
+                          "last_written":  "2026-11-07T11:37:03Z",
+                          "sha512":  "8C185CEED9FEA529031D1A86432861B5DFF1D99AE654268C8B0169FCFBCCD662A22C073400228F43E8C2B259FE86A597017BD13DD2C6C730D87C562E0977192C"
+                      },
+                      {
+                          "path":  "merkle_chain_ledger.jsonl",
+                          "length":  142,
+                          "last_written":  "2026-11-07T11:37:03Z",
+                          "sha512":  "3853B1912D3E9826CEAF54B955BE395C35414446FC55A83605BBA400D162C4E7365B4A670F85E5FFC4E9C35E249AD74EE0370A9564FD73366B2AD3682D132D46"
+                      },
+                      {
+                          "path":  "merkle_dag_lattice.jsonl",
+                          "length":  555618,
+                          "last_written":  "2026-11-15T10:12:02Z",
+                          "sha512":  "79B51F2CC08CDE58F6FE16958EDFFFC3C2C16E159CFB680DC01446E1AB5CCF4443498946861FDB79CD25A1AB67F125783F81A2F98200D7F122D84F474D489B76"
+                      },
+                      {
+                          "path":  "multichain_settlement_mesh.jsonl",
+                          "length":  2515,
+                          "last_written":  "2026-11-15T10:44:10Z",
+                          "sha512":  "41760DC44ADDC0CE00990EB55E01E20CB2BCA7A5B9BC053700D079F4D063B8F23CD5B48681CE30C245FD479E0A932C1A83685AD2B997604EE58B9E17B37F390A"
+                      },
+                      {
+                          "path":  "nasa_quartz_flight_telemetry.jsonl",
+                          "length":  634,
+                          "last_written":  "2026-11-15T10:55:26Z",
+                          "sha512":  "467AF7667884E770FF70129911F0E615710E37F8124344728A2F3B6F880396B171C34EBC66D3BEB72DB452ADB9B4E7275AF83720EC162C1182495256224F5885"
+                      },
+                      {
+                          "path":  "oracle_erc721_erc1155_shards.jsonl",
+                          "length":  597,
+                          "last_written":  "2026-11-15T10:43:20Z",
+                          "sha512":  "3E5D7CB7CBC543D63D032D63DBF1BDA1EF37584898D32472D536E299E329D2AA840A28DEBE15A89908EE747BCCE4ECE7511E191759BC1D90BD9163136F4558EC"
+                      },
+                      {
+                          "path":  "Parse_Carina_MerkleTangled_Stream.ps1",
+                          "length":  4037,
+                          "last_written":  "2026-11-10T08:08:29Z",
+                          "sha512":  "B3D1E5ED9594DC8737EDA01FA84CFFDEDA8FB3D72ED8BF1A0A159FAE2BBC49EDE13E0047515B02BB56F7D604F0CB88179018EFD9EBD97DC4CA3334862DF7E3C9"
+                      },
+                      {
+                          "path":  "periodic-chon-72-ledger.json",
+                          "length":  19027,
+                          "last_written":  "2026-11-13T02:09:44Z",
+                          "sha512":  "9B2AF34D8C0995F7B0AD2FB763B699894BF35BAEEEA625496006ADEBF7B4CA53C1D4DB8A93873C288BE139F719F0A0272BF5B33AD4EA83BC88749DB1E7D19F94"
+                      },
+                      {
+                          "path":  "powershell_51_sovereign_execution.jsonl",
+                          "length":  441,
+                          "last_written":  "2026-11-15T10:45:30Z",
+                          "sha512":  "B7C8626EA169BC1A4E4AC05DF61CBC3C87CCAF533C4AC19D001FF32E7B898DC2D76A05A6E492536EE7B4265BE80CB436912E758031A3AF9ADAEBCAA8A84988FE"
+                      },
+                      {
+                          "path":  "powershell_to_termux_bridge_manifest.json",
+                          "length":  563,
+                          "last_written":  "2026-11-14T09:21:54Z",
+                          "sha512":  "DDE3B50C4514DC616E2CE9FA5FF158F238ABE07B29BBECBFADEF65E9DDABFFAE41F7DF9B378D06E2A3C1F89B8129C23555B30D3B8193F1D867474DDE196A26AA"
+                      },
+                      {
+                          "path":  "power_shell_audit_manifest.json",
+                          "length":  4895,
+                          "last_written":  "2026-11-10T08:39:18Z",
+                          "sha512":  "424D15159402CD9FA6C22BCB986E5D5E7990A8BAD5A8ED1902C44D5F21C86992459D311EEC17ED6B9A01A7EA49C53C2E8703E745CF541C809460C625F8C569B4"
+                      },
+                      {
+                          "path":  "Professional_Payload.json",
+                          "length":  2907,
+                          "last_written":  "2026-11-12T19:55:04Z",
+                          "sha512":  "7CF307005423D4C481EEBE6F53F8BFD4AECBFED90574C1F752AA72D187D323A241491985C0B7FCF8DC79967A30E181998651BC1B137FC4339B64429C8F5ACE5C"
+                      },
+                      {
+                          "path":  "ps51_sovereign_heartbeat.jsonl",
+                          "length":  247,
+                          "last_written":  "2026-11-15T10:48:12Z",
+                          "sha512":  "98C407FFAEA926093A2C0DC4117F9B3E8A08E1127425700EF1CAD90AFEC8FEF22697ABDFCF4E3A7431AC2EBEFCB25CAC320B5AD898FDB8169A869A2B31861B06"
+                      },
+                      {
+                          "path":  "pty_tld_telemetry.jsonl",
+                          "length":  7274475,
+                          "last_written":  "2026-11-15T09:51:42Z",
+                          "sha512":  "4A6004E1FB3764D0C07E5EA115A76083ECD3F59B9A0549776910B57C77BEC7C5518608BCD1343409BD20E87219A2581A666C359F6BE1163294E3AD964AE7AE16"
+                      },
+                      {
+                          "path":  "Public_Compliance_Summary.txt",
+                          "length":  1350,
+                          "last_written":  "2026-11-10T05:58:40Z",
+                          "sha512":  "ED135C5140EE4491AF71A8E2D4C67E8E8F43DF3E9E0788F68E6647130DCFE83DE32780586D08BCD7CB765710214DA3DBE8559AAFA9C11B11E25E194E65745D9E"
+                      },
+                      {
+                          "path":  "quantum_alignment_state.json",
+                          "length":  1092,
+                          "last_written":  "2026-11-15T09:27:07Z",
+                          "sha512":  "BCF18E0CC3788C8B6DA5A4961AD55898F4C24E3A3ADB270F1FA83A2F7FA28EC5367AD1E9392EBE4516989E49B161AA0AF4947B2ACAF8D27BE8FFF7C805889E26"
+                      },
+                      {
+                          "path":  "qunit-render-pipeline.json",
+                          "length":  743,
+                          "last_written":  "2026-11-13T02:10:29Z",
+                          "sha512":  "6C25F6F869DEEC13FDDEF81F4E6808E7EB653B7C4642477C7A682668E3F9092D4F953BEF8558B2B94936E297D394394129C6297BF99BD85D0EB2826B54590BDE"
+                      },
+                      {
+                          "path":  "reality_amplitude_verification.jsonl",
+                          "length":  209,
+                          "last_written":  "2026-11-15T10:59:40Z",
+                          "sha512":  "EAC32D921EC9640B2D0E14820CB37DD15039791E7D6E552EABDE6CD85AF88BB16E1D69E8395BFE200D975B2AB069B34D57F05D7750054CD6053A78BEA91C21FA"
+                      },
+                      {
+                          "path":  "robdoe_cockpit.js",
+                          "length":  4971,
+                          "last_written":  "2026-11-12T21:37:55Z",
+                          "sha512":  "F7AC5FBB5D923D5A1A6A401A33F42B5ED6C76F67FE2D5BD439AF58D01AED19AA96FD7A8015068F2604890DC7B14F3471CC63ECA2C4C36E301F7ACC7AD6D2E4C0"
+                      },
+                      {
+                          "path":  "robdoe_pty_tld_state.json",
+                          "length":  1006,
+                          "last_written":  "2026-11-15T09:26:10Z",
+                          "sha512":  "36A79C2B947C7152B95935059EBAF9D8BAE167382B19CB170E4F973F3D980B154F884FA17DB2F6EB14875E188BC5E08BF046EBF0673B9D4466510F521BE0163F"
+                      },
+                      {
+                          "path":  "Run-Ascension.ps1",
+                          "length":  8726,
+                          "last_written":  "2026-11-12T09:17:51Z",
+                          "sha512":  "C399A083624E4C2686C104ECEDAB4930D5DF800DFBDFDB9E93C228F6DB1D38B96B32419EECCE0C2F60E0DBD38AB971BA236C50AAF5F1D8E55B0311FA6ABE7C40"
+                      },
+                      {
+                          "path":  "Run-CharityTrinity.ps1",
+                          "length":  3299,
+                          "last_written":  "2026-11-12T19:51:31Z",
+                          "sha512":  "7AD8EAA17E3FC02287711DF71B137A7CF5FD8826365972BFAC6EAD7EF1F80175591337533A563168651C25B36AA3F491DE8CE4CAEBD67F4D5DB4B122A67825F1"
+                      },
+                      {
+                          "path":  "Run-MasterController.ps1",
+                          "length":  2683,
+                          "last_written":  "2026-11-12T19:55:01Z",
+                          "sha512":  "14E145EBFD538F769EFA2AA7AC87814681434DC97A0B03187DC229206BD6202F29DD21C5714DDEF60CC67805F7EFC6A5D071C79C8EA42DC9427077CB27C63582"
+                      },
+                      {
+                          "path":  "Run-RegionalMeshAgent.ps1",
+                          "length":  8703,
+                          "last_written":  "2026-11-12T19:47:20Z",
+                          "sha512":  "E2CC201E53A487862F5E4E75D86050C1B41985673FEBA2F69745AB1967E8CE04D367A6B79718371A898AD98065C581EC65C45C0E406FBF0120EAFF253EFC8E86"
+                      },
+                      {
+                          "path":  "Run_PTY_HUD.ps1",
+                          "length":  5010,
+                          "last_written":  "2026-11-09T20:21:13Z",
+                          "sha512":  "EA4FDF72463E135A20FD8E11C9156735261DFFE26E264A4E43A72DC948DF8F9B1AF45E6EE5C57C62856B2B851EC9C2FC5EEBBABF3A41B3476C3D1D0C3F28E2A7"
+                      },
+                      {
+                          "path":  "seven_chakra_internal_clarity_scroll.jsonl",
+                          "length":  2517,
+                          "last_written":  "2026-11-15T10:42:32Z",
+                          "sha512":  "E9C4D5D20CE4C3BC20F3C822C3463265F3C4251912A829B45AAA442D6F4C4CBF1019D1EC7DC8AF04F08559E36889B504B8120AEDB123B8595EEAED233340C001"
+                      },
+                      {
+                          "path":  "six_year_block_payroll_ledger.json",
+                          "length":  5026,
+                          "last_written":  "2026-11-11T09:29:13Z",
+                          "sha512":  "6C9E892FE4CF999AEB94209B772E6BD21204112BAB917E511884759ADEF2FE72354F6D844347A9EF61588B766EAEB3F1A3F2DE34A04558BE076F9681912E58AD"
+                      },
+                      {
+                          "path":  "SovereignDarkMatterUnitManifest.json",
+                          "length":  486602,
+                          "last_written":  "2026-11-08T03:30:35Z",
+                          "sha512":  "D040E879E01CA6F54D45283433F048751903730C9D7EADAB6BF3458228AF17A35D162167ABAE7A5B870F630C321DBC0DF60CD2619814F8BB36D4B6A06000EC51"
+                      },
+                      {
+                          "path":  "Sovereign_Byzantine_Harness.ps1",
+                          "length":  4528,
+                          "last_written":  "2026-11-09T17:08:15Z",
+                          "sha512":  "D2BC06ABE2673A660DE719CFC638685C81A877594D65B36D1CA9EF1C6F204F70307A611FB0EE688370ABA0E3DE3E3F7C64F2A643E6C514D858E25DF3139E4065"
+                      },
+                      {
+                          "path":  "sovereign_engine.py",
+                          "length":  1294,
+                          "last_written":  "2026-11-09T03:56:08Z",
+                          "sha512":  "4160CD8D5EDA34179D29CB1E0FC67ADDF9DDBCC38B572783365B3F604B66C34F2FC29F4240648B1D8801A895F2768B82C47E59C180BA09ED16BC366A3ECDD8B8"
+                      },
+                      {
+                          "path":  "sovereign_reel_audit.jsonl",
+                          "length":  3768,
+                          "last_written":  "2026-11-11T09:12:03Z",
+                          "sha512":  "91CDA50D0DBE2AD98DE8FC8524C1F570D4B60192D9A9629EF32EDE69F9ADB9A9AF85E71874C89FD01F639847E68587ADA8BD0A576C8C3DEF005530C9433BDFD3"
+                      },
+                      {
+                          "path":  "sovereign_token_ecosystem.json",
+                          "length":  3265,
+                          "last_written":  "2026-11-15T09:53:06Z",
+                          "sha512":  "ACE5E989BC0316BB09A8A86CE09B772CAC239EEB3332225D2032AC440719D2661888B34CA80C884A38426116E428D064AE28363522F290D49EDCEA3C890A3BD8"
+                      },
+                      {
+                          "path":  "state_audit.log",
+                          "length":  1703,
+                          "last_written":  "2026-11-07T06:30:44Z",
+                          "sha512":  "39DEBA4BEF195146007B3A3732C8F9AE4001F0A80D7DB0E8D1434FCA5E4CA42DB9560EC2FE630459DD1B34C2B86C5E60DC72432656F9B17AC0F6EFDD9A80A830"
+                      },
+                      {
+                          "path":  "supreme_entanglement_audit.log",
+                          "length":  5050,
+                          "last_written":  "2026-11-15T09:49:08Z",
+                          "sha512":  "EE8A42C5059363C99E7BD76E6E7F324C380983C80432EEEE382111640D43809197E4D3A5D478A08E82564A98F61090C150D8E7642CB1E18C2958CBD1C6A56D7B"
+                      },
+                      {
+                          "path":  "ultimate_sovereign_alignment_state.json",
+                          "length":  1342,
+                          "last_written":  "2026-11-15T09:33:27Z",
+                          "sha512":  "CA96DFAE4329028C9DCB20806A956434F0E92C3CE5A050BEE42A17FE108BA70BA2F381AEAAEB8467BCB43CE5B8055E6B2565A400C91F156371982EE073183BD8"
+                      },
+                      {
+                          "path":  "unified_crypto_root_alignment.jsonl",
+                          "length":  787,
+                          "last_written":  "2026-11-15T10:28:38Z",
+                          "sha512":  "2EB91E8D2A95C549BA370C513C991F3A9A914764E1219D39E73CBCCB76EF848CC73DC04485AABC027DA7E07DD2E907A1049E18E84ED97C39A8BD003BA664CCE6"
+                      },
+                      {
+                          "path":  "unstoppable_domain_portfolio_ledger.jsonl",
+                          "length":  9730,
+                          "last_written":  "2026-11-15T10:38:03Z",
+                          "sha512":  "BC56B06409B9B22BEC23DD5F014823D547F6FDCCB68545EFA194AD022D8AA29DA1C7BD1FDEFF74C1A12106E51329AFD57E1B2C9FBC79EED4619CF5341BB8C606"
+                      },
+                      {
+                          "path":  "vault_audit_attestation.jsonl",
+                          "length":  597,
+                          "last_written":  "2026-11-12T19:55:01Z",
+                          "sha512":  "6421A07BFBAE0A90A806DE89F751C92DBFCC392B29860D5FC5AB28474D66EB80B310E177A798F3354C3200A5DC2D52274723FA81444F3D8E6AA908F6434C6547"
+                      },
+                      {
+                          "path":  "Verify-SovereignState.ps1",
+                          "length":  4635,
+                          "last_written":  "2026-11-12T11:37:52Z",
+                          "sha512":  "2668097D584985932D91C111418C113CB9BD3A93378D12162D28CFFFBA46C27D2FD07781858B55B5D1475EE5202590A384C1864DA2FFB8A112492799A497A700"
+                      },
+                      {
+                          "path":  "Verify-SovereignVault.ps1",
+                          "length":  8624,
+                          "last_written":  "2026-11-12T19:53:42Z",
+                          "sha512":  "637B75F2E64926FFA42C20C567EB43BFC1C8090379065DDF9F697F1A6CE35ABA89552BB640178A7FEFC3E6C3F0FD857963CB416B897923B48933DF0CF5AB5FC3"
+                      },
+                      {
+                          "path":  "Verify_Ledger.ps1",
+                          "length":  3006,
+                          "last_written":  "2026-11-09T20:13:53Z",
+                          "sha512":  "11917FDD26A8D4A8204B6EDB19490E93497925525274EA13335A25BF7CCCDBBC9D27639BC0269A791877D4BB3D3FCEB69669186501799CBE5C367A1DEB59A0FA"
+                      },
+                      {
+                          "path":  "Verify_Legal_Ledger.ps1",
+                          "length":  2882,
+                          "last_written":  "2026-11-11T06:08:43Z",
+                          "sha512":  "C9BBD7E87DB3929A31279711E4603FDC3900C752EF4147C031C97963AE834877A3794787160F9AC875C146F0D5E4EE70F917DE271F4153FF755AC2B9434A4A0C"
+                      },
+                      {
+                          "path":  "voice_activated_listener.jsonl",
+                          "length":  261,
+                          "last_written":  "2026-11-15T10:52:49Z",
+                          "sha512":  "D55C62CE866ECC7AF6ADF209299D8768E8F40333FB9549B1859DE3726BC8BEBDEA5BBAB396904F1B1FC333789E81BA1B8257A2630CDDEB6F26AC5D0B46F71687"
+                      },
+                      {
+                          "path":  "witness-manifest.json",
+                          "length":  13119,
+                          "last_written":  "2026-11-12T22:45:37Z",
+                          "sha512":  "4C44FA2E04CDD50B190D490B2B03B45004DA82D216E5900200A20117983BC23E9221E9781CDBE086FC378A1A134628AF59BFA44BCB10AF10721875E64DF7BE83"
+                      },
+                      {
+                          "path":  "workspace_integrity_audit_20261115_205211.json",
+                          "length":  48765,
+                          "last_written":  "2026-11-15T09:52:12Z",
+                          "sha512":  "0A8F73B9600E8D6FD66A462E2ADA69AB720A9BF211DBD55D85BC1889BDE3F80D669C80943A5A3A5FC4BEC15776B784BF2B9982296632611FCC676931BC0CCE36"
+                      },
+                      {
+                          "path":  "workspace_state_verification.json",
+                          "length":  541,
+                          "last_written":  "2026-11-11T10:18:00Z",
+                          "sha512":  "44382B287BFA58206F4D8D7945195616C941B5EE418FD9E1506824924905095D02436A1B3E81042B164B2A0AD298E94546092B1EFFAA62049664C51BB63F52BE"
+                      },
+                      {
+                          "path":  ".github\\workflows\\lattice-ci.yml",
+                          "length":  931,
+                          "last_written":  "2026-11-09T05:45:10Z",
+                          "sha512":  "DECEF2D0D94069C77DEE776B690FA4A6D77F874CA36CD295712A4B99931F81554F4C878B59F38D5CC61AB9639D35813A44357418C00F21A83E417785479BB006"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_01_Bridge_State.json",
+                          "length":  901,
+                          "last_written":  "2026-11-07T03:53:45Z",
+                          "sha512":  "3452D560C14E68CD72C995EDDFC21B6D94558B5DB47970798726A66221B3F99F2296D7A05393065100B5EF42F22ECAA44134B3A124889603621C28EA7CE2DD9A"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_02_Merkle_Root.json",
+                          "length":  457,
+                          "last_written":  "2026-11-07T03:54:20Z",
+                          "sha512":  "DB4B98950DB6BC8B57CBC12924C58369784529A1BF4C2D6D068FDDF63F994FBF1E31C80FC88E5F471BDEC86F664C409114DABC24D1244FA20A50735A689098EE"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_03_NPP_Alignment.json",
+                          "length":  1364,
+                          "last_written":  "2026-11-07T03:57:36Z",
+                          "sha512":  "94800B5EAD2CC746D7E1A68CE611F614BF852CF87B73A1244E961F1310074DF4C9C48158F3B95E9205EBB0C76E99E7A20F779369148C514951997A2265FE2D71"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_04_Backend_Web3_Alignment.json",
+                          "length":  801,
+                          "last_written":  "2026-11-07T03:59:08Z",
+                          "sha512":  "37F136D4BE0E21B77C0CCFCE40F294DE4845078D1491C17B2B71B801FB846AF61F9AFB5213AF6A027DC85A259B194D158F9227E38C117D745BCB5C9DA1AB6A24"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_05_External_Witness.json",
+                          "length":  541,
+                          "last_written":  "2026-11-07T04:00:24Z",
+                          "sha512":  "8376EBEC982997ED2A89F1C5417E7F4502A8B09FBDECC85D100A82050D6099C925B73620229A64F6DCB3E4DF8C4D1C202C523DADEAFB2DDA3982C712370E72E1"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_06_Crown_Legal_Charter.json",
+                          "length":  1011,
+                          "last_written":  "2026-11-07T04:04:32Z",
+                          "sha512":  "AFED12DCDCBA120D8A732DD62FCA65E73DE835509EC6AF69ABCDEB33C50BC7F9DE7C6141173A5119B914D7BF96BC0251995BB0CFC3BB3CD3AF48A13DEC91CE23"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_07_Commonwealth_Ping_Witness.json",
+                          "length":  1169,
+                          "last_written":  "2026-11-07T04:06:18Z",
+                          "sha512":  "E14A737FE2F09C4754605F5B0284A22F1C0A26AA88EBCF3D569EB142CC627AD531A1CB9F054BF56431A4A441521707B8AFE5511DC0CACF75D34C46D89F9B6E61"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_08_Check_Pool_Audit.json",
+                          "length":  600,
+                          "last_written":  "2026-11-07T04:08:27Z",
+                          "sha512":  "483FC66A6C7C02E561BE9EFCBC099BCBF8D5444472DBA29882ABD3C804C74E20BF60830C61D21F4E984C83A5C3280BC5CA5DAF84F998B6646D242E0B15CA6F68"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_09_1Qunit_Liquidation_Flux.json",
+                          "length":  585,
+                          "last_written":  "2026-11-07T04:11:05Z",
+                          "sha512":  "5B01CC2F5FA76FEAC350D3A30825D90ECF4A756F264D7D027ADF840EFD50EAC3ADA4D9D44A112B9DE80DFFB93FE155D3B197DD17C4E2A560E4063C9EC00651ED"
+                      },
+                      {
+                          "path":  "Blockchain\\Block_10_MultiDomain_Attestation.json",
+                          "length":  588,
+                          "last_written":  "2026-11-07T04:28:02Z",
+                          "sha512":  "0BE52501A7D10A1EC57983F05E746E478CF8B89B82A0B14E01F7FEBDD1B870859FD1159B75EF95DB574C98363FEE10585C5CDA0EA8E767A8F71754D993866AF5"
+                      },
+                      {
+                          "path":  "Blockchain\\eshay_xyo_event_ledger.json",
+                          "length":  3407,
+                          "last_written":  "2026-11-05T18:10:54Z",
+                          "sha512":  "30A549D1D6A01DD3AE4A67A7E9FB058C9902E8186FEE11DD101DECB8B0E72244E013ABDC63F085C809FD3ADE2418286CDE87AA04FD9403F4249706C6A4A39986"
+                      },
+                      {
+                          "path":  "Blockchain\\Genesis_Block.json",
+                          "length":  451,
+                          "last_written":  "2026-11-07T03:51:51Z",
+                          "sha512":  "38215B8F2ABDCAE059AC76B53C4D24327D729CD9F95C3BC165749A6313F5F8F4816A0979E7D9C5CEA9964B92950B02F6930B055AD75486954D8E12EF22560EFE"
+                      },
+                      {
+                          "path":  "EntityManifests\\dockerhub_bio.txt",
+                          "length":  114,
+                          "last_written":  "2026-11-12T20:26:44Z",
+                          "sha512":  "E91B2FBB8B5726DA1E91C2A31F365F2599EF29EB923FD3474ADCC0E609CF9196F307AE8045DDEE35AB951AA77CA9DD48450E514EA1218F3E1FDB10D1698BA2E7"
+                      },
+                      {
+                          "path":  "EntityManifests\\entity_profile.json",
+                          "length":  531,
+                          "last_written":  "2026-11-12T20:26:44Z",
+                          "sha512":  "28688899D4BCBA333C1D005C5E61DEBAE4D5FDB3194138F1B94C3F87D936D299DA097653E68E72509AFF480E915213ECC4FBA84DBA20ACB87D03C7CFCB658DCD"
+                      },
+                      {
+                          "path":  "EntityManifests\\README.md",
+                          "length":  405,
+                          "last_written":  "2026-11-12T20:26:44Z",
+                          "sha512":  "B26447DF5B1FE305B7A7C96B4D95EC0EF5F522E6795A101E0D42BDB75263B22B6EABF2D2EB7E26C8E4CCBBC8BF3632ACFA51491890132D6F7E0918D0D0D17A1F"
+                      },
+                      {
+                          "path":  "EntityManifests\\ACNC_Compliance\\charity_governance_manifest.json",
+                          "length":  360,
+                          "last_written":  "2026-11-12T20:50:50Z",
+                          "sha512":  "1149912AE3D9D2F31E3ABBDC0610727FF6B20FA030712E9816D4CF625C457443DCE43B89B180DA3ED6F581D888B7238C6FBF499E122743B655A44EF7E7B5943A"
+                      },
+                      {
+                          "path":  "EntityManifests\\NPP_Compliance\\NPP_Infrastructure_Seal_Manifest.json",
+                          "length":  1137,
+                          "last_written":  "2026-11-12T21:11:20Z",
+                          "sha512":  "43884776584425C86DC058991D4AC3179DC6640DEF81953083394F70107F66D457CF8FEA9FC7B5475DA9DB070FD77F2CFFD82ED05886EBEB6A08A04D89D76623"
+                      },
+                      {
+                          "path":  "Exports\\master_charity_report_20261113_072809.json",
+                          "length":  25701,
+                          "last_written":  "2026-11-12T20:28:09Z",
+                          "sha512":  "83965F8D01D3BC1F68AF5515AF612631019A948ADA97152252ECFBD8E219419E8885F022409CFE597BF3104F30F83D76A2FA7BC3BD44EF5CE39BC414703E1DB8"
+                      },
+                      {
+                          "path":  "Exports\\master_state_20261113_072929.json",
+                          "length":  1901,
+                          "last_written":  "2026-11-12T20:29:29Z",
+                          "sha512":  "78FD1F86F8F6CE62156B5AD4974FBC7361043A3CE08071E55423AF3AF72E1A438EF2E4E991BF86D898283E26EFCB0174DE58617FBD91E6F0BC45A13E0D917CFC"
+                      },
+                      {
+                          "path":  "Exports\\Public_Portals\\index.html",
+                          "length":  2457,
+                          "last_written":  "2026-11-12T20:50:50Z",
+                          "sha512":  "7AB79D4F45BAECB72B36AF905B5389DCCC4BFD12B5DB2832B0A1D353A86D31D2FBC3DE30EE3F5891C6833BDB1D9532279DCD76520E98BBB46FEC081E4830C3D3"
+                      },
+                      {
+                          "path":  "extensions\\sovereign_perimeter\\manifest.json",
+                          "length":  270,
+                          "last_written":  "2026-11-11T07:25:59Z",
+                          "sha512":  "61933EBEFDD70AAEA55A9FF37194177434CFDCE94BACEA2FF7CBE9FD45559C5F86374B3348C9174F1868685F75A661249C2A02ABE385D155CD5E943A14341DB6"
+                      },
+                      {
+                          "path":  "extensions\\sovereign_perimeter\\engine_core\\haltron_core.py",
+                          "length":  530,
+                          "last_written":  "2026-11-11T07:25:59Z",
+                          "sha512":  "6EF9695044048852C5970C368B1765190D22084E41193693CCF9177AFDE63F8A899A1AEB511EF1FC497DE61E4DBDECDE03E3D47541332673D4FB5457CC0DED82"
+                      },
+                      {
+                          "path":  "extensions\\sovereign_perimeter\\engine_core\\platonic_algebra.py",
+                          "length":  735,
+                          "last_written":  "2026-11-11T07:25:59Z",
+                          "sha512":  "09BCC8A4D8F0BBDEE1D54F9DFA417B4DB700E7B798F43126B549D09E4EBFC5EE79CD5137C0E9E7A399D667514B4140B6454B83FC2BA561C3806E35B8CE5F44C4"
+                      },
+                      {
+                          "path":  "extensions\\sovereign_perimeter\\engine_core\\platonic_core.py",
+                          "length":  420,
+                          "last_written":  "2026-11-11T07:25:59Z",
+                          "sha512":  "2298D1CD81FB284D91AC55E41C1D826BCF50455CF6EC1D95D20FF2A776D5B64224CD0487B414FF30A8A3A8800CEA98DCD1E480AB662B67BF5CC0B1E04417CA96"
+                      },
+                      {
+                          "path":  "extensions\\sovereign_perimeter\\engine_core\\zha_chinese.py",
+                          "length":  599,
+                          "last_written":  "2026-11-11T07:25:59Z",
+                          "sha512":  "05DC96DF61A22A24AB4E7F398F527FC9CA9FF4F64EF1DDA67BF8100A2A8693A8710FA0E7A4B8CD0F1608776B34198354D29153E787103BA5EF7D895C9DCD4016"
+                      },
+                      {
+                          "path":  "lattice\\docker_blockchain.jsonl",
+                          "length":  231,
+                          "last_written":  "2026-11-12T20:34:28Z",
+                          "sha512":  "CFEA4CFE048CB3A4712E036D5B84D71EE02F30F18EC875684A899384D9EDF90D0F568F2A9D3DC6BECB0EB9E5F7F6254DE60192C2EBE0ED39B58A31C9F22D93EF"
+                      },
+                      {
+                          "path":  "Matrix-Ledger\\MATRIX_JURY_LOGS.json",
+                          "length":  13363,
+                          "last_written":  "2026-11-12T21:58:03Z",
+                          "sha512":  "39C6EDAF7FE32A92E26AA1E533D87936C88D3E7CAE28C0539FAC7B8E09F10BD86F2877C5C90B96D31F7F8305FE09E435F8284DDC334F00E826DDB8C630E5B99C"
+                      },
+                      {
+                          "path":  "mesh_outbox\\charity_root_audit.jsonl",
+                          "length":  282,
+                          "last_written":  "2026-11-14T04:48:40Z",
+                          "sha512":  "3AA5D60855B330AC511948AC32D01852C7CAF2EE6A65BA9F80E3C335A00CA6BAB274A90952FC35B9768FE7C2414A3796CBBEC96088800308D96FA22C3A626E68"
+                      },
+                      {
+                          "path":  "mesh_outbox\\chinese_zha_integration.jsonl",
+                          "length":  313,
+                          "last_written":  "2026-11-14T05:18:05Z",
+                          "sha512":  "35AC7B7A7C8D73894C5FCE1F4A8013F48AB0DCA4D7A49686399B2623652B31BC16A44F61A3B6B04E186F190BA478EAB585F836872111F849B249B4BBD0728F34"
+                      },
+                      {
+                          "path":  "mesh_outbox\\chon_dark_matter_propagation_ledger.jsonl",
+                          "length":  477,
+                          "last_written":  "2026-11-14T09:17:06Z",
+                          "sha512":  "82DCC85AB2770474CE6B9CAE040DD0CAAEC21564E5DA3FFE2906827B5999A38730F31FE0FA68241162CACDF79C59D210DB2684C16C9CC4EC0D2161515A62FF13"
+                      },
+                      {
+                          "path":  "mesh_outbox\\ecosystem-tie-in-ledger.jsonl",
+                          "length":  1012,
+                          "last_written":  "2026-11-14T09:14:55Z",
+                          "sha512":  "D4C57E92FA95487607F0D87D078EDC063EA6C5652F4F98AE2AE09D4AE558173869AEEFFB29BDE3351C4ADAF0E9DAF9299F20EE76F90140AF4074C16B1A2CD315"
+                      },
+                      {
+                          "path":  "mesh_outbox\\entropy_aero_irrigation.jsonl",
+                          "length":  581,
+                          "last_written":  "2026-11-14T09:34:24Z",
+                          "sha512":  "0974CD049C0FD670BBA4B2755EECA9AE2514B44AB29E2ADC43480A6EBEEBA1C5B73DA2D6FDA23FE423573103E956A696547E21965147ED53D9D0F7F66E8E6306"
+                      },
+                      {
+                          "path":  "mesh_outbox\\global_chromatic_firewall.jsonl",
+                          "length":  302,
+                          "last_written":  "2026-11-14T05:08:43Z",
+                          "sha512":  "74DD2FEFF623DE992DFE8378489DC917636123ABAB76F72CF23AFF7F5064DDF9306C52840F652491D7A40BF09424AC9445B5CF5435DC24F66658754118E17878"
+                      },
+                      {
+                          "path":  "mesh_outbox\\interstellar_monsters_gridiron_tenet.jsonl",
+                          "length":  698,
+                          "last_written":  "2026-11-14T09:35:49Z",
+                          "sha512":  "7D778F8B54E354CE7D131FE71C1B06A04232A94B674F9A40C908667C205798F6C965C36374F9F70705C15D808B4EB935D3423815034E1CFB96BD17E5818CF0CF"
+                      },
+                      {
+                          "path":  "mesh_outbox\\mandelbrot_lattice_convergence.jsonl",
+                          "length":  291,
+                          "last_written":  "2026-11-14T09:33:19Z",
+                          "sha512":  "6AA8C076D60981EA92161EAEB2B879755525C5D7972EA5C18CD69BC4D5FF891AE9E2CCD1979000E039F266AEDA2A29DF4CD7C5B869B12A0370C93EF623B17460"
+                      },
+                      {
+                          "path":  "mesh_outbox\\manifest_2026-11-10.json",
+                          "length":  746,
+                          "last_written":  "2026-11-10T06:46:06Z",
+                          "sha512":  "CCC121804637103202950B6563D4B449923319CC1AE1AC758901312F6860F9536D68BB13FB2211817744879743181434AAD46A3BAEE848A1D78704C366EC9452"
+                      },
+                      {
+                          "path":  "mesh_outbox\\manifold_integrity_lock.jsonl",
+                          "length":  257,
+                          "last_written":  "2026-11-14T04:51:55Z",
+                          "sha512":  "FB128B3C11AF807CB5D2F7ED6FAEFE1D4BEA37F3B34A249E9D611C8E950BF0DC04A150A617F275780CF47F9045DCAB96E72FAEDB2C8364CE74028941CD39F05C"
+                      },
+                      {
+                          "path":  "mesh_outbox\\parse_hotfix.jsonl",
+                          "length":  165,
+                          "last_written":  "2026-11-14T04:53:13Z",
+                          "sha512":  "ADD80ECF4CF6F95103FAF9E0428EAEE05B0A3DF1FF74BB0DB4043BCEE5E7402AD582F210465999A7C46E16B8820507621A2ED21F4A55CDFD64995518F9DBA379"
+                      },
+                      {
+                          "path":  "mesh_outbox\\phonectonic_flow_remix.jsonl",
+                          "length":  330,
+                          "last_written":  "2026-11-14T05:04:43Z",
+                          "sha512":  "031A3B1D85FAE0B9A72570BBEBB64BECCBE29DDDA53DCBCA558A2FEF9DE37E506DF91513E3399B7C2B66BCF71BD981690453289F98C106D577BEE9B6CC3B2F9B"
+                      },
+                      {
+                          "path":  "mesh_outbox\\repository_manifest_sweep.jsonl",
+                          "length":  301,
+                          "last_written":  "2026-11-14T06:44:14Z",
+                          "sha512":  "408E0DC5B265B9FB5BE63BA7DA0CF4FCADEA3949ABB13C4242F378B24281A0D7BB578D7D58D0C5637079A9BF3C0E2A38F357CF172882DE028CE3B24F1EDEE56A"
+                      },
+                      {
+                          "path":  "mesh_outbox\\sovereign_victory_telemetry.jsonl",
+                          "length":  264,
+                          "last_written":  "2026-11-14T05:09:52Z",
+                          "sha512":  "68E1DFEB2D6AAC416C463FADDC9E204F9103AF0571B8894B724ECFCE20B5C65003722CF9D274B867677E1F7A9BF97581A7F03E2DD500973EE58D7BB498D4CE52"
+                      },
+                      {
+                          "path":  "mesh_outbox\\termux_bridge_sync.jsonl",
+                          "length":  563,
+                          "last_written":  "2026-11-14T09:21:54Z",
+                          "sha512":  "DDE3B50C4514DC616E2CE9FA5FF158F238ABE07B29BBECBFADEF65E9DDABFFAE41F7DF9B378D06E2A3C1F89B8129C23555B30D3B8193F1D867474DDE196A26AA"
+                      },
+                      {
+                          "path":  "mesh_outbox\\zha_unified_integration.jsonl",
+                          "length":  362,
+                          "last_written":  "2026-11-14T05:12:55Z",
+                          "sha512":  "95E10E8A9DC90110A7EDFA0EB73C5B810ADD8FC1A59B6ADFFB1934F84CBCF821F520916FC8A3ADCD797F70D797E91AA4C70418D63A739384DCA22369F89F15CF"
+                      },
+                      {
+                          "path":  "outbox\\NCI_Pressure_Dispatch_20261111_205404.eml",
+                          "length":  738,
+                          "last_written":  "2026-11-11T09:54:04Z",
+                          "sha512":  "64895C5C1ECA729143CD1AE40340F6A36B0BE7C69CBB83E71BD01A95EC688283219A96F5B06831A947C230BA9AEBE3C8427373AC7D0D36029F4C400CC0B69C80"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\chain_ledger.jsonl",
+                          "length":  206,
+                          "last_written":  "2026-11-12T21:31:43Z",
+                          "sha512":  "93C44694650E7FB1BDB80F522058DC068B8744EF195C15B30B07C700707F2CD85754CCE0A1A6484036888E34F619FC13B602BACBE39B8BC1FBFF708204C6600B"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\charity_wealth_tangle.jsonl",
+                          "length":  219,
+                          "last_written":  "2026-11-12T20:46:59Z",
+                          "sha512":  "66C9FAA6AFB34CE1D3ADA07ABD4556BCC513518173F0E5AE7250DA00D86355B55B1F9AD6D68246D47523E1179C6E7EC2A02E90F2EBD024DC065CF3F44AC9C4AB"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\Entangled_Sync_Audit_20261110.log",
+                          "length":  1253,
+                          "last_written":  "2026-11-10T05:53:58Z",
+                          "sha512":  "1814A8E0EB97559BFB1DB3B5FB0EC1003D5AD96BFE736FAD132E16AF3C48DF08F7159654D25A02B707955A8EFF1777EEC5173AACC4A053A97614D57AD3E7C6DB"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\Execution_Audit_20261110.log",
+                          "length":  479,
+                          "last_written":  "2026-11-10T05:44:26Z",
+                          "sha512":  "CE89BFBC2D920EF4E54D7F1A078CF895224B9C750C9463DE49DB4AE511C286607984707483102346370144CADBCDB134D1A46045FC7A0FAA8342D8D97C836E59"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\HyperSeal_Session_20261113_082824.log",
+                          "length":  197165,
+                          "last_written":  "2026-11-12T23:19:45Z",
+                          "sha512":  "D995D9B435FF4C452286C4948B34A569D24F35AE84FC2B1233670129E6302BE850F7437EA951F20986EABB262080696C6ECF3719484DE12B860017D4EB4CBC23"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\HyperSeal_Session_20261113_082911.log",
+                          "length":  191241,
+                          "last_written":  "2026-11-12T23:19:45Z",
+                          "sha512":  "327A4998E0E7DED7B56AB6C5C47E7D81A5ADB344CC4ECD5AA023EC2396C42A594ADDF2E287C18BAC0A77C0FE187086696690936B6BFC82FC335B2C92D6D07B35"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\HyperSeal_Session_20261113_083021.log",
+                          "length":  186024,
+                          "last_written":  "2026-11-12T23:19:45Z",
+                          "sha512":  "4E3F18708F06613EBED38CE37647CE9B1D146FEB37547DBD5CF15DE03D52AD931F8DE8289498BD364CA8691CBC9161F0735B1A01490FE97D5A74CE211EEDB6AE"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\HyperSeal_Session_20261113_083114.log",
+                          "length":  180279,
+                          "last_written":  "2026-11-12T23:19:45Z",
+                          "sha512":  "32D05DEEEB4E5C84B5F63E25F3E04156EB3699798AD595B0A31A290580DB36D0053E1EC765CBA912E550ACA1CF96F9FE405DB4FBF475DFBA728604504B819DBE"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\HyperSeal_Session_20261113_083143.log",
+                          "length":  1677,
+                          "last_written":  "2026-11-12T21:31:43Z",
+                          "sha512":  "543BD7F4FFDD27933012936FEE8274F5C698155D10925752362C47BA1FA1888F617CBE11DD9B119569DB69C45A2C86CC6A7C7550F1099E4A1348122D598BFE73"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\ledger_audit.jsonl",
+                          "length":  6864,
+                          "last_written":  "2026-11-12T20:36:13Z",
+                          "sha512":  "817CBCBB72BAB87A53B92AE3682A7518361139313D9A17AD3E5E3670D77C51E2E63594CB00E71057B6B37FAFE4FCEA4F33BB72CD596C3478E87D686E25332CC6"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\NPP_Infrastructure_Seal_20261110.log",
+                          "length":  1876,
+                          "last_written":  "2026-11-10T06:00:43Z",
+                          "sha512":  "2411A4AD17ECBCAEDB810A98BAE89EF58C0E7CE73EB719674931CC7462A86A3D70DFC872272CDD04D7883C2819B663310B0446624AE27A88735C74441867A02D"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\pty_tld_telemetry.jsonl",
+                          "length":  3892,
+                          "last_written":  "2026-11-11T06:16:45Z",
+                          "sha512":  "FDCEE7316794BEEB32ABE6D96A52C1AAC8194F37AD91D596B0E4CA197F7B2A6086788869964EE57476CE68788DD9C53505ACCA865750B08CC76F2872D0BB0B78"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\scan_report_20261113_072536.json",
+                          "length":  1866,
+                          "last_written":  "2026-11-12T20:25:36Z",
+                          "sha512":  "95607DB67C2BE54FDE7D0C115C1DE9B1AA57A0DF507F66564D8CF2A459953C7AB93CF39A7FF283C88C99B7B1ABE3FC015F97730502A74258709AABAB840C2FEF"
+                      },
+                      {
+                          "path":  "SovereignLedgerLogs\\Treasury_Audit_20261110.log",
+                          "length":  2028,
+                          "last_written":  "2026-11-10T05:55:20Z",
+                          "sha512":  "6030166BFA1196818B2D1C48921468E2FBE53B577D72215D1F71F93B0BC96340678066DEBBBE6AD784CBFC484CEAE94A6C0E74F77E59F0BFBA9B3A2132C1B0C9"
+                      },
+                      {
+                          "path":  "StatutoryCertificates\\ATO_HMRC_CrossBorder_Compliance_Report.json",
+                          "length":  697,
+                          "last_written":  "2026-11-10T08:42:33Z",
+                          "sha512":  "A686ABDA02AF799618698E3C8C225E6F19FF2C1815470CD1B3FEB16C7912B422F60344AA949A0AB248AE778A4668C1D021C622CF1275592E5125411364D49A21"
+                      },
+                      {
+                          "path":  "StatutoryCertificates\\Statutory_Compliance_Certificate.html",
+                          "length":  1850,
+                          "last_written":  "2026-11-12T19:55:04Z",
+                          "sha512":  "40A289B9F9F4B8E11B08DA8FAC516A6BEE2B16D279D6B3F9EBDA76D8CCE4920F57FA7753A0D3E30014ABF35EA6D5E981A2120C627AA124DE7343CEDDE46ED10A"
+                      },
+                      {
+                          "path":  "telemetry\\ehf_realtime_biometric_state.json",
+                          "length":  661,
+                          "last_written":  "2026-11-10T08:47:32Z",
+                          "sha512":  "5B6B2F20969E07FB1BDBBF0A73E34D9C140D5FA2A95C52BBE204F96E8E017ECFF383F3463DA24C9842DD4CD2130A2DC1CA40688663DCAC0BF019129FC12B8B12"
+                      },
+                      {
+                          "path":  "telemetry\\ehf_v1.0.0_production_deployment.json",
+                          "length":  705,
+                          "last_written":  "2026-11-10T08:47:50Z",
+                          "sha512":  "C1B5FC2C6ACDC50598BD3FBBFBFB8C572AE058A096BB1779068E204102E9E6A22D2A2A5E78F03C5BBF01CB34901B34C5DE480405A4657BC9D3E04A9466102854"
+                      },
+                      {
+                          "path":  "telemetry\\eshay_integrated_state_bridge.json",
+                          "length":  4986911,
+                          "last_written":  "2026-11-07T06:38:57Z",
+                          "sha512":  "21F47BC8667E1551BAE526EB30E3A6775FF1718CCF3EA8E7E56447EDF3126514A51D817A09DEC5C2865116C0A0410C24CF6AC1015813699F9FE679A2D2142783"
+                      },
+                      {
+                          "path":  "telemetry\\esp32_hardware_state.json",
+                          "length":  205,
+                          "last_written":  "2026-11-10T06:21:19Z",
+                          "sha512":  "364EA46C2E761C08F3C74634CCF00D861BDAF502E8F7C50518DCBD292EC1D63FDF7FC8D8852A00EEF3765ABD42E62212A3F075C1836AE5237640F0F05D48486B"
+                      },
+                      {
+                          "path":  "telemetry\\unified_zha_smart_home_integration.json",
+                          "length":  547,
+                          "last_written":  "2026-11-10T08:50:19Z",
+                          "sha512":  "B444CCC74FB10E2936A203C1CFD25751DA5C9B475F2D7780555C5C54D0D456816F346E6AA3C2E4E095737D4DB41D6A5A942F65484602641AF440FFB4444E2675"
+                      },
+                      {
+                          "path":  "telemetry\\zha_chinese_smart_home_integration.json",
+                          "length":  770,
+                          "last_written":  "2026-11-10T08:49:58Z",
+                          "sha512":  "13EA1E72046A1944D009C6E34262A2642285A8FEC969DC4CAA7031E9F261D9AC3F308316E69D5FF759D1643437860D7DE790BADFA4CA8D583C8C32D6CB62BB78"
+                      },
+                      {
+                          "path":  "telemetry\\zha_tron_orchestrator_integration.json",
+                          "length":  600,
+                          "last_written":  "2026-11-10T08:51:32Z",
+                          "sha512":  "FB6D2C667DF996106E72EA525E5D8E86E8A2FC76E43035DADB47644AF59C99D4FFC3DE9C1C89CDBCCCE257773B31EBA9A87112E65677FA1510896469F15B0BF2"
+                      },
+                      {
+                          "path":  "wushu_logs\\wushu_resonance_log.jsonl",
+                          "length":  340,
+                          "last_written":  "2026-11-14T07:07:42Z",
+                          "sha512":  "72784C11CEE0D806832EED07038391D82E245404E4050FFBB9F09B58B51CEA9A3612EE52AFC971FBADFD0E91282D1BAA9B6EAD20B747753A642F10CB3FCE8031"
+                      },
+                      {
+                          "path":  "wushu_logs\\wushu_root_ingestion.jsonl",
+                          "length":  297,
+                          "last_written":  "2026-11-15T10:10:33Z",
+                          "sha512":  "45266B9F277C5B956ACD67E94D7F00D58687315AA5603A5EFD5F69954BB0DEADEB56E4567D8C9FF4D8D12F89A779E01848BBE15324772DD6BF68AD6720EACEE9"
+                      },
+                      {
+                          "path":  "__pycache__\\consensus.cpython-314.pyc",
+                          "length":  6377,
+                          "last_written":  "2026-11-12T08:02:47Z",
+                          "sha512":  "852BB2D96909164079128D5FBED822625DA9F7886C62C80CCB10D5693082B69135E4B640064BCB49943047E0CD45DBD569C968D4DA21B915B2092ACD6BD25E41"
+                      }
+                  ]
+}
