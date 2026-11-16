@@ -1,0 +1,19 @@
+﻿{
+    "timestamp":  "2026-11-15T20:26:10.895Z",
+    "registry":  "robdoe.pty",
+    "tld_type":  "PTY TLD Sovereign Namespace",
+    "entity_designation":  "Robdoe Pty Tld",
+    "operator_handle":  "LESSGOObitty",
+    "operator_contact":  "robdoeaiagency101tenet@gmail.com",
+    "jurisdiction":  "New South Wales, Australia (Sutherland Shire / St George)",
+    "dns_infrastructure":  "1.1.1.1 / 1.0.0.1 (Cloudflare DNSSEC)",
+    "salt_vector":  "ESP32::WIRED_DIFFERENT",
+    "monolith_root_hash":  "95F3324A351C12DE6BC21F72FA4C29D7976A051ACB8AE97FFF910D38B62E5CA4",
+    "routing_state":  "SECURE_LOCKED_AND_LOADED",
+    "equilibrium_index":  1,
+    "compliance_frameworks":  {
+                                  "nsw_ess":  "Absolute 0W Passive Invariant Met",
+                                  "gems_standards":  "Max Efficiency Baselines Verified",
+                                  "evidence_act_1995":  "Section 146 Court-Admissible Custody Sealed"
+                              }
+}

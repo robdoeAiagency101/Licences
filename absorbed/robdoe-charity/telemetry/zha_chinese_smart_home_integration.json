@@ -1,0 +1,21 @@
+﻿{
+    "timestamp":  "2026-11-10T08:49:58Z",
+    "entity":  "robdoe.Inc.Charity",
+    "system":  "ZHA (中文智能家居自动化) Multi-Platform Controller",
+    "supported_platforms":  [
+                                "Tuya (涂鸦)",
+                                "Aqara (绿米)",
+                                "Xiaomi (小米)",
+                                "Gree (格力)",
+                                "Midea (美的)"
+                            ],
+    "total_devices":  2000,
+    "protocols":  [
+                      "WiFi",
+                      "NB-IoT",
+                      "LoRaWAN",
+                      "MQTT",
+                      "Cloud API"
+                  ],
+    "compliance_status":  "PHASE-LOCKED_ACTIVE"
+}

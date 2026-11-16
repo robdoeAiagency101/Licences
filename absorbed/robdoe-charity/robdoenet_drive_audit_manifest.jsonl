@@ -1,0 +1,26 @@
+﻿{
+    "timestamp":  "2026-11-15T12:13:22.993Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "partition_c_status":  "11.05 GB Free / Total Verified",
+    "partition_d_status":  "0 GB Free / Total Verified",
+    "c_substrate_files":  13512,
+    "d_partition_files":  112690,
+    "audit_salt":  "AC9CDE15339B86F6322399DDF9AB7C90",
+    "verification_state":  "Full C and D Drive Sovereign Verification Sealed"
+}
+{
+    "timestamp":  "2026-11-15T12:24:09.378Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "partition_c_status":  "11.04 GB Free / Total Verified",
+    "partition_d_status":  "0 GB Free / Total Verified",
+    "c_substrate_files":  13512,
+    "d_partition_files":  112690,
+    "audit_salt":  "58D7B49596FC0DE43D769DB9A0ACDFC7",
+    "verification_state":  "Full C and D Drive Sovereign Verification Sealed"
+}

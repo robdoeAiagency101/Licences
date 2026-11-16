@@ -1,0 +1,15 @@
+﻿{
+    "Index":  10,
+    "Timestamp":  "2026-11-07 15:28:02 +11:00",
+    "PreviousHash":  "1a7e370c40c2cad5e6db964b792d8bd7816e12500b9c44eb60ddbaa7bdb74bdc",
+    "PrimaryDomain":  "robdoe.org.au",
+    "AuxiliaryNodes":  [
+                           "github.com",
+                           "google.com",
+                           "gemini.com"
+                       ],
+    "OwnershipModel":  "SOVEREIGN_2600_ROOT_CONTROL",
+    "Drift":  "0%",
+    "Status":  "DOMAIN_VECTORS_SEALED",
+    "BlockHash":  "39806a98a03b216d6d83a0ba18aac14f648bb257e1ff58878f35e15b100a4ae4"
+}

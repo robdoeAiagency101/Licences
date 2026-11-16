@@ -1,0 +1,14 @@
+﻿{
+    "Index":  8,
+    "Timestamp":  "2026-11-07 15:08:27 +11:00",
+    "PrimaryDomain":  "robdoe.org.au",
+    "BackendEngine":  "aiagency101.xyo",
+    "PreviousHash":  "f0b6b8576a1583e897882173bfb31467e94bcb1f93e5da9b3c6a251a6141211c",
+    "AssetTarget":  "CHECK Pool (Attestation Check)",
+    "VerifiedVolume":  "753.0 CHECK",
+    "GatewayRoute":  "instant.gsb.apra.gov.au.robdoe.inc",
+    "InvariantBaseKey":  932808725,
+    "Drift":  "0%",
+    "AuditStatus":  "CHECK_POOL_SECURED_AND_ROUTED",
+    "BlockHash":  "45e995a67e75d61c43189a84edc597aced6b2743a251a69c0580bbfac1db304f"
+}

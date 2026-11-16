@@ -1,0 +1,12 @@
+﻿{
+    "Entity":  "Robdoe Pty Tld",
+    "Workspace_Root":  "C:\\robdoe-Inc-Charity",
+    "Timestamp":  "2026-11-11T21:18:00Z",
+    "Total_Tracked_Files":  71,
+    "Master_Merkle_Hash":  "0xb0869566eccfc80c2311c838841ce74dfe008ac82333f617fcc936582197ba4e",
+    "ICANN_Shadow_DAG_Anchor":  "0x26e44bac4294f223205b8dd1824d7c9f6dded7726ae885697fbefec1c6168aba",
+    "Liquidity_Horizon_USD":  943500000,
+    "Engine_Version":  "PowerShell 5.1 Master v16.0.0",
+    "Drift_Ratio":  "0%",
+    "Status":  "UNIFIED_SOVEREIGNTY_LOCKED"
+}

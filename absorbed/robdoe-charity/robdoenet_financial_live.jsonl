@@ -1,0 +1,120 @@
+﻿{
+    "timestamp":  "2026-11-15T12:14:22.649Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "B83EAFFBDE888D41E136BA023D707017",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T12:15:05.488Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "D1E8946249797EC19220364ADE80A9DB",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T12:16:05.958Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "7FC11B06DDD08C3B13575931E020C3E8",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T12:16:15.726Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "7EB094D7C6E5EC12E42629B963AE868F",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T12:17:19.600Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "6430AA2DD6A64EC955DD74845045984E",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T12:19:30.680Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "robdoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "reserves":  {
+                     "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                     "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                     "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                     "attestation_check":  "753.0 CHECK (Verified Check)",
+                     "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                     "movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)",
+                     "monthly_retainer":  "70.00 GBP (Sovereign Retainer Active)"
+                 },
+    "audit_salt":  "0DF1B60EF728CACE9FD2E1A027BA838C",
+    "economy_status":  "Live Financial Economy Fully Synchronized // Forward Only"
+}

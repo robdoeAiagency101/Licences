@@ -1,0 +1,19 @@
+﻿{
+    "Index":  1,
+    "Timestamp":  "2026-11-07 14:53:45 +11:00",
+    "DomainGateway":  "robdoe.org.au",
+    "PreviousHash":  "35cdd0747c18c976047a2606680455edb51c684836acd3ea9e2f01c8cae30311",
+    "NodeManifest":  "72 Total Nodes Verified",
+    "DirectoryZones":  {
+                           "Crown":  "BOUND_AND_SEALED",
+                           "ThirdEye":  "BOUND_AND_SEALED",
+                           "Throat":  "BOUND_AND_SEALED",
+                           "Heart":  "BOUND_AND_SEALED",
+                           "SolarPlexus":  "BOUND_AND_SEALED",
+                           "Sacral":  "BOUND_AND_SEALED",
+                           "Root":  "BOUND_AND_SEALED"
+                       },
+    "SystemPath":  "C:\\atmospheric-truth-layer",
+    "Status":  "BRIDGE_BINDING_LOCKED",
+    "BlockHash":  "25a024a4d57f26ed5a08ce95756df5ccc9d7118865d837361cf380735150b50c"
+}

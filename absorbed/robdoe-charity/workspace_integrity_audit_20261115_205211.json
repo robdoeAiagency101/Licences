@@ -1,0 +1,818 @@
+﻿{
+    "Timestamp":  "2026-11-15T20:52:12.222Z",
+    "WorkspaceRoot":  "C:\\robdoe-Inc-Charity",
+    "TotalFiles":  135,
+    "TotalSizeBytes":  14666416,
+    "Inventory":  [
+                      {
+                          "RelativePath":  "\\.unit_darkmatter_hash",
+                          "LengthBytes":  67,
+                          "LastWriteTime":  "2026-11-08 14:30:34",
+                          "SHA256":  "842D06E170D04115EC220489775DEE85FA66F12D6BF024E063FFBE36083F96FB"
+                      },
+                      {
+                          "RelativePath":  "\\0w_kinetic_chon_propagation_manifest.json",
+                          "LengthBytes":  477,
+                          "LastWriteTime":  "2026-11-14 20:17:06",
+                          "SHA256":  "A27048B4BACA8352D0EAE86E3B01B62E1816BF25550E9E1A318C99C32A15CC4F"
+                      },
+                      {
+                          "RelativePath":  "\\1qunit-engine-runtime-ledger.json",
+                          "LengthBytes":  7670,
+                          "LastWriteTime":  "2026-11-13 13:27:55",
+                          "SHA256":  "6C7D46017AAD65D67357B01CB3323793E1853EC505F43779894DAF6C88DDA7F5"
+                      },
+                      {
+                          "RelativePath":  "\\72_Node_Manifest.csv",
+                          "LengthBytes":  4345,
+                          "LastWriteTime":  "2026-11-07 14:55:03",
+                          "SHA256":  "C77F1CE8F50E0B5A6089C742D8A532E8B84870D481C914A66089D98F7D80FF47"
+                      },
+                      {
+                          "RelativePath":  "\\Advanced_Sovereign_Charity_Manifest.json",
+                          "LengthBytes":  331,
+                          "LastWriteTime":  "2026-11-10 19:54:10",
+                          "SHA256":  "31B4269C80C5A850FCE3F32C3545A39BEDBF894A70F89E44CBAFB485F0E8422C"
+                      },
+                      {
+                          "RelativePath":  "\\AgencyManifest_Seal.json",
+                          "LengthBytes":  1808,
+                          "LastWriteTime":  "2026-11-07 22:34:58",
+                          "SHA256":  "F658DE27C2732C54CC59A1D3727D22B45E7DDF514B404367321F41F2F0B917F8"
+                      },
+                      {
+                          "RelativePath":  "\\bridge_state.json",
+                          "LengthBytes":  186,
+                          "LastWriteTime":  "2026-11-13 06:41:32",
+                          "SHA256":  "8E70AEC4A08E9716CD8B58922355AA867D318A5B096AE5D28F5B773138386545"
+                      },
+                      {
+                          "RelativePath":  "\\btree_lattice_index.json",
+                          "LengthBytes":  162829,
+                          "LastWriteTime":  "2026-11-15 20:49:08",
+                          "SHA256":  "513C4D39FB60BF6C4391BC64997EF3C11AC4124DB97CF6BFD0AA844234AF6865"
+                      },
+                      {
+                          "RelativePath":  "\\Byzantine_Sovereign_Manifest.json",
+                          "LengthBytes":  2463,
+                          "LastWriteTime":  "2026-11-10 04:08:15",
+                          "SHA256":  "BA28199CC52C4BB339FD12FBF2764378C0ADA239000FA57D282A854B1903E5B7"
+                      },
+                      {
+                          "RelativePath":  "\\chain.truth",
+                          "LengthBytes":  5711,
+                          "LastWriteTime":  "2026-11-15 16:28:49",
+                          "SHA256":  "8840A215E163270D13CB086AD67D1F047B243BBC29901EA3C0C5248632322DBB"
+                      },
+                      {
+                          "RelativePath":  "\\chain_ledger.jsonl",
+                          "LengthBytes":  2118,
+                          "LastWriteTime":  "2026-11-13 08:58:03",
+                          "SHA256":  "E5EDE2171A203357908439AE1A1CDC43B76EEBAE23611527869D60249B67EC56"
+                      },
+                      {
+                          "RelativePath":  "\\chain_ledger.jsonl.bak",
+                          "LengthBytes":  150022,
+                          "LastWriteTime":  "2026-11-13 07:55:35",
+                          "SHA256":  "F3BDBCF2C97A59E234B676F881BAB327E8A5E0DAB5788A4ECDDEEFCC27C33CEB"
+                      },
+                      {
+                          "RelativePath":  "\\chakra-damp-sync-ledger.json",
+                          "LengthBytes":  4572,
+                          "LastWriteTime":  "2026-11-13 13:08:41",
+                          "SHA256":  "36C2CD802E3B74C894BBD9D7154A7EC1A766CDC58855577242D24964B2C22B71"
+                      },
+                      {
+                          "RelativePath":  "\\channel_alignment_state.json",
+                          "LengthBytes":  1055,
+                          "LastWriteTime":  "2026-11-15 20:29:04",
+                          "SHA256":  "65EBE36F7043B34BEDB4925AF7662C0751AD64062E954F88BDD911F1C1D4566E"
+                      },
+                      {
+                          "RelativePath":  "\\circadian-bioelectric-clarity-ledger.json",
+                          "LengthBytes":  486,
+                          "LastWriteTime":  "2026-11-13 13:34:08",
+                          "SHA256":  "F0235F5150517A11A6D2985A5DE7535AB0D86D943187685126B3B94E23C138CC"
+                      },
+                      {
+                          "RelativePath":  "\\com6_hardware_audit_20261113_064942.json",
+                          "LengthBytes":  200,
+                          "LastWriteTime":  "2026-11-13 06:49:48",
+                          "SHA256":  "4EDC5947B9F268941208DB69CBE8B2D0AF036A3A3D2A9318EDEE386A7718398A"
+                      },
+                      {
+                          "RelativePath":  "\\entity_manifest.json",
+                          "LengthBytes":  640,
+                          "LastWriteTime":  "2026-11-12 22:02:39",
+                          "SHA256":  "5576CDB668E88C8980759AAC32EDEC43E3B689922CDAF8D13F257DF5E7B03C3B"
+                      },
+                      {
+                          "RelativePath":  "\\esp32_hardware_state.json",
+                          "LengthBytes":  929,
+                          "LastWriteTime":  "2026-11-11 20:02:49",
+                          "SHA256":  "56A173998A11B898E220AC8E4E4ED4635C19ADC1EBC56EA0BCAEC3EF2A4B89FD"
+                      },
+                      {
+                          "RelativePath":  "\\esp32_live_telemetry.jsonl",
+                          "LengthBytes":  368,
+                          "LastWriteTime":  "2026-11-12 23:40:41",
+                          "SHA256":  "D94C88E5A997A13AEE82DEC06AD37C55D33F4FB2FB43B0FCE7F4EDFFF8A28667"
+                      },
+                      {
+                          "RelativePath":  "\\evm_witness_ecosystem_ledger.jsonl",
+                          "LengthBytes":  437,
+                          "LastWriteTime":  "2026-11-12 23:43:16",
+                          "SHA256":  "B6A950CF52E34FAC81F06831C7D7E14C0C5F3ECD5F2AEEA2FE9B9B4D5D136E3F"
+                      },
+                      {
+                          "RelativePath":  "\\Executive_Audit_Summary.txt",
+                          "LengthBytes":  1098,
+                          "LastWriteTime":  "2026-11-10 16:41:14",
+                          "SHA256":  "F122F61B1FD293EADCB9760DE74C3AAD0376EF8068842354735E33BF06C4A0E2"
+                      },
+                      {
+                          "RelativePath":  "\\fractal_merkle_seal.log",
+                          "LengthBytes":  1881,
+                          "LastWriteTime":  "2026-11-11 20:04:58",
+                          "SHA256":  "7E286AE91F8955D53856B6A2245BDF5CA999C70DB97B54D273E77576A134237E"
+                      },
+                      {
+                          "RelativePath":  "\\genesis_block.json",
+                          "LengthBytes":  290,
+                          "LastWriteTime":  "2026-11-10 03:08:42",
+                          "SHA256":  "F227F08E8AB2DCEAF45A0C7A9E593F65E7B846AC549ABD184B986444C0BA0DE8"
+                      },
+                      {
+                          "RelativePath":  "\\granular_weekly_payroll_ledger.json",
+                          "LengthBytes":  1415,
+                          "LastWriteTime":  "2026-11-11 20:25:30",
+                          "SHA256":  "555395AD726B04BD63AFBACC4F41775C81877B136A8C1AEEAC599D1DA322136A"
+                      },
+                      {
+                          "RelativePath":  "\\Invoke-AutonomousSovereignSealer.ps1",
+                          "LengthBytes":  10913,
+                          "LastWriteTime":  "2026-11-15 20:47:13",
+                          "SHA256":  "1BC3BA7E9CB7B2513DEDA5C852695D4270817D50CE52ACF43E3A1AE928ED88F6"
+                      },
+                      {
+                          "RelativePath":  "\\ledger.json",
+                          "LengthBytes":  463,
+                          "LastWriteTime":  "2026-11-10 03:29:14",
+                          "SHA256":  "C87342FC8B502CAD63B8C2D4C062313FFD4FD0AFBF4CCA1212F0CA1C58E95AE8"
+                      },
+                      {
+                          "RelativePath":  "\\master-1qunit-bridge-ledger.json",
+                          "LengthBytes":  782,
+                          "LastWriteTime":  "2026-11-13 13:36:42",
+                          "SHA256":  "46F1727E77DD9C346DF9A9A280D27DAE10168252A3AEB1233C35AF7B1F0A1382"
+                      },
+                      {
+                          "RelativePath":  "\\Master_EcoSystem_Unified_Manifest.json",
+                          "LengthBytes":  3254,
+                          "LastWriteTime":  "2026-11-15 20:51:42",
+                          "SHA256":  "FA4420CE9A24381B60B79FFB9069E78F4C41424D7A00DFC99B07B0A9B0EC38A7"
+                      },
+                      {
+                          "RelativePath":  "\\Master_Sovereign_Harness.ps1",
+                          "LengthBytes":  4276,
+                          "LastWriteTime":  "2026-11-10 04:03:11",
+                          "SHA256":  "1D4486A34F62C7E420C4A12FA313438D365DBF135C6A30EE879D44751A3E0956"
+                      },
+                      {
+                          "RelativePath":  "\\Master_Sovereign_Harness_PS51.ps1",
+                          "LengthBytes":  8046,
+                          "LastWriteTime":  "2026-11-11 17:09:14",
+                          "SHA256":  "3A7CC517070FBAD564CBA92698BEE886DE72458EDE86DF88B404BAD6F8F0E351"
+                      },
+                      {
+                          "RelativePath":  "\\mathematical_reconciliation_seal.json",
+                          "LengthBytes":  653,
+                          "LastWriteTime":  "2026-11-11 20:28:00",
+                          "SHA256":  "91A0DB612FB1813DEDE76E5FC93CE18B68BB80139337A90FC2FD6AB0062E5C73"
+                      },
+                      {
+                          "RelativePath":  "\\MerkleManifest_Seal.json",
+                          "LengthBytes":  1402,
+                          "LastWriteTime":  "2026-11-07 22:37:03",
+                          "SHA256":  "BE02606F46F514CFB561026B141583D06B80C410D25821835A7F8F67CD2A267F"
+                      },
+                      {
+                          "RelativePath":  "\\merkle_chain_ledger.jsonl",
+                          "LengthBytes":  142,
+                          "LastWriteTime":  "2026-11-07 22:37:03",
+                          "SHA256":  "719FB3C699DA610B0378F2BED1173C0EF9027CDB0A5F5A7B67997F59A00ADC9A"
+                      },
+                      {
+                          "RelativePath":  "\\merkle_dag_lattice.jsonl",
+                          "LengthBytes":  554909,
+                          "LastWriteTime":  "2026-11-15 20:51:42",
+                          "SHA256":  "5B86DB0FCBAE531AFD2EF9E03B454FC66365361C943481A51FC47343E71EFF19"
+                      },
+                      {
+                          "RelativePath":  "\\Parse_Carina_MerkleTangled_Stream.ps1",
+                          "LengthBytes":  4037,
+                          "LastWriteTime":  "2026-11-10 19:08:29",
+                          "SHA256":  "CA6BF63A23CE88A63AA4212354E908A91052FCA8A5C2D53BC29423C41B8BD911"
+                      },
+                      {
+                          "RelativePath":  "\\periodic-chon-72-ledger.json",
+                          "LengthBytes":  19027,
+                          "LastWriteTime":  "2026-11-13 13:09:44",
+                          "SHA256":  "1F0BC8483261C7B3B7F166FC8DD0D6289AC842F07829CA0E5B308F23341BD82A"
+                      },
+                      {
+                          "RelativePath":  "\\powershell_to_termux_bridge_manifest.json",
+                          "LengthBytes":  563,
+                          "LastWriteTime":  "2026-11-14 20:21:54",
+                          "SHA256":  "4D067A4BB70DA53F31DC20FB54CDCB3254CF4BBFA6EED0BE33EBC527C130C566"
+                      },
+                      {
+                          "RelativePath":  "\\power_shell_audit_manifest.json",
+                          "LengthBytes":  4895,
+                          "LastWriteTime":  "2026-11-10 19:39:18",
+                          "SHA256":  "B088BB3186C214B0F93D11B4B9B17041B033CF701C4D387D43C81A73D8D1CE2A"
+                      },
+                      {
+                          "RelativePath":  "\\Professional_Payload.json",
+                          "LengthBytes":  2907,
+                          "LastWriteTime":  "2026-11-13 06:55:04",
+                          "SHA256":  "812CF7FA4ACC213557FEFE704B6B17F13A5564895CB71CFDED96B1F0D2A528DF"
+                      },
+                      {
+                          "RelativePath":  "\\pty_tld_telemetry.jsonl",
+                          "LengthBytes":  7274475,
+                          "LastWriteTime":  "2026-11-15 20:51:42",
+                          "SHA256":  "926A7A9FCA875ACE2312C9FB688C6BEA8883B56965D1FF304FB6AD50A6380EA0"
+                      },
+                      {
+                          "RelativePath":  "\\Public_Compliance_Summary.txt",
+                          "LengthBytes":  1350,
+                          "LastWriteTime":  "2026-11-10 16:58:40",
+                          "SHA256":  "C4694A106B6414D5DCF12C57BECB532CD834B6A8D19BDA348F62ABF4C96E931A"
+                      },
+                      {
+                          "RelativePath":  "\\quantum_alignment_state.json",
+                          "LengthBytes":  1092,
+                          "LastWriteTime":  "2026-11-15 20:27:07",
+                          "SHA256":  "4053070CAFED6B1099B57FF71D1F2867F6F4EC5BE16C34F6577A67FC3700126B"
+                      },
+                      {
+                          "RelativePath":  "\\qunit-render-pipeline.json",
+                          "LengthBytes":  743,
+                          "LastWriteTime":  "2026-11-13 13:10:29",
+                          "SHA256":  "6E057FEA742D7BCD51C650276DAF548B24B7A8DF0C649B8E8D6D1E77904FBEE0"
+                      },
+                      {
+                          "RelativePath":  "\\robdoe_cockpit.js",
+                          "LengthBytes":  4971,
+                          "LastWriteTime":  "2026-11-13 08:37:55",
+                          "SHA256":  "DCA35331E34AD6654822F18FAC6804AF9FF825D40E0AFBC79AF1290F66486DA2"
+                      },
+                      {
+                          "RelativePath":  "\\robdoe_pty_tld_state.json",
+                          "LengthBytes":  1006,
+                          "LastWriteTime":  "2026-11-15 20:26:10",
+                          "SHA256":  "B712F2E02465485CC24AF2C93B16DA1D1D97779F21B847E8D3776ED6B99CDFC2"
+                      },
+                      {
+                          "RelativePath":  "\\Run-Ascension.ps1",
+                          "LengthBytes":  8726,
+                          "LastWriteTime":  "2026-11-12 20:17:51",
+                          "SHA256":  "02DA32683DDA9738757DC246BAE65B9B75E43370B6703CF8526B1E97811C05FA"
+                      },
+                      {
+                          "RelativePath":  "\\Run-CharityTrinity.ps1",
+                          "LengthBytes":  3299,
+                          "LastWriteTime":  "2026-11-13 06:51:31",
+                          "SHA256":  "5CC1C76B5FDD25ABA59994D0B017218773E99FDA51AB4F344CECA14D42DB2638"
+                      },
+                      {
+                          "RelativePath":  "\\Run-MasterController.ps1",
+                          "LengthBytes":  2683,
+                          "LastWriteTime":  "2026-11-13 06:55:01",
+                          "SHA256":  "1F53CEA59DE85E284C2E7DE5944C574DB5A673C0AECC8DE250BCBD446806C41C"
+                      },
+                      {
+                          "RelativePath":  "\\Run-RegionalMeshAgent.ps1",
+                          "LengthBytes":  8703,
+                          "LastWriteTime":  "2026-11-13 06:47:20",
+                          "SHA256":  "C867100F53FF2D56C092CA6B4391B3011AE71596949E5FC74C15438B9EF3726B"
+                      },
+                      {
+                          "RelativePath":  "\\Run_PTY_HUD.ps1",
+                          "LengthBytes":  5010,
+                          "LastWriteTime":  "2026-11-10 07:21:13",
+                          "SHA256":  "5B991B99120F161EFC731E9DA5FE0D0770A9AFBF54A255AD55869E938DBAEA8B"
+                      },
+                      {
+                          "RelativePath":  "\\six_year_block_payroll_ledger.json",
+                          "LengthBytes":  5026,
+                          "LastWriteTime":  "2026-11-11 20:29:13",
+                          "SHA256":  "F7F6FAA6751FCA89F3C81F2009BB24171F981B225003DB7DDBF775737EBF6B50"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignDarkMatterUnitManifest.json",
+                          "LengthBytes":  486602,
+                          "LastWriteTime":  "2026-11-08 14:30:35",
+                          "SHA256":  "690D062DC03D36FBD2215CB4EFFF69CD387DB57FD1D20495839B5203A4FD28FF"
+                      },
+                      {
+                          "RelativePath":  "\\Sovereign_Byzantine_Harness.ps1",
+                          "LengthBytes":  4528,
+                          "LastWriteTime":  "2026-11-10 04:08:15",
+                          "SHA256":  "F8811D502C6E91640F6E3EA3449CE083403379392C70FFAFA4B019D4AEC06C92"
+                      },
+                      {
+                          "RelativePath":  "\\sovereign_engine.py",
+                          "LengthBytes":  1294,
+                          "LastWriteTime":  "2026-11-09 14:56:08",
+                          "SHA256":  "B5BCFFE00C0F805F454CC611C7EAABA8426C9FDD728E2A63C48C1030411446FC"
+                      },
+                      {
+                          "RelativePath":  "\\sovereign_reel_audit.jsonl",
+                          "LengthBytes":  3768,
+                          "LastWriteTime":  "2026-11-11 20:12:03",
+                          "SHA256":  "68765306CF7FE50DC349849A18993F3514D75E7149BBBEE5B6968503E0764597"
+                      },
+                      {
+                          "RelativePath":  "\\state_audit.log",
+                          "LengthBytes":  1703,
+                          "LastWriteTime":  "2026-11-07 17:30:44",
+                          "SHA256":  "68EB097EA976D8C92D3A7F4DA646F224DF7A960D83011C758A0082C3FD29E7A8"
+                      },
+                      {
+                          "RelativePath":  "\\supreme_entanglement_audit.log",
+                          "LengthBytes":  5050,
+                          "LastWriteTime":  "2026-11-15 20:49:08",
+                          "SHA256":  "B8053D574A7CC6C5AC03FE01A03C92EDF5D404DD759ED35995EFA91B8D91AC09"
+                      },
+                      {
+                          "RelativePath":  "\\ultimate_sovereign_alignment_state.json",
+                          "LengthBytes":  1342,
+                          "LastWriteTime":  "2026-11-15 20:33:27",
+                          "SHA256":  "FDA97F94FC797510C0153FCE30B89765BAB67626F3CE94C3B58B3387CD7F9D0E"
+                      },
+                      {
+                          "RelativePath":  "\\vault_audit_attestation.jsonl",
+                          "LengthBytes":  597,
+                          "LastWriteTime":  "2026-11-13 06:55:01",
+                          "SHA256":  "C8176C4BF8EE8060008E5DF17B58D1109C81DC547B072747BFB921F7E7A18A4B"
+                      },
+                      {
+                          "RelativePath":  "\\Verify-SovereignState.ps1",
+                          "LengthBytes":  4635,
+                          "LastWriteTime":  "2026-11-12 22:37:52",
+                          "SHA256":  "94D535DD2DF1528A07FD84F3A4E56E9B4948182A2CC6F032A0B11AFDF44FD9D1"
+                      },
+                      {
+                          "RelativePath":  "\\Verify-SovereignVault.ps1",
+                          "LengthBytes":  8624,
+                          "LastWriteTime":  "2026-11-13 06:53:42",
+                          "SHA256":  "897461DE54D2728D2F208064140882B199459127746FFDD05D605F5B977EE274"
+                      },
+                      {
+                          "RelativePath":  "\\Verify_Ledger.ps1",
+                          "LengthBytes":  3006,
+                          "LastWriteTime":  "2026-11-10 07:13:53",
+                          "SHA256":  "BD384F29677BF48578E25432D92BBCF47BAE90CD499EEED696B4C459D4951546"
+                      },
+                      {
+                          "RelativePath":  "\\Verify_Legal_Ledger.ps1",
+                          "LengthBytes":  2882,
+                          "LastWriteTime":  "2026-11-11 17:08:43",
+                          "SHA256":  "96B0F069093C7419536313209FA83616EBE5BE26831B31B7665C0DD68F0D915F"
+                      },
+                      {
+                          "RelativePath":  "\\witness-manifest.json",
+                          "LengthBytes":  13119,
+                          "LastWriteTime":  "2026-11-13 09:45:37",
+                          "SHA256":  "3A1E0F897362AC06A2349F23247A68F3400D0C8285FF78701A8836E6E8029C03"
+                      },
+                      {
+                          "RelativePath":  "\\workspace_state_verification.json",
+                          "LengthBytes":  541,
+                          "LastWriteTime":  "2026-11-11 21:18:00",
+                          "SHA256":  "29EDDCA7A40D905BA4E29FF1AB358A21721C8E781795DD6D6CD3D53B25266770"
+                      },
+                      {
+                          "RelativePath":  "\\.github\\workflows\\lattice-ci.yml",
+                          "LengthBytes":  931,
+                          "LastWriteTime":  "2026-11-09 16:45:10",
+                          "SHA256":  "92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_01_Bridge_State.json",
+                          "LengthBytes":  901,
+                          "LastWriteTime":  "2026-11-07 14:53:45",
+                          "SHA256":  "74AEADFBF2C9D34F3683AD2BC52B78EC7155EC0338BF9DE910BAD4DDDAEC6253"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_02_Merkle_Root.json",
+                          "LengthBytes":  457,
+                          "LastWriteTime":  "2026-11-07 14:54:20",
+                          "SHA256":  "9531D89F3497648A67CF731A5ACE2958B11AAE9BDBF1344E9CC75D992225BE2C"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_03_NPP_Alignment.json",
+                          "LengthBytes":  1364,
+                          "LastWriteTime":  "2026-11-07 14:57:36",
+                          "SHA256":  "A3A731455C8B02B7E953E11D0BD81FF31F5E28C917EE16DB8246ACDBD051AA42"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_04_Backend_Web3_Alignment.json",
+                          "LengthBytes":  801,
+                          "LastWriteTime":  "2026-11-07 14:59:08",
+                          "SHA256":  "A5BAE770D0661372988E4ED33B132108606C67323933766D28EC0AB5DC1BA76A"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_05_External_Witness.json",
+                          "LengthBytes":  541,
+                          "LastWriteTime":  "2026-11-07 15:00:24",
+                          "SHA256":  "FAE269C7EDC271E934C99C30D8DBEDFB4BA9332B612E34D149BB648E0FB727D4"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_06_Crown_Legal_Charter.json",
+                          "LengthBytes":  1011,
+                          "LastWriteTime":  "2026-11-07 15:04:32",
+                          "SHA256":  "C6F0EF03D3BB5441C53B41F835844DA9B56979DF2FC370CCE5B0A340691A9532"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_07_Commonwealth_Ping_Witness.json",
+                          "LengthBytes":  1169,
+                          "LastWriteTime":  "2026-11-07 15:06:18",
+                          "SHA256":  "071B579B9EE2E15F0D9EF5ABB36FAFD57D0017B3D1877C587FA64CBE6A7B3454"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_08_Check_Pool_Audit.json",
+                          "LengthBytes":  600,
+                          "LastWriteTime":  "2026-11-07 15:08:27",
+                          "SHA256":  "18FB99229B05B561061CD9A809236C1AFEF112D44CF1085054E3291B3B4A392C"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_09_1Qunit_Liquidation_Flux.json",
+                          "LengthBytes":  585,
+                          "LastWriteTime":  "2026-11-07 15:11:05",
+                          "SHA256":  "A332D4787D34F914F8A986AB8146C6B8FBA68B9697C79EAB344FF169A6A708E2"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Block_10_MultiDomain_Attestation.json",
+                          "LengthBytes":  588,
+                          "LastWriteTime":  "2026-11-07 15:28:02",
+                          "SHA256":  "4D3AB1F3D27EF003D0F7C9693BF2A1C4A232CCDED25E2B688B6BC29B8EB79C82"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\eshay_xyo_event_ledger.json",
+                          "LengthBytes":  3407,
+                          "LastWriteTime":  "2026-11-06 05:10:54",
+                          "SHA256":  "2E7B0D20491AECF8966D39806C6DCF330675CC81361B1B28F856E0D1DFFA157D"
+                      },
+                      {
+                          "RelativePath":  "\\Blockchain\\Genesis_Block.json",
+                          "LengthBytes":  451,
+                          "LastWriteTime":  "2026-11-07 14:51:51",
+                          "SHA256":  "976CA609D102245A978F489AF9B1AADFCF6F036D60B0EA4F0D06D883295F30F7"
+                      },
+                      {
+                          "RelativePath":  "\\EntityManifests\\dockerhub_bio.txt",
+                          "LengthBytes":  114,
+                          "LastWriteTime":  "2026-11-13 07:26:44",
+                          "SHA256":  "FD0A1C37867F46C08D9B940410A7DA73C0295984F8C1115F9ABC4E0B9410FC8D"
+                      },
+                      {
+                          "RelativePath":  "\\EntityManifests\\entity_profile.json",
+                          "LengthBytes":  531,
+                          "LastWriteTime":  "2026-11-13 07:26:44",
+                          "SHA256":  "C4D428E102516808EF2B1935EE798EAE1A209466CF352977B6DDCACEAA414B09"
+                      },
+                      {
+                          "RelativePath":  "\\EntityManifests\\README.md",
+                          "LengthBytes":  405,
+                          "LastWriteTime":  "2026-11-13 07:26:44",
+                          "SHA256":  "EC23517E7C9EC4FF1D25BB37F81F374EBE47DDE7A623AFF342C82118B6AAB869"
+                      },
+                      {
+                          "RelativePath":  "\\EntityManifests\\ACNC_Compliance\\charity_governance_manifest.json",
+                          "LengthBytes":  360,
+                          "LastWriteTime":  "2026-11-13 07:50:50",
+                          "SHA256":  "F6DCF0F3A36622DBEF241431784A08A3BAC78B10EE12944DD0E41C82C20B1313"
+                      },
+                      {
+                          "RelativePath":  "\\EntityManifests\\NPP_Compliance\\NPP_Infrastructure_Seal_Manifest.json",
+                          "LengthBytes":  1137,
+                          "LastWriteTime":  "2026-11-13 08:11:20",
+                          "SHA256":  "152549BD8DE840DBD6F2CFB05C0226DD9F9E297A2AE611B7F8E3E919D101CB74"
+                      },
+                      {
+                          "RelativePath":  "\\Exports\\master_charity_report_20261113_072809.json",
+                          "LengthBytes":  25701,
+                          "LastWriteTime":  "2026-11-13 07:28:09",
+                          "SHA256":  "8D41873106D4F05828BA0D297E906BD986DD0522CC70D4B4BC34CC42A78B00EE"
+                      },
+                      {
+                          "RelativePath":  "\\Exports\\master_state_20261113_072929.json",
+                          "LengthBytes":  1901,
+                          "LastWriteTime":  "2026-11-13 07:29:29",
+                          "SHA256":  "37699B64A662E6C9B42AE5EE173C92A394588CC69560D88979FD32588E3D91F4"
+                      },
+                      {
+                          "RelativePath":  "\\Exports\\Public_Portals\\index.html",
+                          "LengthBytes":  2457,
+                          "LastWriteTime":  "2026-11-13 07:50:50",
+                          "SHA256":  "A38ACF31FCA601A9E95C316E07888B7E04AC9F377282FD2A6542360DA84EE1E1"
+                      },
+                      {
+                          "RelativePath":  "\\extensions\\sovereign_perimeter\\manifest.json",
+                          "LengthBytes":  270,
+                          "LastWriteTime":  "2026-11-11 18:25:59",
+                          "SHA256":  "D0C07DD80510E2C4A73DB6E615CA429961F1B2A9647DF286492936A8EE692A23"
+                      },
+                      {
+                          "RelativePath":  "\\extensions\\sovereign_perimeter\\engine_core\\haltron_core.py",
+                          "LengthBytes":  530,
+                          "LastWriteTime":  "2026-11-11 18:25:59",
+                          "SHA256":  "A626B6CF595498F2ACEB4B2B372A9727F7A141ADE54972CC6832BAAFA548E9B5"
+                      },
+                      {
+                          "RelativePath":  "\\extensions\\sovereign_perimeter\\engine_core\\platonic_algebra.py",
+                          "LengthBytes":  735,
+                          "LastWriteTime":  "2026-11-11 18:25:59",
+                          "SHA256":  "0DA5F871AC5E55F173FAD69F6994173B428400DED507B832257A40F27B5962B9"
+                      },
+                      {
+                          "RelativePath":  "\\extensions\\sovereign_perimeter\\engine_core\\platonic_core.py",
+                          "LengthBytes":  420,
+                          "LastWriteTime":  "2026-11-11 18:25:59",
+                          "SHA256":  "711447784C3D7C547F3B71F726A0A54EE724FD8F472BF60C837AF1633039566D"
+                      },
+                      {
+                          "RelativePath":  "\\extensions\\sovereign_perimeter\\engine_core\\zha_chinese.py",
+                          "LengthBytes":  599,
+                          "LastWriteTime":  "2026-11-11 18:25:59",
+                          "SHA256":  "C647F38EA59243155F651582E950A7AC6AE1FA68F524A81A015514DC73E801C3"
+                      },
+                      {
+                          "RelativePath":  "\\lattice\\docker_blockchain.jsonl",
+                          "LengthBytes":  231,
+                          "LastWriteTime":  "2026-11-13 07:34:28",
+                          "SHA256":  "4882684DAD90C1FF6D753CD80E5CCA4EE123B92DFAEC18B625377D97A2FAC237"
+                      },
+                      {
+                          "RelativePath":  "\\Matrix-Ledger\\MATRIX_JURY_LOGS.json",
+                          "LengthBytes":  13363,
+                          "LastWriteTime":  "2026-11-13 08:58:03",
+                          "SHA256":  "9C18FCF01899366EA02AABE2724BEE54687CD026A0B1DEB535996A5DFC079F09"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\charity_root_audit.jsonl",
+                          "LengthBytes":  282,
+                          "LastWriteTime":  "2026-11-14 15:48:40",
+                          "SHA256":  "A2331FC5D68DD09AF70B55785AC51DE20FE5E73ABD1DFF42F4A2A3B69D167D37"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\chinese_zha_integration.jsonl",
+                          "LengthBytes":  313,
+                          "LastWriteTime":  "2026-11-14 16:18:05",
+                          "SHA256":  "206D2019B45F8802030620B310F289A0702467CC36EBA4B91CB2E3CCDE177D42"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\chon_dark_matter_propagation_ledger.jsonl",
+                          "LengthBytes":  477,
+                          "LastWriteTime":  "2026-11-14 20:17:06",
+                          "SHA256":  "A27048B4BACA8352D0EAE86E3B01B62E1816BF25550E9E1A318C99C32A15CC4F"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\ecosystem-tie-in-ledger.jsonl",
+                          "LengthBytes":  1012,
+                          "LastWriteTime":  "2026-11-14 20:14:55",
+                          "SHA256":  "20E2687D091DA51D84970CFD9DC370384990367E9D525E1E7832F8BCDC6282AE"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\entropy_aero_irrigation.jsonl",
+                          "LengthBytes":  581,
+                          "LastWriteTime":  "2026-11-14 20:34:24",
+                          "SHA256":  "F77FC8C2EF6F76AE9EFA2478C2063BDEC9B653F8F4B81237D5849A57DEF57525"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\global_chromatic_firewall.jsonl",
+                          "LengthBytes":  302,
+                          "LastWriteTime":  "2026-11-14 16:08:43",
+                          "SHA256":  "E4CBDB8AEFF0FA417924E874F51AD6EBA4775A136BC459BEA27132CCB872BA23"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\interstellar_monsters_gridiron_tenet.jsonl",
+                          "LengthBytes":  698,
+                          "LastWriteTime":  "2026-11-14 20:35:49",
+                          "SHA256":  "E3F73168FCCB8E51F827460C72A9DBD13BC39D63E570F850A39B1D7705E625D8"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\mandelbrot_lattice_convergence.jsonl",
+                          "LengthBytes":  291,
+                          "LastWriteTime":  "2026-11-14 20:33:19",
+                          "SHA256":  "8B708CDC93C312CBC72CE9A91D4C0842BD0E7D5C5855A804B87F1C7FD65F5F9E"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\manifest_2026-11-10.json",
+                          "LengthBytes":  746,
+                          "LastWriteTime":  "2026-11-10 17:46:06",
+                          "SHA256":  "C31ED77CC87C2FBEF646E1166A8BB853325C6CBEBDDF9C62C8C489EB3168F37A"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\manifold_integrity_lock.jsonl",
+                          "LengthBytes":  257,
+                          "LastWriteTime":  "2026-11-14 15:51:55",
+                          "SHA256":  "62638F02B3E0AF7765A61559DD9C075670E286F0FB29479ECD769F820A5D9F36"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\parse_hotfix.jsonl",
+                          "LengthBytes":  165,
+                          "LastWriteTime":  "2026-11-14 15:53:13",
+                          "SHA256":  "D10DAA60990AEB94035CC07728D4F8462F21A865B0845BC46F01F4E0604991AE"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\phonectonic_flow_remix.jsonl",
+                          "LengthBytes":  330,
+                          "LastWriteTime":  "2026-11-14 16:04:43",
+                          "SHA256":  "E8B8295AE47F4DCBE1E595F44A78B71BE8D0DCF12238A55D9F2ABC0D1AC9E602"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\repository_manifest_sweep.jsonl",
+                          "LengthBytes":  301,
+                          "LastWriteTime":  "2026-11-14 17:44:14",
+                          "SHA256":  "954EAD1B68F00041F0EF348148606698B67D042CB94251DA49E22CCD1BFCDAF7"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\sovereign_victory_telemetry.jsonl",
+                          "LengthBytes":  264,
+                          "LastWriteTime":  "2026-11-14 16:09:52",
+                          "SHA256":  "CED21198C36DFD23C677BA4E6A2280605F47D356B4097EF4CFC2E61F7A55A63D"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\termux_bridge_sync.jsonl",
+                          "LengthBytes":  563,
+                          "LastWriteTime":  "2026-11-14 20:21:54",
+                          "SHA256":  "4D067A4BB70DA53F31DC20FB54CDCB3254CF4BBFA6EED0BE33EBC527C130C566"
+                      },
+                      {
+                          "RelativePath":  "\\mesh_outbox\\zha_unified_integration.jsonl",
+                          "LengthBytes":  362,
+                          "LastWriteTime":  "2026-11-14 16:12:55",
+                          "SHA256":  "D1EEED1EA8FBF3E4AF618998E7C7DB7EB7D5C9C8AACCE58FA58899691FFB4522"
+                      },
+                      {
+                          "RelativePath":  "\\outbox\\NCI_Pressure_Dispatch_20261111_205404.eml",
+                          "LengthBytes":  738,
+                          "LastWriteTime":  "2026-11-11 20:54:04",
+                          "SHA256":  "DA460C2580B7B421D312D8B00362969D8C25C25B1BAFF537AFF2C1AA08804CA8"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\chain_ledger.jsonl",
+                          "LengthBytes":  206,
+                          "LastWriteTime":  "2026-11-13 08:31:43",
+                          "SHA256":  "08491A1CCF823D6D38B1AC5FBD7499A77794213B43356EE7AB414C1926AA02CA"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\charity_wealth_tangle.jsonl",
+                          "LengthBytes":  219,
+                          "LastWriteTime":  "2026-11-13 07:46:59",
+                          "SHA256":  "860B0182A60EBA0A7D13E2421143A089247097198E2DD324B58406EEF0671514"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\Entangled_Sync_Audit_20261110.log",
+                          "LengthBytes":  1253,
+                          "LastWriteTime":  "2026-11-10 16:53:58",
+                          "SHA256":  "01984788166E96FFA1523E2E3F46AF80F7498DF4C1BD49CC9ACD39559CBA3B09"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\Execution_Audit_20261110.log",
+                          "LengthBytes":  479,
+                          "LastWriteTime":  "2026-11-10 16:44:26",
+                          "SHA256":  "4ADAFEF0723511D1E3A34DCAA22F903BB303BCF4C188880A448D15FB79FBCB28"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\HyperSeal_Session_20261113_082824.log",
+                          "LengthBytes":  197165,
+                          "LastWriteTime":  "2026-11-13 10:19:45",
+                          "SHA256":  "B662B19D79BABA61FB07EB5F8D79087C8D2CFC0A077904A11F4E6C23308DDE08"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\HyperSeal_Session_20261113_082911.log",
+                          "LengthBytes":  191241,
+                          "LastWriteTime":  "2026-11-13 10:19:45",
+                          "SHA256":  "864D1D224A4DC05A9A759ACA5DD6C853E63306BAB84FC4CA47A217FE74B16EDB"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\HyperSeal_Session_20261113_083021.log",
+                          "LengthBytes":  186024,
+                          "LastWriteTime":  "2026-11-13 10:19:45",
+                          "SHA256":  "7C598837216122B9CF340AF2B4273201CC8B0FF42CDB7A36C14D12D0ACDA2FF7"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\HyperSeal_Session_20261113_083114.log",
+                          "LengthBytes":  180279,
+                          "LastWriteTime":  "2026-11-13 10:19:45",
+                          "SHA256":  "CEAA65FE20DCAC96D58575E3C9BB1F8DAC5364009FC71A2FD5A6ADBF40E35743"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\HyperSeal_Session_20261113_083143.log",
+                          "LengthBytes":  1677,
+                          "LastWriteTime":  "2026-11-13 08:31:43",
+                          "SHA256":  "C9C0705B006025D7F3C0A8991A2B1C4CEE24E9E9D4296C19DBA56EE6E1D9016C"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\ledger_audit.jsonl",
+                          "LengthBytes":  6864,
+                          "LastWriteTime":  "2026-11-13 07:36:13",
+                          "SHA256":  "B2AC5FD2F3555E8E91207B8EB3D1368E6496E7E36AE2AEF91EDBD4B73D19D875"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\NPP_Infrastructure_Seal_20261110.log",
+                          "LengthBytes":  1876,
+                          "LastWriteTime":  "2026-11-10 17:00:43",
+                          "SHA256":  "77953B78EB658A6BDE9C534017480DA03F3A5814A91417394624C192826873DF"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\pty_tld_telemetry.jsonl",
+                          "LengthBytes":  3892,
+                          "LastWriteTime":  "2026-11-11 17:16:45",
+                          "SHA256":  "B29632044F5D129C8CFEE661F58C8F4F001CDCF32EDEF55DE023E53736D2C073"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\scan_report_20261113_072536.json",
+                          "LengthBytes":  1866,
+                          "LastWriteTime":  "2026-11-13 07:25:36",
+                          "SHA256":  "4683F0D64A78DA9425425A0FE4D5EA1B510464547CFC5DC902C9D8E84DB29AEA"
+                      },
+                      {
+                          "RelativePath":  "\\SovereignLedgerLogs\\Treasury_Audit_20261110.log",
+                          "LengthBytes":  2028,
+                          "LastWriteTime":  "2026-11-10 16:55:20",
+                          "SHA256":  "B501202A3E123EDE644115EC62F2A2AFD4CD83F05FC98564C619D0A25C3C2EDF"
+                      },
+                      {
+                          "RelativePath":  "\\StatutoryCertificates\\ATO_HMRC_CrossBorder_Compliance_Report.json",
+                          "LengthBytes":  697,
+                          "LastWriteTime":  "2026-11-10 19:42:33",
+                          "SHA256":  "3064B552EE10ECCE14838849FA99C6E6CA9D0A60E4E7D3575A713212345B936B"
+                      },
+                      {
+                          "RelativePath":  "\\StatutoryCertificates\\Statutory_Compliance_Certificate.html",
+                          "LengthBytes":  1850,
+                          "LastWriteTime":  "2026-11-13 06:55:04",
+                          "SHA256":  "7C35D0CE9A624FB3D94AD7C804F05144AA49C77C4B4A76B922B85C885EABDDF0"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\ehf_realtime_biometric_state.json",
+                          "LengthBytes":  661,
+                          "LastWriteTime":  "2026-11-10 19:47:32",
+                          "SHA256":  "18C59383A58C8BFD4C9BC8A67A2E155CEA4CD037C7DE43D92234B6EEC22C2D7D"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\ehf_v1.0.0_production_deployment.json",
+                          "LengthBytes":  705,
+                          "LastWriteTime":  "2026-11-10 19:47:50",
+                          "SHA256":  "93CED3D9A92F694B4FC7881E88E5A57A3D9F1DF1F3B788794D6A68964F7824C1"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\eshay_integrated_state_bridge.json",
+                          "LengthBytes":  4986911,
+                          "LastWriteTime":  "2026-11-07 17:38:57",
+                          "SHA256":  "7837F797FFD8DC51F809E0A658D71D3FD136B529E83513CBA541636B1A559D9C"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\esp32_hardware_state.json",
+                          "LengthBytes":  205,
+                          "LastWriteTime":  "2026-11-10 17:21:19",
+                          "SHA256":  "1DDE3AFC9630B8C79B23BB35EDBFA52B4B0CD152BCDC0DDCF4F9730EA3BE77D7"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\unified_zha_smart_home_integration.json",
+                          "LengthBytes":  547,
+                          "LastWriteTime":  "2026-11-10 19:50:19",
+                          "SHA256":  "292FD9CBF598A41F6E79B90708826400EA9CC1891040792DA1F2D1202D42137B"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\zha_chinese_smart_home_integration.json",
+                          "LengthBytes":  770,
+                          "LastWriteTime":  "2026-11-10 19:49:58",
+                          "SHA256":  "23B4D176E61E4970A1C112A5965BE8ABA429B410EBDE49A0C492BB2B4C7D9CE6"
+                      },
+                      {
+                          "RelativePath":  "\\telemetry\\zha_tron_orchestrator_integration.json",
+                          "LengthBytes":  600,
+                          "LastWriteTime":  "2026-11-10 19:51:32",
+                          "SHA256":  "65CC1BC4022D0B2E6317C63443C9EE0D8CF5B87557429276D39C305E57584222"
+                      },
+                      {
+                          "RelativePath":  "\\wushu_logs\\wushu_resonance_log.jsonl",
+                          "LengthBytes":  340,
+                          "LastWriteTime":  "2026-11-14 18:07:42",
+                          "SHA256":  "F145AFB9D49F2507286AA7CD6A260905A00EA8221DF78CD7366E208D16A94A90"
+                      },
+                      {
+                          "RelativePath":  "\\__pycache__\\consensus.cpython-314.pyc",
+                          "LengthBytes":  6377,
+                          "LastWriteTime":  "2026-11-12 19:02:47",
+                          "SHA256":  "CD585DB12CD1BBCB5AE8EEB6B4DE11F69AD2BDBF9238D28D28AAA7EE2BC78F9C"
+                      }
+                  ]
+}

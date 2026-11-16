@@ -1,0 +1,11 @@
+﻿{
+    "Index":  5,
+    "Timestamp":  "2026-11-07 15:00:24 +11:00",
+    "PrimaryGateway":  "robdoe.org.au",
+    "BackendEngine":  "aiagency101.xyo",
+    "ExternalWitness":  "royal.uk (Cryptographic State Attestation Proxy)",
+    "PreviousHash":  "dd85559939ed4d2bd348e9ea7657134791d30a20fbf02149450c151b2acef963",
+    "GitSyncTarget":  "Remote External Witness Repository Mirror",
+    "WitnessStatus":  "EXTERNAL_WITNESS_LOCKED_AND_PUSHED",
+    "BlockHash":  "49e1347d229768097e697803637ad1c67062cbd82dd4d7565a160e2af417a287"
+}

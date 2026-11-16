@@ -1,0 +1,47 @@
+﻿{
+    "Timestamp":  "2026-11-13 07:25:36",
+    "Event":  "NMAP_SHERLOCK_COMMANDEER_SEALED",
+    "TargetHost":  "127.0.0.1",
+    "OpenPorts":  [
+
+                  ],
+    "OsintTarget":  "robdoe",
+    "OsintHits":  [
+                      {
+                          "Platform":  "GitHub",
+                          "Url":  "https://github.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "GitLab",
+                          "Url":  "https://gitlab.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "HackerRank",
+                          "Url":  "https://www.hackerrank.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "DockerHub",
+                          "Url":  "https://hub.docker.com/u/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "Reddit",
+                          "Url":  "https://www.reddit.com/user/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "X (Twitter)",
+                          "Url":  "https://x.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "RobDoe.com",
+                          "Url":  "http://www.robdoe.com",
+                          "Status":  "INACTIVE"
+                      }
+                  ],
+    "BftSeal":  "0xbab03ae1918c25b87482a65df3d82260ee5a82aaa6305982e53946626a6531a0"
+}

@@ -1,0 +1,55 @@
+﻿{
+    "timestamp":  "2026-11-15T09:48:19.946Z",
+    "target_horizon":  "2110-02-24T23:36:28.000Z",
+    "registry":  "robdoe.pty",
+    "primary_domain":  "robdoe.com",
+    "secondary_domain":  "roberdoe.pw",
+    "operator":  "Robdoe Pty Tld",
+    "operator_handle":  "LESSGOObitty",
+    "jurisdiction":  "New South Wales, Australia (Sutherland Shire / St George)",
+    "dns_infrastructure":  "1.1.1.1 / 1.0.0.1 (Cloudflare DNSSEC)",
+    "bft_consensus":  {
+                          "validators":  [
+                                             "Validator_Alpha",
+                                             "Validator_Beta",
+                                             "Validator_Gamma",
+                                             "Validator_Delta"
+                                         ],
+                          "valid_signatures":  "4/4",
+                          "required_quorum":  3,
+                          "status":  "BFT_QUORUM_VERIFIED"
+                      },
+    "cryptographic_roots":  {
+                                "state_root":  "0xB712F2E02465485CC24AF2C93B16DA1D1D97779F21B847E8D3776ED6B99CDFC2",
+                                "truth_root":  "0x8840A215E163270D13CB086AD67D1F047B243BBC29901EA3C0C5248632322DBB"
+                            },
+    "substrate_nodes":  {
+                            "C:\\robdoe-Inc-Charity":  {
+                                                           "status":  "SYNCED_AND_SEALED",
+                                                           "files":  127,
+                                                           "root_hash":  "b393b51abfce99e1889da8e71f046294b5e80e70fcbc7b1723eaeda449156516e5e366575092e3621b1436ad94c68b1270b53892a20fcf10c84ef1d54301523c"
+                                                       },
+                            "C:\\kubernetes":  {
+                                                   "status":  "SYNCED_AND_SEALED",
+                                                   "files":  30438,
+                                                   "root_hash":  "0842626f39772909e80d7362c1a430b498c0451578b42a615d5d7d4674a9d0b7db70cb949f666016ea3871fffa69baf3b9b46404126b9959824dc96f24c0d46c"
+                                               }
+                        },
+    "monolith_metrics":  {
+                             "hash_algorithm":  "SHA-256 / SHA-512 (Hybrid Stream)",
+                             "total_artifacts_indexed":  30565,
+                             "total_bytes_sealed":  270051066,
+                             "previous_block_hash":  "E70026F94879E22F19042CAC354F66D9DE4F21542CAE51BDB2E78FED39781601",
+                             "monolith_root_hash":  "95d11cef4254bf1b2198711340ed26f390fb12a1f461b07e47880a143925433d41bb060f377dbb089ed7be4b6829e65c9bdd6951262d4b293c4ab501a3d39404",
+                             "hardware_entropy_seed":  "7a9b5c660d5808ceacf671beee362e50f97d6d340233e421008caa27d0ab9afc",
+                             "coherence_state":  "1.000000_ZERO_ENTROPY_LOSS"
+                         },
+    "compliance_frameworks":  {
+                                  "evidence_act_1995":  "Section 146 Court-Admissible Custody Sealed"
+                              },
+    "latest_merkle_root":  "37d39ec537f02b35c00c2b2151e99e6147f2a88836543821c689d775b6a00003",
+    "z_axis_state":  "Infinity",
+    "atmospheric_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "fractal_root_hash":  "37d39ec537f02b35c00c2b2151e99e6147f2a88836543821c689d775b6a00003",
+    "crypto_alignment_timestamp":  "2026-11-15T10:28:38.344Z"
+}

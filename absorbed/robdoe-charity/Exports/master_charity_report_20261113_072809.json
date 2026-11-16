@@ -1,0 +1,435 @@
+﻿{
+    "Timestamp":  "2026-11-13 07:28:08",
+    "Event":  "CHARITY_WORKSPACE_MASTER_INTEGRATION",
+    "WorkspacePath":  "C:\\robdoe-Inc-Charity",
+    "TotalFilesIndexed":  85,
+    "LedgerEventCount":  16,
+    "MasterBftSeal":  "0x570691c4e710ca5d2c5cbd478c17666f32a2dfdcbb62aed5fc7a7627d5611749",
+    "InventoryManifest":  [
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\.unit_darkmatter_hash",
+                                  "Size":  67,
+                                  "Modified":  "\/Date(1794108634146)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\72_Node_Manifest.csv",
+                                  "Size":  4345,
+                                  "Modified":  "\/Date(1794023703990)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Advanced_Sovereign_Charity_Manifest.json",
+                                  "Size":  331,
+                                  "Modified":  "\/Date(1794300850160)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\AgencyManifest_Seal.json",
+                                  "Size":  1808,
+                                  "Modified":  "\/Date(1794051298122)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\bridge_state.json",
+                                  "Size":  186,
+                                  "Modified":  "\/Date(1794512492663)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Byzantine_Sovereign_Manifest.json",
+                                  "Size":  2463,
+                                  "Modified":  "\/Date(1794244095713)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\chain_ledger.jsonl",
+                                  "Size":  148875,
+                                  "Modified":  "\/Date(1794512244585)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\com6_hardware_audit_20261113_064942.json",
+                                  "Size":  200,
+                                  "Modified":  "\/Date(1794512988869)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\entity_manifest.json",
+                                  "Size":  640,
+                                  "Modified":  "\/Date(1794481359949)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\esp32_hardware_state.json",
+                                  "Size":  929,
+                                  "Modified":  "\/Date(1794387769925)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\esp32_live_telemetry.jsonl",
+                                  "Size":  368,
+                                  "Modified":  "\/Date(1794487241356)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\evm_witness_ecosystem_ledger.jsonl",
+                                  "Size":  437,
+                                  "Modified":  "\/Date(1794487396074)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Executive_Audit_Summary.txt",
+                                  "Size":  1098,
+                                  "Modified":  "\/Date(1794289274779)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\fractal_merkle_seal.log",
+                                  "Size":  1881,
+                                  "Modified":  "\/Date(1794387898829)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\genesis_block.json",
+                                  "Size":  290,
+                                  "Modified":  "\/Date(1794240522040)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\granular_weekly_payroll_ledger.json",
+                                  "Size":  1415,
+                                  "Modified":  "\/Date(1794389130021)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\ledger.json",
+                                  "Size":  463,
+                                  "Modified":  "\/Date(1794241754283)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Master_Sovereign_Harness.ps1",
+                                  "Size":  4276,
+                                  "Modified":  "\/Date(1794243791419)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Master_Sovereign_Harness_PS51.ps1",
+                                  "Size":  8046,
+                                  "Modified":  "\/Date(1794377354791)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\mathematical_reconciliation_seal.json",
+                                  "Size":  653,
+                                  "Modified":  "\/Date(1794389280812)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\MerkleManifest_Seal.json",
+                                  "Size":  1402,
+                                  "Modified":  "\/Date(1794051423133)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\merkle_chain_ledger.jsonl",
+                                  "Size":  142,
+                                  "Modified":  "\/Date(1794051423137)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\merkle_dag_lattice.jsonl",
+                                  "Size":  512077,
+                                  "Modified":  "\/Date(1794513303244)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Parse_Carina_MerkleTangled_Stream.ps1",
+                                  "Size":  4037,
+                                  "Modified":  "\/Date(1794298109253)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\power_shell_audit_manifest.json",
+                                  "Size":  4895,
+                                  "Modified":  "\/Date(1794299958885)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Professional_Payload.json",
+                                  "Size":  2907,
+                                  "Modified":  "\/Date(1794513304208)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\pty_tld_telemetry.jsonl",
+                                  "Size":  3275,
+                                  "Modified":  "\/Date(1794513303754)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Public_Compliance_Summary.txt",
+                                  "Size":  1350,
+                                  "Modified":  "\/Date(1794290320006)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Run-Ascension.ps1",
+                                  "Size":  8726,
+                                  "Modified":  "\/Date(1794475071608)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Run-CharityTrinity.ps1",
+                                  "Size":  3299,
+                                  "Modified":  "\/Date(1794513091083)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Run-MasterController.ps1",
+                                  "Size":  2683,
+                                  "Modified":  "\/Date(1794513301240)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Run-RegionalMeshAgent.ps1",
+                                  "Size":  8703,
+                                  "Modified":  "\/Date(1794512840546)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Run_PTY_HUD.ps1",
+                                  "Size":  5010,
+                                  "Modified":  "\/Date(1794255673032)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\six_year_block_payroll_ledger.json",
+                                  "Size":  5026,
+                                  "Modified":  "\/Date(1794389353972)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignDarkMatterUnitManifest.json",
+                                  "Size":  486602,
+                                  "Modified":  "\/Date(1794108635412)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Sovereign_Byzantine_Harness.ps1",
+                                  "Size":  4528,
+                                  "Modified":  "\/Date(1794244095595)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\sovereign_engine.py",
+                                  "Size":  1294,
+                                  "Modified":  "\/Date(1794196568222)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\sovereign_reel_audit.jsonl",
+                                  "Size":  3768,
+                                  "Modified":  "\/Date(1794388323493)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\state_audit.log",
+                                  "Size":  1703,
+                                  "Modified":  "\/Date(1794033044955)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\vault_audit_attestation.jsonl",
+                                  "Size":  597,
+                                  "Modified":  "\/Date(1794513301792)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Verify-SovereignState.ps1",
+                                  "Size":  4635,
+                                  "Modified":  "\/Date(1794483472361)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Verify-SovereignVault.ps1",
+                                  "Size":  8624,
+                                  "Modified":  "\/Date(1794513222395)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Verify_Ledger.ps1",
+                                  "Size":  3006,
+                                  "Modified":  "\/Date(1794255233322)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Verify_Legal_Ledger.ps1",
+                                  "Size":  2882,
+                                  "Modified":  "\/Date(1794377323304)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\workspace_state_verification.json",
+                                  "Size":  541,
+                                  "Modified":  "\/Date(1794392280281)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\.github\\workflows\\lattice-ci.yml",
+                                  "Size":  931,
+                                  "Modified":  "\/Date(1794203110769)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_01_Bridge_State.json",
+                                  "Size":  901,
+                                  "Modified":  "\/Date(1794023625347)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_02_Merkle_Root.json",
+                                  "Size":  457,
+                                  "Modified":  "\/Date(1794023660090)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_03_NPP_Alignment.json",
+                                  "Size":  1364,
+                                  "Modified":  "\/Date(1794023856422)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_04_Backend_Web3_Alignment.json",
+                                  "Size":  801,
+                                  "Modified":  "\/Date(1794023948588)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_05_External_Witness.json",
+                                  "Size":  541,
+                                  "Modified":  "\/Date(1794024024222)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_06_Crown_Legal_Charter.json",
+                                  "Size":  1011,
+                                  "Modified":  "\/Date(1794024272239)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_07_Commonwealth_Ping_Witness.json",
+                                  "Size":  1169,
+                                  "Modified":  "\/Date(1794024378718)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_08_Check_Pool_Audit.json",
+                                  "Size":  600,
+                                  "Modified":  "\/Date(1794024507387)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_09_1Qunit_Liquidation_Flux.json",
+                                  "Size":  585,
+                                  "Modified":  "\/Date(1794024665496)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Block_10_MultiDomain_Attestation.json",
+                                  "Size":  588,
+                                  "Modified":  "\/Date(1794025682223)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\eshay_xyo_event_ledger.json",
+                                  "Size":  3407,
+                                  "Modified":  "\/Date(1793902254745)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\Blockchain\\Genesis_Block.json",
+                                  "Size":  451,
+                                  "Modified":  "\/Date(1794023511059)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\EntityManifests\\dockerhub_bio.txt",
+                                  "Size":  114,
+                                  "Modified":  "\/Date(1794515204777)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\EntityManifests\\entity_profile.json",
+                                  "Size":  531,
+                                  "Modified":  "\/Date(1794515204772)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\EntityManifests\\README.md",
+                                  "Size":  405,
+                                  "Modified":  "\/Date(1794515204775)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\manifest.json",
+                                  "Size":  270,
+                                  "Modified":  "\/Date(1794381959771)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\haltron_core.py",
+                                  "Size":  530,
+                                  "Modified":  "\/Date(1794381959780)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\platonic_algebra.py",
+                                  "Size":  735,
+                                  "Modified":  "\/Date(1794381959777)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\platonic_core.py",
+                                  "Size":  420,
+                                  "Modified":  "\/Date(1794381959776)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\zha_chinese.py",
+                                  "Size":  599,
+                                  "Modified":  "\/Date(1794381959773)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\mesh_outbox\\manifest_2026-11-10.json",
+                                  "Size":  746,
+                                  "Modified":  "\/Date(1794293166376)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\outbox\\NCI_Pressure_Dispatch_20261111_205404.eml",
+                                  "Size":  738,
+                                  "Modified":  "\/Date(1794390844188)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Entangled_Sync_Audit_20261110.log",
+                                  "Size":  1253,
+                                  "Modified":  "\/Date(1794290038288)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Execution_Audit_20261110.log",
+                                  "Size":  479,
+                                  "Modified":  "\/Date(1794289466602)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\ledger_audit.jsonl",
+                                  "Size":  5535,
+                                  "Modified":  "\/Date(1794515136300)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\NPP_Infrastructure_Seal_20261110.log",
+                                  "Size":  1876,
+                                  "Modified":  "\/Date(1794290443217)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\pty_tld_telemetry.jsonl",
+                                  "Size":  3892,
+                                  "Modified":  "\/Date(1794377805723)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\scan_report_20261113_072536.json",
+                                  "Size":  1866,
+                                  "Modified":  "\/Date(1794515136304)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Treasury_Audit_20261110.log",
+                                  "Size":  2028,
+                                  "Modified":  "\/Date(1794290120400)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\StatutoryCertificates\\ATO_HMRC_CrossBorder_Compliance_Report.json",
+                                  "Size":  697,
+                                  "Modified":  "\/Date(1794300153286)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\StatutoryCertificates\\Statutory_Compliance_Certificate.html",
+                                  "Size":  1850,
+                                  "Modified":  "\/Date(1794513304224)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\ehf_realtime_biometric_state.json",
+                                  "Size":  661,
+                                  "Modified":  "\/Date(1794300452064)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\ehf_v1.0.0_production_deployment.json",
+                                  "Size":  705,
+                                  "Modified":  "\/Date(1794300470522)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\eshay_integrated_state_bridge.json",
+                                  "Size":  4986911,
+                                  "Modified":  "\/Date(1794033537303)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\esp32_hardware_state.json",
+                                  "Size":  205,
+                                  "Modified":  "\/Date(1794291679324)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\unified_zha_smart_home_integration.json",
+                                  "Size":  547,
+                                  "Modified":  "\/Date(1794300619744)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\zha_chinese_smart_home_integration.json",
+                                  "Size":  770,
+                                  "Modified":  "\/Date(1794300598795)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\telemetry\\zha_tron_orchestrator_integration.json",
+                                  "Size":  600,
+                                  "Modified":  "\/Date(1794300692573)\/"
+                              },
+                              {
+                                  "Path":  "C:\\robdoe-Inc-Charity\\__pycache__\\consensus.cpython-314.pyc",
+                                  "Size":  6377,
+                                  "Modified":  "\/Date(1794470567399)\/"
+                              }
+                          ]
+}

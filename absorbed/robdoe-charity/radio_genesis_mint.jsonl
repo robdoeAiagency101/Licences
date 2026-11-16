@@ -1,0 +1,33 @@
+﻿{
+    "timestamp":  "2026-11-15T13:54:03.474Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "mint_symbol":  "GENESIS-RF",
+    "genesis_merkle_root":  "C0CFF35D113D12508263928F472734344EF4F82A73BAA62E60FD15AD03DFB17C89B97AD38E01598636C98D167812977F500826F8D21E270B67299C1DFD867ECE",
+    "frequencies":  [
+                        {
+                            "Band":  "RF-GEN-01",
+                            "Frequency":  "32.768 kHz Quartz Oscillator",
+                            "State":  "Resonance Locked"
+                        },
+                        {
+                            "Band":  "RF-GEN-02",
+                            "Frequency":  "915 MHz LoRa Broadcast",
+                            "State":  "Mint Signal Dispatched"
+                        },
+                        {
+                            "Band":  "RF-GEN-03",
+                            "Frequency":  "COM6 Hardware Signer",
+                            "State":  "Genesis Block Signed"
+                        },
+                        {
+                            "Band":  "RF-GEN-04",
+                            "Frequency":  "IP 34.68.218.70 Uplink",
+                            "State":  "Genesis Registry Synced"
+                        }
+                    ],
+    "audit_salt":  "83120F1685C815B3112349F5B3DB680D",
+    "mint_state":  "Radio Genesis Minted // Tighter Than A Vault // Forward Only"
+}
