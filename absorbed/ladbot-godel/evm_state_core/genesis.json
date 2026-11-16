@@ -1,0 +1,8 @@
+﻿{
+    "timestamp":  "2026-11-13T09:14:04.682+11:00",
+    "chainId":  13371401,
+    "nodeValidator":  "LadbotOneLad",
+    "chainName":  "robdoe_byzantine_evm",
+    "consensus":  "Proof-Of-Sovereign-Authority-BFT",
+    "byzantineThreshold":  "66.7%"
+}
