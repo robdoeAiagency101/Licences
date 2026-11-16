@@ -1,0 +1,6 @@
+[2026-11-12 20:04:05.517] [DEFAULT] [ERC721-REGISTRAR] Initializing ERC-721 on-chain domain registry builder in C:\bitcoin-erc721...
+[2026-11-12 20:04:05.530] [DEFAULT] [ERC721-REGISTRAR] Smart contract successfully generated -> C:\bitcoin-erc721\SovereignDomainRegistry.sol
+[2026-11-12 20:04:05.540] [DEFAULT] [ERC721-REGISTRAR] Embedded Merkle Root: 0x0000000000000000000000000000000000000000000000000000000000000000
+[2026-11-12 20:04:06.199] [DEFAULT] [ERC721-REGISTRAR] Git repository committed: ERC721 Smart Contract & Domain Registry Generated - Root: 0x00000000
+[2026-11-12 20:04:06.691] [DEFAULT] [ERC721-REGISTRAR] ERC721 registry contract pushed to remote repository successfully.
+[2026-11-12 20:04:06.701] [DEFAULT] [ERC721-REGISTRAR] ERC-721 blockchain registration build complete.
