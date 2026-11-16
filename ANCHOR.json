@@ -1,17 +1,1 @@
-{
-    "Entity":  "robdoe.Inc PTY TLD",
-    "Timestamp":  "1793466880.65873",
-    "TargetLayer":  "C:\\atmospheric-truth-layer",
-    "MasterRoot":  "2a28d16c98c6ede971d903b2f40bc742a02f1a58bf0df217353837408ebcea10",
-    "FileCount":  101,
-    "SettlementEpoch":  "1793468809.61667",
-    "ExtendedPortfolioSync":  "1793468972.50661",
-    "TokenizedWeb3Sync":  "1793469176.80116",
-    "GenesisBTreeRoot":  "4f6fc4cec45b15b15bb660f27b94fb5844b9b9feafbe7704b0e21357255aed00",
-    "Quartz20DeltaRoot":  "0x72TANE_QUARTZ_20DELTA_002MHZ_ROOT_SEALED",
-    "PiezoFrequency":  "0.02MHz",
-    "EnhancedCompositeMerkleRoot":  "b5cad29bdcfde1c9ad6411e3997df3948236a360d01cdb73664e017d873ca909",
-    "TaneMandelbrotMerkleRoot":  "0x72TANE_MANDELBROT_MERKLE_ROOT_9999_SEALED",
-    "WhakapapaProofIntegrity":  "100% Immutable Whakapapa Proof",
-    "LastEnhancedLockEpoch":  "1793557627.36141"
-}
+﻿{"Timestamp":"2026-11-16 06:55:52","AnchorProofType":"SHA-512_SOVEREIGN_ANCHOR","Sha512Hash":"FD301EAEE7BC0ED359D055EE459CF5E8C5EEAD6E69467D5C4923EFCFCF9876374185A6A5AAE876FDE737F89B057CCF8FE9F0ECC8E5520266049D265A18579242","SourceLog":"merkle_dag_state.log","Status":"LOCKED_IN_THE_ETHER"}
