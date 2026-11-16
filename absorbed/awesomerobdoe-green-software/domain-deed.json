@@ -1,0 +1,8 @@
+﻿{
+    "target_namespace":  "robdoe.com",
+    "records":  {
+                    "wallet1":  "0x7F3E2B1A4D9C6F2E5B8A1D7C4F9E2B6A7F3E2B1A",
+                    "wallet2":  "0x8G4F3C2B5E0D7G3F6C9B2E8D5G0F3C7B8G4F3C2B",
+                    "treasury":  "robdoe.Inc.Charity"
+                }
+}
