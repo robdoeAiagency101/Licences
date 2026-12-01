@@ -1,0 +1,1 @@
+{"ts":"2026-12-01T22:37:19.231445+00:00","method":"eth_sendTransaction","tx_hash":"0xe947768c2037b7f82ee46388ce91835c3da1e7b67efed8aaaf59acf89826118e","params":[{"from":"0xYourSovereignWeb3WalletAddressHere","to":"0xTargetOracleSmartContractAddress","data":"0xaa7134f0f0068247f9d5e9ea98344f3c581bb5c491eba7ac403da1943275a71c65d2e8ea"}]}
