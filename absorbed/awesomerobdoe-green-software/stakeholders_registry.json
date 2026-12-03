@@ -1,0 +1,74 @@
+﻿[
+    {
+        "TldScope":  ".pw / .robdoe",
+        "Name":  "Eric Hadfield",
+        "Id":  1,
+        "Role":  "Core Origin / Keyholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Mitchell Perry",
+        "Id":  2,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Blake Kakura",
+        "Id":  3,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Jason Slade",
+        "Id":  4,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "James Laird Brittion",
+        "Id":  5,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Luke Wainwright",
+        "Id":  6,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Nobby Rapata",
+        "Id":  7,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Nobby Rapata (Node 2)",
+        "Id":  8,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Hassan Bassi",
+        "Id":  9,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "Cruz Brigs",
+        "Id":  10,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "PTY Network",
+        "Name":  "TN",
+        "Id":  11,
+        "Role":  "Sovereign Shareholder"
+    },
+    {
+        "TldScope":  "Top-Level Registry",
+        "Name":  "Robdoe Sovereign Node",
+        "Id":  12,
+        "Role":  "PTY TLD Anchor"
+    }
+]

@@ -1,0 +1,15 @@
+﻿{
+    "audit_timestamp":  "2026-11-10T08:42:32Z",
+    "entity_name":  "Robdoe Pty Tld",
+    "foundational_charity":  "robdoe.Inc.Charity",
+    "jurisdictions":  [
+                          "Australia (ATO)",
+                          "United Kingdom (HMRC)"
+                      ],
+    "tax_treaty_basis":  "Australia-UK Double Taxation Agreement (DTA) \u0026 OECD Transfer Pricing Guidelines",
+    "permanent_establishment":  "None in UK; digital-only sovereign infrastructure node.",
+    "primary_domain":  "robdoe.com",
+    "secondary_domain":  "roberdoe.pw",
+    "compliance_status":  "PHASE-LOCKED_ACTIVE",
+    "ledger_integrity":  "Verified via Local Merkle B-Tree DAG"
+}

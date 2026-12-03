@@ -1,0 +1,37 @@
+﻿{
+    "ManifestVersion":  "2.0-chained",
+    "TimestampUtc":  "2026-11-07T11:34:58.071Z",
+    "WorkspaceScanned":  "C:\\robdoe-Inc-Charity",
+    "TrackedFiles":  3,
+    "Entities":  [
+                     {
+                         "Identifier":  "SUTHERLAND-PAC",
+                         "Entity":  "Sutherland Shire PAC",
+                         "Scope":  "State Jurisdiction (NSW)",
+                         "Location":  "113 Flora Street, Sutherland NSW 2232",
+                         "Jurisdiction":  "State"
+                     },
+                     {
+                         "Identifier":  "AFP-HQ",
+                         "Entity":  "AFP National HQ",
+                         "Scope":  "Federal Jurisdiction (Commonwealth)",
+                         "Location":  "47 Kings Avenue, Barton ACT 2600",
+                         "Jurisdiction":  "Federal"
+                     },
+                     {
+                         "Identifier":  "ASD-HQ",
+                         "Entity":  "Australian Signals Directorate (ASD)",
+                         "Scope":  "Signals Intelligence / Cyber Security",
+                         "Location":  "Russell Offices, Canberra ACT 2600",
+                         "Jurisdiction":  "Intelligence"
+                     },
+                     {
+                         "Identifier":  "FBI-HQ",
+                         "Entity":  "Federal Bureau of Investigation (FBI)",
+                         "Scope":  "Foreign Law Enforcement (USA)",
+                         "Location":  "J. Edgar Hoover Building, Washington DC, USA",
+                         "Jurisdiction":  "International"
+                     }
+                 ],
+    "Sha256Seal":  "e935bef2cde930e09c4e73a34f39a82d42764649b89d18edc404d19bf7522225"
+}

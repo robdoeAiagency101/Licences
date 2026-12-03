@@ -1,0 +1,21 @@
+﻿{
+    "timestamp":  "2026-11-15T12:20:14.813Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "primary_oracle":  "RobDoe.com",
+    "orchard_node":  "orchardappletree.com",
+    "gateway_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "substrate_path":  "C:\\ghstesp-cyd-case",
+    "enclosure_models":  {
+                             "aux_retainer":  "aux_retainer.stl (2.41 MB)",
+                             "back_shell":  "back_shell.stl (24.21 MB - Main Chassis)",
+                             "front_shell":  "front_shell.stl (9.38 MB - Display Frame)",
+                             "ip5306_retainer":  "ip5306_retainer.stl (485 KB - Power Management)",
+                             "ip_button":  "ip_button.stl (713 KB - Tactile Actuator)",
+                             "nav_retainer":  "nav_retainer.stl (723 KB - Navigation Mount)",
+                             "sd_retainer":  "sd_retainer.stl (485 KB - Storage Mount)",
+                             "fractal_seal":  "fractal_merkle_seal.log (Cryptographic State Seal)"
+                         },
+    "status":  "GhostESP-CYD CAD Enclosure Audited \u0026 Root-Hashed"
+}

@@ -1,0 +1,3 @@
+{"Sequence":0,"Port":"COM6","RawData":"ACK_BUS_IDLE_READY","Timestamp":"2026-11-11T20:03:17Z"}
+{"Sequence":1,"Port":"COM6","Payload":"ACK_ESP32_HANDSHAKE_VERIFIED","Timestamp":"2026-11-11T20:04:27Z"}
+{"timestamp":"2026-11-12T23:40:41+11:00","node":"RobDoe-Sovereign-ESP32","clock_mhz":40,"status":"LOCKED","frequency":"PURPLE","wobble":0.052,"hash_mode":"SHA-256"}

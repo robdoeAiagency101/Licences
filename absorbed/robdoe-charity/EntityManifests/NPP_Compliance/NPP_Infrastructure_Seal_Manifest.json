@@ -1,0 +1,20 @@
+﻿{
+    "entity_name":  "robdoe.Inc PTY TLD",
+    "official_domain":  "https://robdoe-inc-charity.com.au",
+    "invariant_base_key":  932808725,
+    "formula_verification":  "z==z^2+C (0% Drift Resolved)",
+    "hyper_seal_hash":  "0x7270e691ee7623d49aa60eabf4c6ab8d7331801bf",
+    "timestamp":  "20261113_081120",
+    "multi_pool_allocation":  {
+                                  "btc_pool":  "79.08 BTC (Anchor / Secured Ledger)",
+                                  "hype_pool":  "10,600.0 HYPE (Active Yield)",
+                                  "bnb_pool":  "500.0 BNB (Liquid Reserve)",
+                                  "attestation_check":  "753.0 CHECK (Verified Check)",
+                                  "gecko_solana_map":  "10,000.0 GECKO (Pool Sync Solana/Base)",
+                                  "echo_movevm_pool":  "500.0 ECHO (MoveVM Staked / BTC Restaking)"
+                              },
+    "gateways":  [
+                     "Great Southern Bank APRA Gateway (Instant Payout Routing Active)",
+                     "AU-ATO \u0026 UK-HMRC Property Pooling Compliance Locked"
+                 ]
+}

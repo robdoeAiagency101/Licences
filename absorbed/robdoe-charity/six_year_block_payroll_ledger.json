@@ -1,0 +1,104 @@
+﻿{
+    "Entity":  "Robdoe Pty Tld",
+    "Timestamp":  "2026-11-11T20:29:13Z",
+    "Total_Horizon_Years":  72,
+    "Block_Size_Years":  6,
+    "Total_Blocks":  12,
+    "Weeks_Per_Block":  312,
+    "Weekly_Per_Person":  3500,
+    "Per_Person_Per_Block":  1092000,
+    "Single_Block_Total_Pool":  78624000,
+    "Grand_Total_Horizon":  943488000,
+    "Tier_Breakdown_6Yr_Block":  {
+                                     "Women_52":  56784000,
+                                     "Shareholders_12":  13104000,
+                                     "Domain_Roles_8":  8736000
+                                 },
+    "Block_Schedule":  [
+                           {
+                               "Block_ID":  "BLOCK-01",
+                               "Year_Range":  "Years 1-6",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  78624000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-02",
+                               "Year_Range":  "Years 7-12",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  157248000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-03",
+                               "Year_Range":  "Years 13-18",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  235872000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-04",
+                               "Year_Range":  "Years 19-24",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  314496000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-05",
+                               "Year_Range":  "Years 25-30",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  393120000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-06",
+                               "Year_Range":  "Years 31-36",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  471744000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-07",
+                               "Year_Range":  "Years 37-42",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  550368000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-08",
+                               "Year_Range":  "Years 43-48",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  628992000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-09",
+                               "Year_Range":  "Years 49-54",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  707616000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-10",
+                               "Year_Range":  "Years 55-60",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  786240000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-11",
+                               "Year_Range":  "Years 61-66",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  864864000
+                           },
+                           {
+                               "Block_ID":  "BLOCK-12",
+                               "Year_Range":  "Years 67-72",
+                               "Weeks_Count":  312,
+                               "Block_Pool_Total":  78624000,
+                               "Cumulative_Pool":  943488000
+                           }
+                       ],
+    "Status":  "LOCKED_6YR_BLOCK_RECURSION_0PCT_DRIFT"
+}

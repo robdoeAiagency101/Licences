@@ -1,0 +1,32 @@
+﻿{
+    "timestamp":  "2026-11-15T11:17:49.176Z",
+    "operator":  "Robdoe Pty Tld",
+    "oracle_anchor":  "RobDoe.com",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "network_identity":  "RobDoeNet",
+    "celestial_scope":  "Global Triangulation Matrix",
+    "stellar_anchors":  [
+                            {
+                                "Anchor":  "Polaris (Alpha Ursae Minoris)",
+                                "Role":  "Northern Celestial Pole Anchor",
+                                "RA":  "02h 31m 49s",
+                                "Dec":  "+89° 15\u0027 51\"",
+                                "HashAnchor":  "e14f...a3d-POLARIS"
+                            },
+                            {
+                                "Anchor":  "Southern Cross (Crux)",
+                                "Role":  "Primary Southern Latitude Orientation",
+                                "RA":  "12h 26m 35s",
+                                "Dec":  "-60° 11\u0027 23\"",
+                                "HashAnchor":  "e14f...a3d-CRUX"
+                            },
+                            {
+                                "Anchor":  "Carina (Canopus / Eta Carinae)",
+                                "Role":  "Deep Southern Galactic \u0026 High-Energy Beacon",
+                                "RA":  "06h 23m 57s",
+                                "Dec":  "-52° 41\u0027 44\"",
+                                "HashAnchor":  "e14f...a3d-CARINA"
+                            }
+                        ],
+    "status":  "Locked to Pole \u0026 Horizon"
+}

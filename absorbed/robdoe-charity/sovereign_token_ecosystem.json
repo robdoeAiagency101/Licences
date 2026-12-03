@@ -1,0 +1,48 @@
+﻿{
+    "StateRoot":  "0x12F6E1CCFA79237AE9CFDF20297F0A8D2E64BA043696FA76E509908F599F26C9",
+    "Ecosystem":  {
+                      "Timestamp":  "2026-11-15T20:53:06.394Z",
+                      "Namespace":  "robdoe.pty",
+                      "RegistryOwner":  "RobDoe Pty Ltd",
+                      "ERC20_Fungible":  {
+                                             "TokenName":  "RobDoe Sovereign Utility",
+                                             "Symbol":  "PTY",
+                                             "TotalSupply":  1000000000,
+                                             "Balances":  {
+                                                              "0xRobDoeMaster":  750000000,
+                                                              "0xTreasuryVault":  250000000
+                                                          }
+                                         },
+                      "ERC721_NonFungible":  [
+                                                 {
+                                                     "TokenId":  1,
+                                                     "Name":  "Sovereign Land Title - Lot 1",
+                                                     "Owner":  "0xRobDoeMaster"
+                                                 },
+                                                 {
+                                                     "TokenId":  2,
+                                                     "Name":  "Node Genesis Authority",
+                                                     "Owner":  "0xTreasuryVault"
+                                                 }
+                                             ],
+                      "ERC1155_MultiToken":  {
+                                                 "Batches":  [
+                                                                 {
+                                                                     "ClassId":  101,
+                                                                     "Type":  "Fungible-Resource",
+                                                                     "Balances":  {
+                                                                                      "0xRobDoeMaster":  5000,
+                                                                                      "0xNode02":  1200
+                                                                                  }
+                                                                 },
+                                                                 {
+                                                                     "ClassId":  202,
+                                                                     "Type":  "Unique-Hardware-Key",
+                                                                     "Balances":  {
+                                                                                      "0xRobDoeMaster":  1
+                                                                                  }
+                                                                 }
+                                                             ]
+                                             }
+                  }
+}

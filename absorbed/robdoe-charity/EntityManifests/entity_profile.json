@@ -1,0 +1,12 @@
+﻿{
+    "Entity":  "robdoe",
+    "Registry":  "ROBDOE PTY TLD",
+    "Initialized":  "2026-11-13T07:26:44Z",
+    "Handles":  {
+                    "GitHub":  "https://github.com/robdoe",
+                    "GitLab":  "https://gitlab.com/robdoe",
+                    "DockerHub":  "https://hub.docker.com/u/robdoe",
+                    "Domain":  "http://www.robdoe.com"
+                },
+    "CoreBio":  "Sovereign local technical infrastructure, decentralized ledger validation, and automated script engineering."
+}

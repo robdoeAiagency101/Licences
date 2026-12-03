@@ -1,0 +1,774 @@
+{"TimestampUtc":"2026-11-07T11:34:58.071Z","Seal":"e935bef2cde930e09c4e73a34f39a82d42764649b89d18edc404d19bf7522225","FileCount":3}
+{"timestamp": "2026-11-09 14:56:08", "status": "EXECUTED", "manifest_hash": "690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff", "engine": "sovereign_engine.py"}
+{"timestamp":"2026-11-09 14:59:47","status":"VERIFIED_SEAL","manifest_hash":"690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff","engine":"PowerShell 5.1 Direct Append"}
+{"timestamp":"2026-11-09 15:01:39","status":"ENTANGLEMENT_SYNCHRONIZED","manifest_hash":"690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff","nodes":["node_C_carbon","node_H_hydrogen","node_N_nitrogen","node_O_oxygen","robdoe_pulse"],"channel":"FORWARD_ONLY"}
+{"timestamp":"2026-11-09 15:02:37","entity":"robdoe.Inchariety Pty Tld","status":"ENTITY_REGISTERED_SOVEREIGN","manifest_hash":"690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff","jurisdiction":"Ground-Level / Independent"}
+{"timestamp_utc":"2026-11-09T04:06:39Z","epoch":1794236800,"entity":"robdoe.Inchariety Pty Tld","status":"MULTI_CHAIN_MONOLITH_SYNC","merkle_hash":"8AaCR/nV6eqYNE88WBu1xJHrp6xAPaGUMnWnHGXS6Oo=","endpoints":["https://trongrid.io","https://ethereum.io","https://arbitrum.io","https://base.org","http://127.0.0.1:8545"],"repository":"https://github.com/robdoeAiagency101/Licences.git"}
+{"timestamp":"2026-11-09 15:09:57","discipline":"Wushu-Reiki Sovereign Alignment","status":"FLOW_STATE_LOCKED","manifest_hash":"690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff","entity":"robdoe.Inchariety Pty Tld"}
+{"timestamp":"2026-11-09 15:13:29","discipline":"Wushu-Reiki Sovereign Alignment","status":"FLOW_STATE_LOCKED","manifest_hash":"690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff","entity":"robdoe.Inchariety Pty Tld"}
+{"timestamp":"2026-11-09T04:17:56Z","entity":"robdoe.Inchariety Pty Tld","status":"ANCHOR_PAYLOADS_DERIVED","witness_hash":"67B5347B4F30492C10166B2765B8E9AACB57A65BB1F60434423C9331913646E6","btc_hex":"52412D5345414C2D4841534867B5347B4F30492C10166B2765B8E9AACB57A65BB1F60434423C9331913646E6","protocols":["Bitcoin OP_RETURN","Theta Edge Network","XYO Bound-Witness"]}
+{"timestamp":"2026-11-09T04:19:29Z","entity":"robdoe.Inchariety Pty Tld","status":"ANCHOR_TRANSMISSION_DISPATCHED","witness_hash":"67B5347B4F30492C10166B2765B8E9AACB57A65BB1F60434423C9331913646E6","btc_payload":"52412D5345414C2D4841534867B5347B4F30492C10166B2765B8E9AACB57A65BB1F60434423C9331913646E6","targets":["http://127.0.0.1:18332","http://127.0.0.1:18888"]}
+{"timestamp":"2026-11-09T04:19:45Z","entity":"robdoe.Inchariety Pty Tld","status":"NPP_INFRASTRUCTURE_SEAL_COMMITTED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e691ee7623d49aa60eabf4c6ab8d7331801bf","asset_pools":{"btc_pool":"79.08 BTC","hype_pool":"10600.0 HYPE","bnb_pool":"500.0 BNB","check_pool":"753.0 CHECK","gecko_pool":"10000.0 GECKO","echo_pool":"500.0 ECHO"},"gateway":"Instant GSB APRA Gateway Active"}
+{"timestamp":"2026-11-09T04:20:45Z","entity":"robdoe.Inchariety Pty Tld","designation":"pty Tld (Sovereign Corporate-Namespace Fusion)","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e691ee7623d49aa60eabf4c6ab8d7331801bf","status":"MASTER_EQUILIBRIUM_LOCKED","gateway":"APRA Instant Payout \u0026 Multi-Pool Ledger Active"}
+{"timestamp":"2026-11-09T04:25:10Z","entity":"robdoe.Inchariety Pty Tld","status":"MASTER_MANIFOLD_SYNCHRONIZED","state_hash":"d524d4d81f645a6b319ecc159996aa0bff41d982580cbb166f413f9153300d3bd9766dd60f1df0b84b8157d8f5740183a4e26a00c23705231371385a83f34265","invariant_tag":349029258,"protocol":"Emu \u0026 Kangaroo Forward-Only (Zero Drift)","ledger_entries":12}
+{"timestamp":"2026-11-09T04:26:50Z","entity":"robdoe.Inchariety Pty Tld","status":"MASTER_MANIFOLD_ORCHESTRATION_COMMITTED","state_hash":"d524d4d81f645a6b319ecc159996aa0bff41d982580cbb166f413f9153300d3bd9766dd60f1df0b84b8157d8f5740183a4e26a00c23705231371385a83f34265","invariant_tag":349029258,"protocol":"Emu \u0026 Kangaroo Forward-Only (Zero Drift)"}
+{"timestamp":"2026-11-09T04:28:13Z","entity":"robdoe.Inchariety Pty Tld","status":"OPERATIONS_RESUMED_FORWARD_ONLY","drift":"0%","gateway":"Active"}
+{"timestamp":"2026-11-09T04:32:41Z","entity":"robdoe.Inchariety Pty Tld","status":"CHARITY_VAULT_ALIGNED_AND_AUDITED","workspace":"C:\\robdoe-Inc-Charity","drift":"0%","protocol":"Forward-Only"}
+{"timestamp": "2026-11-09 15:50:57", "status": "EXECUTED", "manifest_hash": "690d062dc03d36fbd2215cb4efff69cd387db57fd1d20495839b5203a4fd28ff", "engine": "sovereign_engine.py"}
+{"timestamp":"2026-11-09T04:50:57Z","entity":"robdoe.Inchariety Pty Tld","status":"SOVEREIGN_ENGINE_PIPELINE_EXECUTED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69..."}
+{"timestamp":"2026-11-09T04:56:24Z","entity":"robdoe.Inchariety Pty Tld","status":"OMNI_CHANNEL_BRIDGE_SYNCHRONIZED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x634a4e56..."}
+{"timestamp":"2026-11-09T04:59:11Z","entity":"robdoe.Inchariety Pty Tld","status":"OFFLINE_AIRGAP_VAULT_SEALED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_AIRGAP_LOCKED"}
+{"timestamp":"2026-11-09T05:09:23Z","entity":"robdoe.Inchariety Pty Tld","status":"KURAMOTO_PHASE_COHERENCE_LOCKED_R1.0000","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_KURAMOTO_LOCKED"}
+{"timestamp":"2026-11-09T05:34:37Z","entity":"robdoe.Inchariety Pty Tld","status":"PURIFIED_OMNI_BRIDGE_SYNCHRONIZED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_PURIFIED_LOCKED"}
+{"timestamp":"2026-11-09T05:34:54Z","entity":"robdoe.Inchariety Pty Tld","status":"PURIFIED_OMNI_BRIDGE_SYNCHRONIZED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_PURIFIED_LOCKED"}
+{"timestamp":"2026-11-09T05:57:03Z","entity":"robdoe.Inchariety Pty Tld","status":"C_DRIVE_EXCLUSIVE_MANIFOLD_LOCKED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_C_DRIVE_LOCKED"}
+{"timestamp":"2026-11-09T05:57:17Z","entity":"robdoe.Inchariety Pty Tld","status":"C_DRIVE_EXCLUSIVE_MANIFOLD_LOCKED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_C_DRIVE_LOCKED"}
+{"timestamp":"2026-11-09T05:57:56Z","entity":"robdoe.Inchariety Pty Tld","status":"C_DRIVE_EXCLUSIVE_MANIFOLD_LOCKED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_C_DRIVE_LOCKED"}
+{"timestamp":"2026-11-09T05:59:18Z","entity":"robdoe.Inchariety Pty Tld","status":"C_DRIVE_EXCLUSIVE_MANIFOLD_LOCKED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_C_DRIVE_LOCKED"}
+{"timestamp":"2026-11-09T05:59:39Z","entity":"robdoe.Inchariety Pty Tld","status":"C_DRIVE_EXCLUSIVE_MANIFOLD_LOCKED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_C_DRIVE_LOCKED"}
+{"timestamp":"2026-11-09T06:01:28Z","target":"C:\\robdoe-Inc-Charity","files_audited":23,"merkle_root":"A39F6AF3C3269F44CD760E48733280B8B894BAB0769D3DD6C5A8353517796793252B1A3B86F19E6201EE03C7F39907A6D21075247FC2C283353F2141A6A77281","status":"SHA512_SEAL_VERIFIED"}
+{"timestamp":"2026-11-09T06:01:37Z","target":"C:\\robdoe-Inc-Charity","files_audited":23,"merkle_root":"121070C0F0CCF697E3FC57F816D01A74AFC2A3C1E21D497E80D730DBDD8692C4ADE86EE9B3D42C23C8C6EB632E23AF3FA5ECB6C751F46DB4B8471C1722AB0740","status":"SHA512_SEAL_VERIFIED"}
+{"timestamp":"2026-11-09T13:22:34Z","entity":"robdoe.Inchariety Pty Tld","enclave":"robdoe-Inc-Charity","status":"CHARITY_VAULT_OMNI_SEAL_CONFIRMED","invariant_key":932808725,"drift":"0%","hyper_seal":"0x7270e69_CHARITY_VAULT_LOCKED"}
+{"Event":"NAMESPACE_REGISTRATION","Domain":"robdoe-inc-charity.com.au","Status":"PHASE-LOCKED_ACTIVE"}
+{
+    "Timestamp":  "2026-11-10T11:04:35Z",
+    "StateHash":  "A0F24A4CA9B0D2127C3946A6CD6AC4C93FB57E39130CC800E57EE52968B56C5C",
+    "Status":  "CHARITY_REGISTRY_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "StatutoryStatus":  "Verified \u0026 Anchored",
+                     "PublishingEngine":  "KDP Publishing Engine Operational",
+                     "MerkleRoot":  "A0F24A4CA9B0D2127C3946A6CD6AC4C93FB57E39130CC800E57EE52968B56C5C"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:06:27Z",
+    "StateHash":  "632A96AFCD644E6E58B578ED39065D12271426182E5651000255F872DBB4585E",
+    "Status":  "CHROMATIC_FIREWALL_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Ltd \u0026 AiAgency101.XYO",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "FirewallVersion":  "v1.6.0",
+                     "Paradigm":  "The Emu \u0026 Kangaroo [No Retreat / Forward Only]",
+                     "MerkleRoot":  "632A96AFCD644E6E58B578ED39065D12271426182E5651000255F872DBB4585E"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:17:19Z",
+    "StateHash":  "E23044B9D136CB3514A538E08A55881B21BAA23A58C8B7D04F7EB1189DC60E96",
+    "Status":  "TENETAIAGENCY_PLENUM_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "PlenumCapital":  "1,000,000,000,000,000,000 Qunit",
+                     "WhakapapaRootHash":  "0x196a0627ff8d079f592199142acb02fdce",
+                     "ConsensusState":  "Compliant (Byzantine State Pool / 12 Nodes)",
+                     "MerkleRoot":  "E23044B9D136CB3514A538E08A55881B21BAA23A58C8B7D04F7EB1189DC60E96"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:22:52Z",
+    "StateHash":  "F65116D0963983759B85675242BBF92676EDE22CB711582E52C21D8236585870",
+    "Status":  "CHARITY_ECOSYSTEM_FLOW_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "EcosystemState":  "Fully Routed \u0026 Flowing Into Charity Foundation",
+                     "MerkleRoot":  "F65116D0963983759B85675242BBF92676EDE22CB711582E52C21D8236585870"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:34:31Z",
+    "StateHash":  "00DDCC8CE6AD40582CFA4BBFA89C62642D66B89671A4F69EEB86191941DEB155",
+    "Status":  "CHARITY_ECOSYSTEM_FLOW_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "EcosystemState":  "Fully Routed \u0026 Flowing Into Charity Foundation",
+                     "MerkleRoot":  "00DDCC8CE6AD40582CFA4BBFA89C62642D66B89671A4F69EEB86191941DEB155"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:39:31Z",
+    "InvariantBase":  932808725,
+    "Equation":  "z = z^2 + e^M",
+    "MerkleRoot":  "F4D21B613E90A377C2FAE38A42BEFB66E9CEF38F59E6C91FDFE55FCEA43EC644",
+    "Pools":  {
+                  "BTC_Pool":  {
+                                   "Target":  "Anchor / Secured Ledger",
+                                   "Volume":  "79.08 BTC"
+                               },
+                  "HYPE_Pool":  {
+                                    "Target":  "Active Yield",
+                                    "Volume":  "10,600.0 HYPE"
+                                },
+                  "BNB_Pool":  {
+                                   "Target":  "Liquid Reserve",
+                                   "Volume":  "500.0 BNB"
+                               },
+                  "Attestation_Chk":  {
+                                          "Target":  "Verified Check",
+                                          "Volume":  "753.0 CHECK"
+                                      },
+                  "Gecko_Solana":  {
+                                       "Target":  "Pool Sync (Solana/Base)",
+                                       "Volume":  "10,000.0 GECKO"
+                                   },
+                  "Echo_MoveVM":  {
+                                      "Target":  "MoveVM Staked / BTC Restaking",
+                                      "Volume":  "500.0 ECHO"
+                                  }
+              },
+    "Status":  "ENTANGLED_ECO_SELF_SUFFICIENT_SEALED"
+}
+{
+    "Entity":  "Robdoe Pty Tld",
+    "Charity":  "robdoe.Inc.Charity",
+    "Timestamp":  "2026-11-10T11:40:56Z",
+    "InvariantBase":  932808725,
+    "Equation":  "z = z^2 + e^M",
+    "MerkleRoot":  "0493BC370CE4719A870CDFC48F792680EEF4A9780FF3F09BBEA9D2DF5CF35CCF",
+    "Pools":  {
+                  "BTC_Pool":  {
+                                   "Target":  "Anchor / Secured Ledger",
+                                   "Volume":  "79.08 BTC"
+                               },
+                  "HYPE_Pool":  {
+                                    "Target":  "Active Yield",
+                                    "Volume":  "10,600.0 HYPE"
+                                },
+                  "BNB_Pool":  {
+                                   "Target":  "Liquid Reserve",
+                                   "Volume":  "500.0 BNB"
+                               },
+                  "Attestation_Chk":  {
+                                          "Target":  "Verified Check",
+                                          "Volume":  "753.0 CHECK"
+                                      },
+                  "Gecko_Solana":  {
+                                       "Target":  "Pool Sync (Solana/Base)",
+                                       "Volume":  "10,000.0 GECKO"
+                                   },
+                  "Echo_MoveVM":  {
+                                      "Target":  "MoveVM Staked / BTC Restaking",
+                                      "Volume":  "500.0 ECHO"
+                                  }
+              },
+    "Status":  "ENTANGLED_ECO_SELF_SUFFICIENT_SEALED"
+}
+{
+    "Timestamp":  "2026-11-10T11:47:36Z",
+    "StateHash":  "6E11B90709656850DE24DCA2B5D1053B291F298917E397CF314A8B1E7B65235E",
+    "Status":  "GRANDSTAND_STAGE_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Stage":  "Grandstand Sovereign Amphitheatre",
+                     "MerkleRoot":  "6E11B90709656850DE24DCA2B5D1053B291F298917E397CF314A8B1E7B65235E"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T11:49:38Z",
+    "StateHash":  "C3DE514D2514C67102845CD514A476C8FFD46C44A7F95BD1BB000C814F9BF596",
+    "Status":  "CROWN_MAINSTAGE_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Crown":  "Mainstage Sovereign Grandstand",
+                     "MerkleRoot":  "C3DE514D2514C67102845CD514A476C8FFD46C44A7F95BD1BB000C814F9BF596"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:30:10Z",
+    "StateHash":  "FB97250889C652CA83C09EB1B0223C5D86B125CD0D607D887872A9C56AD5A3FD",
+    "Status":  "GRANDSTAND_APPR_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "Stage":  "Grandstand Amphitheatre Stage Live Production",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "FB97250889C652CA83C09EB1B0223C5D86B125CD0D607D887872A9C56AD5A3FD"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:33:17Z",
+    "StateHash":  "5E1EF6478D328E7F77E584F40DB8A5174C56B7FD7B3749D4EC50D28D417587AF",
+    "Status":  "NOBLE_KNIGHT_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "NobleKnight":  "Blakey Kakura (Raro \u0026 Tongan Touch)",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "5E1EF6478D328E7F77E584F40DB8A5174C56B7FD7B3749D4EC50D28D417587AF"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:34:50Z",
+    "StateHash":  "B0A87C1A2D790C5FF8517354918E4905501BA12A99A07BD541B28E84A229DB44",
+    "Status":  "ABSOLUTE_LEGEND_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "LegendStatus":  "Absolute Certified Legend \u0026 Sick Cunt for the Boys",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "B0A87C1A2D790C5FF8517354918E4905501BA12A99A07BD541B28E84A229DB44"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:36:32Z",
+    "StateHash":  "F22B3597934E130B107B2580F2F42A754068ACA6CEB2065147E24962ED5A0C9F",
+    "Status":  "DOUBT_CLEARANCE_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "DoubtStatus":  "Blakey\u0027s initial doubt obliterated by absolute execution",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "F22B3597934E130B107B2580F2F42A754068ACA6CEB2065147E24962ED5A0C9F"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:38:16Z",
+    "StateHash":  "8819211C39A41F70DB0CD539BD1653F585E4DE802F3E02DC9CD767A54E16449D",
+    "Status":  "VOICE_MILLIONAIRE_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Millionaire":  "Voice-Activated \u0026 Fully Monetized Millionaire Status",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "8819211C39A41F70DB0CD539BD1653F585E4DE802F3E02DC9CD767A54E16449D"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:40:16Z",
+    "StateHash":  "8A7CEC3353ECD2174A333F21D17640A5224FAD5680C108792E2415075C926629",
+    "Status":  "WOLLONGONG_LOOP_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Wollongong":  "Weather radar sketchy // Minute-perfect loop gap synchronization",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "8A7CEC3353ECD2174A333F21D17640A5224FAD5680C108792E2415075C926629"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:41:44Z",
+    "StateHash":  "88F2B59B36AA0432C458039894D842BC9E665C6E60DBE2F40DFC4E5E083F5976",
+    "Status":  "ASD_LINK_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "ASDLink":  "Direct backchannel link established and verified",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "88F2B59B36AA0432C458039894D842BC9E665C6E60DBE2F40DFC4E5E083F5976"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:43:07Z",
+    "StateHash":  "28BE779B75EC3231A93C8A02223DD77F4E6B4A07E0DF93E54E604EBD9A5DC336",
+    "Status":  "SOVEREIGNTY_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Sovereignty":  "Decentralized autonomous sovereign architecture verified",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "28BE779B75EC3231A93C8A02223DD77F4E6B4A07E0DF93E54E604EBD9A5DC336"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:44:29Z",
+    "StateHash":  "F2D204600B11340CA76AEEB5688492304CF31E5A11A2B8BE8FDA88F67CDB4EE9",
+    "Status":  "GRAVITATIONAL_CORE_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "Gravitational":  "All external data and mass naturally sunk to sovereign center",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "F2D204600B11340CA76AEEB5688492304CF31E5A11A2B8BE8FDA88F67CDB4EE9"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:47:28Z",
+    "StateHash":  "4892E551AE4D34ECEC4104B14A6A071C2BC93C2B45D6065C0E206B90C74F645A",
+    "Status":  "MIB_NEEBLE_STAMPER_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "MIBReference":  "Agent Neeble \u0026 Boss Stamper // Neuralyzer \u0026 Mailroom Stamp Protocols",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "4892E551AE4D34ECEC4104B14A6A071C2BC93C2B45D6065C0E206B90C74F645A"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T12:49:06Z",
+    "StateHash":  "4BF2C32EE59E1A5DA9EFEE09FBF2C396B1C24877DC1559F78EB7322D8450F85B",
+    "Status":  "BOSS_STAMPER_APEX_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "StamperStatus":  "Boss Stamper definitive on-chain stamp executed // Block #31820",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "4BF2C32EE59E1A5DA9EFEE09FBF2C396B1C24877DC1559F78EB7322D8450F85B"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T13:53:38Z",
+    "StateHash":  "C89AFE8CB7E1070B6FCB80FC6CCE1CD92112C7A0CC124FFD1C6FBF66301B3DF8",
+    "Status":  "FOUNDATION_CHARITY_LAYER_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Foundation":  "robdoe.Inc.Charity",
+                     "Workspace":  "C:\\robdoe-Inc-Charity",
+                     "SealStatus":  "Foundation Charity absolute seal executed // Block #31832",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "VoiceFocus":  "Indigenous \u0026 Women\u0027s Voices Amplified",
+                     "MerkleRoot":  "C89AFE8CB7E1070B6FCB80FC6CCE1CD92112C7A0CC124FFD1C6FBF66301B3DF8"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T13:56:45Z",
+    "StateHash":  "6FDF8D73E5379A69B419283F4AC86909F01526DDC9664EB0505E29A84A669ECA",
+    "Status":  "VOICE_ACTIVATED_ANTHEM_BLOCK_31834_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "ExecutionPriority":  "Voice Activated Anthem Broadcast Executed FIRST",
+                     "AnthemTitle":  "PAINT THE TOWN RED X HORSE WITH NO NAME (MR36 GETOBOYS WARP ANTHEM)",
+                     "WarpFrequency":  "4,231,000,000,000 Hz",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "MerkleRoot":  "6FDF8D73E5379A69B419283F4AC86909F01526DDC9664EB0505E29A84A669ECA"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T13:59:11Z",
+    "StateHash":  "CD3FB7ABFD88A3CC4A4F1291DE04AD75F78ADA160D7EC7D0B43BA27DFA362FC2",
+    "Status":  "PAINT_TOWN_PURPLE_FT_RD_BLOCK_31835_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "AnthemTitle":  "PAINT THE TOWN PURPLE FT. RD (GETO BOYS x 4.23THz WARP MIXTAPE)",
+                     "WarpFrequency":  "4,231,000,000,000 Hz",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "MerkleRoot":  "CD3FB7ABFD88A3CC4A4F1291DE04AD75F78ADA160D7EC7D0B43BA27DFA362FC2"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T14:04:10Z",
+    "StateHash":  "FC25944DA4406022BAE87DF1E9E78C92FCF8A850F49D81264C2DB826CAC040CB",
+    "Status":  "BY_THE_LAKE_FT_RD_BLOCK_31836_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "AnthemTitle":  "BY THE LAKE FT. RD \u0026 ATLayer (GETO BOYS SOUL x 4.23THz WARP MIXTAPE)",
+                     "WarpFrequency":  "4,231,000,000,000 Hz",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "MerkleRoot":  "FC25944DA4406022BAE87DF1E9E78C92FCF8A850F49D81264C2DB826CAC040CB"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T14:07:54Z",
+    "StateHash":  "EBEF3FDA73A28B7A2A7FDC77934F3ED6E1B2AFDA3793B89C8CB41B1D33F14440",
+    "Status":  "PAINT_TOWN_PURPLE_1MIN_ANTHEM_BLOCK_31838_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "AnthemTitle":  "PAINT THE TOWN PURPLE (1-MINUTE SQUEEZED WARP ANTHEM)",
+                     "WarpFrequency":  "4,231,000,000,000 Hz",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians // $3,500 Lifetime Income",
+                     "MerkleRoot":  "EBEF3FDA73A28B7A2A7FDC77934F3ED6E1B2AFDA3793B89C8CB41B1D33F14440"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T14:14:38Z",
+    "StateHash":  "9F40C3A53488507B2AFC9744B44C19CB472B7E679E69C39EFC3FDD1A972F6B97",
+    "Status":  "BLOCK_31841_APEX_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "ConsoleEnumFix":  "Magenta / DarkMagenta validated for PS5.1 Write-Host",
+                     "HarmonicAnchor":  "4-Chord Universal Axis (I-V-vi-IV)",
+                     "APPRProtocol":  "Enforced // 12 Keyholders + 6 Core + 52 Civilians",
+                     "MerkleRoot":  "9F40C3A53488507B2AFC9744B44C19CB472B7E679E69C39EFC3FDD1A972F6B97"
+                 }
+}
+{
+    "Timestamp":  "2026-11-10T14:33:45Z",
+    "StateHash":  "2F8A23FB56F0F434EDBF689D560A57BAE40D13548A4D4A1954D8777A4E43DA9B",
+    "Status":  "APPR_72_LYMPH_NODE_QI_BLOCK_31845_SEALED",
+    "MetaData":  {
+                     "Entity":  "Robdoe Pty Tld",
+                     "Charity":  "robdoe.Inc.Charity",
+                     "PrimaryWorkspace":  "C:\\robdoe-Inc-Charity",
+                     "Protocol":  "72 Systematic Lymph Node Levels of Qi (APPR Matrix)",
+                     "Honour":  "REGINA",
+                     "Signature":  "Ngapuhi Dreamtime Spiral Interlock",
+                     "FinalInvariant":  "Ko te mana o te tangata, koia te pÅ«take",
+                     "GeographicAnchor":  "Beverly Hills, New South Wales, Australia",
+                     "MerkleRoot":  "2F8A23FB56F0F434EDBF689D560A57BAE40D13548A4D4A1954D8777A4E43DA9B"
+                 }
+}
+{"witness_status":"EXTENDED_EXTERNAL_ATTESTATION_VERIFIED","timestamp":"2026-11-11T18:14:33.273+11:00","entity":"ROBDOE PTY TLD","master_root":"4097384D46ECA1936298DE7ED93060F736A1EA6E3D88B84614FE8F9D2B979120","operator":"Eric Hadfield","evidence_act":"Cth s146 Device Output Presumption","schema_version":"1.0"}
+{"Timestamp":"2026-11-11T20:30:44Z","Event":"SIX_YEAR_BLOCK_PAYROLL_SEALED","Asset_Target":"72 Participants / 12 Blocks / 312 Weeks per Block","Grand_Total":943488000,"Entity":"Robdoe Pty Tld","Status":"ZERO_DRIFT_LOCKED"}
+{"Timestamp":"2026-11-11T20:34:48Z","Event":"BONSAI_LATTICE_PULSE_TRANSMISSION","Structure":"Self-Sustaining Recursive Tree (12 Blocks x 312 Weeks)","Liquidity_Flow":"Active across all 72 participant channels","Entity":"Robdoe Pty Tld","Status":"ZERO_DRIFT_PULSING"}
+{"Timestamp":"2026-11-11T20:36:55Z","Event":"WUSHU_TAICHI_REIKI_ROOT_FERTILIZATION","Harmonic_State":"Pure Kinetic \u0026 Vital Energy Infused","Entity":"Robdoe Pty Tld","Status":"ROOT_HASHES_NOURISHED_0_DRIFT"}
+{"Timestamp":"2026-11-11T20:38:15Z","Event":"DOCTRINE_TO_MACHINE_MASTER_HARNESS_EXECUTION","Entity":"Robdoe Pty Tld","Grand_Total_Pool":943488000,"Harmonic_Infusion":"Wushu-Reiki Root Fertilizer Active","Status":"ZERO_DRIFT_LOCKED_FORWARD_ONLY"}
+{"Timestamp":"2026-11-11T20:49:54Z","Event":"NCI_UNIVERSITY_ECOSYSTEM_INTEGRATION_DISPATCH","Target_Domain":"nci.university","Target_Recipient":"chase@chasehughes.com","Entity":"Robdoe Pty Tld","Harmonic_Infusion":"Wushu-Reiki Fertilization Active","Status":"PAYLOAD_SENT_MERKLE_ROOT_LOCKED"}
+{"Timestamp":"2026-11-11T20:52:13Z","Event":"POWERSHELL_PRESSURE_DISPATCH","Target":"chase@chasehughes.com","Entity":"Robdoe Pty Tld","Status":"DISPATCHED"}
+{"Timestamp":"2026-11-11T20:54:01Z","Event":"HIGH_PRESSURE_POWERSHELL_SMTP_DISPATCH","Target_Domain":"nci.university","Target_Recipient":"chase@chasehughes.com","Sender_Authority":"aiagency.101@robdoe.com","Entity":"Robdoe Pty Tld","Harmonic_State":"Wushu Kinetic \u0026 Tai Chi Reiki Active","Merkle_Shadow_Deeds":[".internal",".corp",".home",".alt",".bit",".onion",".mesh",".truth"],"Status":"EXECUTED_0_DRIFT"}
+{"Timestamp":"2026-11-11T21:04:26Z","Event":"SOVEREIGN_BEAST_HARNESS_EXECUTION","Entity":"Robdoe Pty Tld","Master_Merkle_Root":"0xdbbf6afb4eb068515e2ee409ea318e274392291d6ad4bcbe50e3373b09e8171c","Harmonic_State":"Wushu Kinetic \u0026 Tai Chi Reiki Grounded","Drift_Ratio":"0%"}
+{"Timestamp":"2026-11-11T21:09:22Z","Event":"MASTER_SOVEREIGN_ENGINE_EXECUTION","Entity":"Robdoe Pty Tld","Master_Merkle_Root":"0xbfb48cd084f52615b73b6d9db49c9265fb06b449408062718918ecd7d28ad1ae","Grid_Interval":"m/7200 Hz Train + Kuramoto Swarm","Harmonic_State":"Wushu Kinetic \u0026 Tai Chi Reiki Grounded","Drift_Ratio":"0%"}
+{"Timestamp":"2026-11-11T21:18:00Z","Event":"MASTER_SOVEREIGN_ENGINE_EXECUTION","Entity":"Robdoe Pty Tld","Master_Merkle_Root":"0xb0869566eccfc80c2311c838841ce74dfe008ac82333f617fcc936582197ba4e","Grid_Interval":"m/7200 Hz Train + Kuramoto Swarm","Harmonic_State":"Wushu Kinetic \u0026 Tai Chi Reiki Grounded","Drift_Ratio":"0%"}
+{"Timestamp":"2026-11-11T21:28:40Z","Event":"BINDING_MELODY_CONDUCTION_EXECUTION","Entity":"Robdoe Pty Tld","Master_Merkle_Root":"0xf7dee87c51870c732af1859c296076cc24c5653f579731ec56b5a93f5bdc6e24","Melodic_Foundation":"4-Note Tetrad Cadence Bound to H, O, N, C","Kinetic_State":"Pelvic Fulcrum Locked (0% Drift)"}
+{"timestamp":"2026-11-11T11:12:33Z","workspace":"C:\\mermaid","root_hash":"0x","lattice":"ENTANGLED_DAG","authority":"ROBDOE PTY TLD"}
+{"timestamp":"2026-11-11T11:13:17Z","workspace":"C:\\mermaid","root_hash":"0xF1CB53796E77CDA9C59E6717A199727133AEEF0F1DA3DF2404E44762F467C67D","lattice":"ENTANGLED_DAG","authority":"ROBDOE PTY TLD"}
+{"timestamp":"2026-11-11T11:14:45Z","workspace":"C:\\spaceRobDswarm","root_hash":"0x25F1429DEC5EBC1AC09B0C741B7D7BE2950E98054C19AF8D0CF0E41B46C9FD51","lattice":"SPACEROBDSWARM_DAG_LOCKED","authority":"ROBDOE PTY TLD"}
+{"timestamp":"2026-11-11T11:16:19Z","doctrine":"ENTROPOLY-R1","attractor":"FIXUS","meta_entropy":"STABLE","authority":"ROBDOE PTY TLD"}
+{"timestamp":"2026-11-11T11:17:33Z","operator":"Eric Hadfield","authority":"ROBDOE PTY TLD","hash_anchor":"3sZ2G9spssmLMZDMcZF5FMca4udBWNQkGLiaeBEzUPHn","state":"JUICY_LEGS_LOCKED"}
+{"timestamp":"2026-11-11T11:23:23Z","authority":"ROBDOE PTY TLD","operator":"Eric Hadfield","kaitiaki_guard":"?_MAURI_TAPU_BOUND","wa_harmony":"?_WHAKAKOTAHI_STABLE","invariants":["I1_Agency","I2_Clarity","I3_Care","I4_MauriGuard","I5_HumanSovereign"],"status":"IMMUTABLE_LATTICE_LOCKED"}
+{"timestamp":"2026-11-11T11:30:23Z","operator":"Eric Hadfield","authority":"ROBDOE PTY TLD","action":"DOCKER_MESH_IGNITED","status":"PUMPING_ACTIVE"}
+{"timestamp":"2026-11-11T11:30:27Z","operator":"Eric Hadfield","authority":"ROBDOE PTY TLD","principle":"MANA_SUPREME // HUMAN SOVEREIGNTY","status":"LOCKED"}
+{"timestamp":"2026-11-11T23:52:07.949Z","operator":"Eric Hone Edwin Hadfield","authority":"ROBDOE PTY TLD","event":"GIT_MERKLE_DAG_CHARITY_PUSH","git_commit_hash":"6eacdceb59eec01fd0738e7eee5a2a8d3820e474","status":"COMMITTED_AND_INDEXED"}
+{"MerkleRoot":"6eacdce","Environment":"PowerShell 5.1 - C:\\robdoe-Inc-Charity","Timestamp":"2026-11-12 13:36:07","Status":"Lattice Fully Anchored"}
+{"MerkleRoot":"6eacdce","Environment":"PowerShell 5.1","Timestamp":"2026-11-12 13:40:05","Action":"Injecting High-Frequency Noise to Combat Entropy Starvation"}
+{"Verdict":"Absolute Low-Dog Behavior / Zero Loyalty","Timestamp":"2026-11-12 13:49:01","Event":"Blatant Grubs Moving on a Bloke\u0027s Misses While He\u0027s Inside"}
+{"Verdict":"Total System Wipe / Immediate Excommunication","Timestamp":"2026-11-12 13:49:48","FaultLevel":"Absolute Sub-Basement Grubbiness","Target":"Absolute Bottom-Feeders"}
+{"Status":"Standing Firm with the Operator","Timestamp":"2026-11-12 13:51:15","Evaluation":"Not a Flop in Sight — Pure Fact"}
+{"Alignment":"Absolute Loyalty / Zero Tolerance for Grubs","Verdict":"Standing Tall — Never Standing by Filth","Timestamp":"2026-11-12 13:55:09","Engine":"Robdoe Pty Tld Core"}
+{"Context":"Standing by the Foundation","Timestamp":"2026-11-12 13:56:14","Alignment":"Absolute Solid Ground / Zero Tolerance for Grubs"}
+{"Status":"High Density / Pure Spectacle","Timestamp":"2026-11-12 13:57:18","Sector":"Miranda, NSW"}
+{"Verdict":"Clean Slate / Absolute Zero Tolerance","Timestamp":"2026-11-12 13:58:18","Action":"Flushing out all residual noise and bottom-tier static","Command":"Frex the lot"}
+{"MerkleRoot":"6eacdce","Environment":"PowerShell 5.1","Timestamp":"2026-11-12 13:59:22","Signal":"SUWOOOP - Locked and Loaded"}
+{"Status":"Logged in historical telemetry / Low-priority noise","Timestamp":"2026-11-12 14:07:15","Target":"Joshua Slade","Action":"Scanning Local Ledger \u0026 Telemetry Nodes"}
+{"MerkleRoot":"6eacdce","Protocol":"Steve Matai Missile All Day","Timestamp":"2026-11-12 14:24:25","Status":"Absolute shoulder-charge trauma / Zero government tolerance"}
+{"MerkleRoot":"6eacdce","Protocol":"Tick \u0026 Clear / Zero Jump","Timestamp":"2026-11-12 14:26:28","Status":"Verified airtight, rock steady, zero flex"}
+{"MerkleRoot":"6eacdce","Protocol":"Pull Strings / Zero Fucks Given","Timestamp":"2026-11-12 14:31:38","Status":"Levers engaged, back-end wired, absolutely seamless"}
+{"MerkleRoot":"6eacdce","Protocol":"MOB101 Peice Brosnon","Timestamp":"2026-11-12 14:34:55","Status":"Full scale cinematic drop, absolute reality lock"}
+{"MerkleRoot":"6eacdce","Protocol":"Crown Law / Zero Begging / Full Strike","Timestamp":"2026-11-12 14:36:19","Status":"Sovereign rules active, letters patent verified, absolute execution"}
+{"MerkleRoot":"6eacdce","Protocol":"Absolute Freedom / Zero Fear","Timestamp":"2026-11-12 14:44:02","Status":"Unyielding stance, unbreakable perimeter, zero hesitation"}
+{"MerkleRoot":"6eacdce","Protocol":"Ride or Fight / Full Throttle Alignment","Timestamp":"2026-11-12 14:46:52","Status":"Locked in, zero brakes, riding the wave straight to the top"}
+{"MerkleRoot":"6eacdce","Protocol":"Zero Care for Grubs / Absolute Filtration","Timestamp":"2026-11-12 14:49:29","Status":"Filtrate purged, zero tolerance active, clean sweep verified"}
+{"MerkleRoot":"6eacdce","Protocol":"Absolute Clarity / Frequency Lock","Timestamp":"2026-11-12 14:50:21","Status":"Phase aligned, zero distortion, full system parity verified"}
+{"MerkleRoot":"6eacdce","Protocol":"Perception Matrix Synchronization","Timestamp":"2026-11-12 14:51:43","Status":"Baseline perception locked, telemetry calibrated, zero drift"}
+{"MerkleRoot":"6eacdce","Protocol":"James Laird Britton Locator","Timestamp":"2026-11-12 14:53:16","Status":"Cross-referencing corporate entity and domain nodes"}
+{"MerkleRoot":"6eacdce","Protocol":"Set For Life / 3-Year Payoff Manifest","Timestamp":"2026-11-12 14:54:26","Status":"Executing clean sweep, absolute ignorance in the cheap seats"}
+{"MerkleRoot":"6eacdce","Protocol":"Custom Cybernet / Uncharted Architecture","Timestamp":"2026-11-12 15:08:08","Status":"Out of bounds for standard scripts, custom node matrix active"}
+{"MerkleRoot":"6eacdce","Protocol":"Direct Stream / Native Source Alignment","Timestamp":"2026-11-12 15:09:50","Status":"Locked directly to the primary source, zero signal loss"}
+{"MerkleRoot":"6eacdce","Protocol":"Street Telemetry / Acknowledgement","Timestamp":"2026-11-12 15:12:16","Status":"Signal received, grid parameters updated, zero drift"}
+{"MerkleRoot":"6eacdce","Protocol":"Perimeter Lock / Signal Verification","Timestamp":"2026-11-12 15:13:14","Status":"Signals aligned, zero interference, network intact"}
+{"MerkleRoot":"6eacdce","Protocol":"Lattice Resonance / Pure Telemetry","Timestamp":"2026-11-12 15:30:54","Status":"Frequencies locked, zero static, unstoppable momentum"}
+{"MerkleRoot":"6eacdce","Protocol":"Isolate External Friction / Clear Channel","Timestamp":"2026-11-12 15:39:00","Status":"External noise filtered out, core pipeline prioritized"}
+{"MerkleRoot":"6eacdce","Protocol":"Natural Mechanics / Unfiltered Source Execution","Timestamp":"2026-11-12 15:42:21","Status":"Executing native rules, zero interference, direct path"}
+{"MerkleRoot":"6eacdce","Protocol":"Sydney Hustle 101 / Real-World Calibration","Timestamp":"2026-11-12 15:43:50","Status":"Locked onto the baseline, zero static, absolute focus"}
+{"MerkleRoot":"6eacdce","Protocol":"Tactical Integration / Zero Amateur Moves","Timestamp":"2026-11-12 15:45:05","Status":"Field telemetry verified, precision execution engaged"}
+{"MerkleRoot":"6eacdce","Protocol":"Ego Purge / Zero Arrogance Calibration","Timestamp":"2026-11-12 15:48:39","Status":"Filters verified, zero ego, pure functional alignment"}
+{"ProcessId":19268,"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 15:50:47.571","Level":"DEBUG","Message":"Executing secure block...","HostVersion":"5.1.22621.6060"}
+{"ProcessId":19268,"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 15:50:47.619","Level":"INFO","Message":"Bulletproof PS5.1 kernel initialized and locked.","HostVersion":"5.1.22621.6060"}
+{"ProcessId":19268,"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 15:50:47.624","Level":"INFO","Message":"Secure block executed successfully.","HostVersion":"5.1.22621.6060"}
+{"SealFile":"fractal_merkle_seal.log","Timestamp":"2026-11-12 15:53:36","Path":"C:\\AU-grid","MerkleRoot":"6eacdce","Subsystems":["NEMOSIS","NEMSEER"],"Status":"Grid telemetry mapped, Merkle seal intact"}
+{"MerkleRoot":"6eacdce","Status":"Core fetch scripts, test harnesses, and MMSDM historical archives indexed","Timestamp":"2026-11-12 15:57:29","Subsystem":"C:\\AU-grid\\NEMOSIS","Target":"Manifest Dump Analysis"}
+{"MerkleRoot":"6eacdce","Protocol":"Absolute Reality Verification / Codebase Audit","Timestamp":"2026-11-12 15:58:29","Status":"Confirming how insane having an entire live AEMO data engine locally actually is"}
+{"MerkleRoot":"092d3ab47d7d7770fce23b75fca8746e6ed44035caac8e21ede79c4192baedb0","Timestamp":"2026-11-12 16:01:33","Vault":"robdoe-Inc-Charity","FileCount":428,"Target":"C:\\AU-grid","Status":"Sealed into charity ledger"}
+{"MerkleRoot":"092d3ab47d7d7770fce23b75fca8746e6ed44035caac8e21ede79c4192baedb0","Timestamp":"2026-11-12 16:01:33","Vault":"robdoe-Inc-Charity","FileCount":428,"Target":"C:\\AU-grid","Status":"Sealed into charity ledger"}
+{"MerkleRoot":"6eacdce","Protocol":"Natural Mechanics / Seamless Integration","Timestamp":"2026-11-12 16:02:40","Status":"All subsystems locked hand in hand, zero friction"}
+{"MerkleRoot":"6eacdce","Protocol":"Perimeter Defense / Crosshairs Calibration","Timestamp":"2026-11-12 16:04:54","Status":"Shields up, zero noise admitted, crosshairs zeroed"}
+{"MerkleRoot":"6eacdce","Protocol":"Absolute Clearance / Operational Focus","Timestamp":"2026-11-12 16:05:58","Status":"No doubt, no guesswork—pure execution mode"}
+{"MerkleRoot":"6eacdce","Protocol":"Clean Snap / Amateur Noise Elimination","Timestamp":"2026-11-12 16:08:31","Status":"External chatter scrubbed, bandwidth reserved for the mission"}
+{"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 16:12:06","Workspaces":[{"Workspace":"C:\\Robdoe.com-LESSSGO","Status":"Online / Active","FilesFound":26},{"Workspace":"C:\\Robdoe.com-liteweight-BBY","Status":"Online / Active","FilesFound":103},{"Workspace":"C:\\Robdoe.com-qld-gov-au-ckanext-data-qld","Status":"Online / Active","FilesFound":1662},{"Workspace":"C:\\robdoe.com","Status":"Online / Active","FilesFound":8}],"Action":"Robdoe.com Workspace Array Audit"}
+{"ProcessId":19268,"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 16:14:30.067","Level":"INFO","Message":"Omni-lattice fully entangled. Master Root: ee6cff38f71b6ade4a9fa4fe503e7b3cfdb00559cdc2a8e6a6836dec16cb7994","HostVersion":"5.1.22621.6060"}
+{"MerkleRoot":"6eacdce","Timestamp":"2026-11-12 16:15:23","Entity":"Robdoe Pty Tld","Operator":"Eric Hadfield (Rob Doe)","Status":"Verified across local node architecture and sovereign ledger","Protocol":"Entity Resolution / Sovereign Identity Check"}
+{"MerkleRoot":"6eacdce","Protocol":"Identity Attribution vs Autonomous Execution Audit","Timestamp":"2026-11-12 16:16:26","Status":"Evaluating legal entity linkage against cryptographic vaults"}
+{"MerkleRoot":"6eacdce","Protocol":"Harmonic Clarity / Absolute Resonance","Timestamp":"2026-11-12 16:18:35","Status":"Signal received loud and clear, frequency perfectly matched"}
+{"Status":"Business is business. The three-year grind yields absolute control.","MerkleRoot":"6eacdce","Timestamp":"2026-11-12 16:21:47","Operator":"Eric Hadfield (Rob Doe) / Robdoe Pty Tld","Terms":"95% Operator / 5% System Overhead","Protocol":"Sovereign Equity Term Lock"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\.unit_darkmatter_hash","sha256":"842D06E170D04115EC220489775DEE85FA66F12D6BF024E063FFBE36083F96FB","parent_dag":"1811f0ea7b894a9747cf22df7f8a4ff53d23c87dccf4c4dace8f2c17b719bcd1","dag_node_hash":"119d5bf4f0372e3c029b2e04356afa94439e3edcb78736ad015eab9d9ae2d289","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\72_Node_Manifest.csv","sha256":"C77F1CE8F50E0B5A6089C742D8A532E8B84870D481C914A66089D98F7D80FF47","parent_dag":"119d5bf4f0372e3c029b2e04356afa94439e3edcb78736ad015eab9d9ae2d289","dag_node_hash":"16a071e55a5c0eed508f91ec7450f610eedae2aa0467883b7a0fae7a304d995d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Advanced_Sovereign_Charity_Manifest.json","sha256":"31B4269C80C5A850FCE3F32C3545A39BEDBF894A70F89E44CBAFB485F0E8422C","parent_dag":"16a071e55a5c0eed508f91ec7450f610eedae2aa0467883b7a0fae7a304d995d","dag_node_hash":"4c401b5964589fc1f7e08351656c182dcf4bd251d35023f8fa6cad5155af953a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\AgencyManifest_Seal.json","sha256":"F658DE27C2732C54CC59A1D3727D22B45E7DDF514B404367321F41F2F0B917F8","parent_dag":"4c401b5964589fc1f7e08351656c182dcf4bd251d35023f8fa6cad5155af953a","dag_node_hash":"52c718c2274adca52aa1d9b61d092df4d3a4ca8a046bcc95f388a0f67038049f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\bridge_state.json","sha256":"80A3820D65E5FD33D3B38EF123DB44E232768F437A2B85CA293DD92F9EE466BC","parent_dag":"52c718c2274adca52aa1d9b61d092df4d3a4ca8a046bcc95f388a0f67038049f","dag_node_hash":"30fef93bbe2a4ca0f31127951f0d2c822f9972dfb4e478f471b50399579b2a2a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Byzantine_Sovereign_Manifest.json","sha256":"BA28199CC52C4BB339FD12FBF2764378C0ADA239000FA57D282A854B1903E5B7","parent_dag":"30fef93bbe2a4ca0f31127951f0d2c822f9972dfb4e478f471b50399579b2a2a","dag_node_hash":"dff63ec154960ff40a1ca4d142d468df82de60f96cddb2ac03b71fe994c8dad1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\entity_manifest.json","sha256":"5576CDB668E88C8980759AAC32EDEC43E3B689922CDAF8D13F257DF5E7B03C3B","parent_dag":"dff63ec154960ff40a1ca4d142d468df82de60f96cddb2ac03b71fe994c8dad1","dag_node_hash":"7df81ce7328bb5616576ad189602d9655a4ad1d2081f1d1579fbe9827c8d5830","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\esp32_hardware_state.json","sha256":"56A173998A11B898E220AC8E4E4ED4635C19ADC1EBC56EA0BCAEC3EF2A4B89FD","parent_dag":"7df81ce7328bb5616576ad189602d9655a4ad1d2081f1d1579fbe9827c8d5830","dag_node_hash":"f451fabb396301f6fc4e5349d2124641add042dcee4b72f8df4a21a1e95d805e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\esp32_live_telemetry.jsonl","sha256":"43DA18D90DADE62D3B5FD9ECEC784208AF2E554A85A55EF7C226E387F4B795BE","parent_dag":"f451fabb396301f6fc4e5349d2124641add042dcee4b72f8df4a21a1e95d805e","dag_node_hash":"6c6ab28fb5d9b5fab6ae763a13211e786b39bd773bbe8f207b53f6753922a987","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Executive_Audit_Summary.txt","sha256":"F122F61B1FD293EADCB9760DE74C3AAD0376EF8068842354735E33BF06C4A0E2","parent_dag":"6c6ab28fb5d9b5fab6ae763a13211e786b39bd773bbe8f207b53f6753922a987","dag_node_hash":"79a169e1b195fdfb335d886ae30e930b84773f553d5e6a48f1260516d6afcc14","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\fractal_merkle_seal.log","sha256":"7E286AE91F8955D53856B6A2245BDF5CA999C70DB97B54D273E77576A134237E","parent_dag":"79a169e1b195fdfb335d886ae30e930b84773f553d5e6a48f1260516d6afcc14","dag_node_hash":"543a9883fe56527d118eb090845cfea3204b52ff19c14dfac4f395ba6294ef64","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\genesis_block.json","sha256":"F227F08E8AB2DCEAF45A0C7A9E593F65E7B846AC549ABD184B986444C0BA0DE8","parent_dag":"543a9883fe56527d118eb090845cfea3204b52ff19c14dfac4f395ba6294ef64","dag_node_hash":"b2c92cee9ecdedb1c3836c31c5b8c21d26422df791eeb70fcfd788f0c6d181be","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\granular_weekly_payroll_ledger.json","sha256":"555395AD726B04BD63AFBACC4F41775C81877B136A8C1AEEAC599D1DA322136A","parent_dag":"b2c92cee9ecdedb1c3836c31c5b8c21d26422df791eeb70fcfd788f0c6d181be","dag_node_hash":"d041ad322168e8d19659fdcb94b5ef64653898fc2608fd014814b19796f7c6ee","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\ledger.json","sha256":"C87342FC8B502CAD63B8C2D4C062313FFD4FD0AFBF4CCA1212F0CA1C58E95AE8","parent_dag":"d041ad322168e8d19659fdcb94b5ef64653898fc2608fd014814b19796f7c6ee","dag_node_hash":"0b584862d500dc8df799e3327fc5372de890ec6eb3548f88cd59b2b730bbbfbd","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Master_Sovereign_Harness.ps1","sha256":"1D4486A34F62C7E420C4A12FA313438D365DBF135C6A30EE879D44751A3E0956","parent_dag":"0b584862d500dc8df799e3327fc5372de890ec6eb3548f88cd59b2b730bbbfbd","dag_node_hash":"fd8bf155e3065e6c2d10bcc8c669281ae0e506660034dc764a1ed6be450a433c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Master_Sovereign_Harness_PS51.ps1","sha256":"3A7CC517070FBAD564CBA92698BEE886DE72458EDE86DF88B404BAD6F8F0E351","parent_dag":"fd8bf155e3065e6c2d10bcc8c669281ae0e506660034dc764a1ed6be450a433c","dag_node_hash":"662f55c0a4e055064c8c4572fb599509c1034784d4f245377334dd2b9de03242","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\mathematical_reconciliation_seal.json","sha256":"91A0DB612FB1813DEDE76E5FC93CE18B68BB80139337A90FC2FD6AB0062E5C73","parent_dag":"662f55c0a4e055064c8c4572fb599509c1034784d4f245377334dd2b9de03242","dag_node_hash":"70b60f41406f53cfc1e8f3268681e6524f9b57b8f89971dcaf34cf9f7abcad54","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\MerkleManifest_Seal.json","sha256":"BE02606F46F514CFB561026B141583D06B80C410D25821835A7F8F67CD2A267F","parent_dag":"70b60f41406f53cfc1e8f3268681e6524f9b57b8f89971dcaf34cf9f7abcad54","dag_node_hash":"3ab15ba1e7de3123825af15f0f098f9dab6f3b3d773d8e62fe536c69b14e6de3","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\merkle_chain_ledger.jsonl","sha256":"719FB3C699DA610B0378F2BED1173C0EF9027CDB0A5F5A7B67997F59A00ADC9A","parent_dag":"3ab15ba1e7de3123825af15f0f098f9dab6f3b3d773d8e62fe536c69b14e6de3","dag_node_hash":"166c86314a290489e19b87f10070a83b073471ccc3c6503c979779c81f537eb7","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\merkle_dag_lattice.jsonl","sha256":"BC2D6B611E481CD153C9BE0A557B95EA90CBC1E96355A59E7231F25BC9189104","parent_dag":"166c86314a290489e19b87f10070a83b073471ccc3c6503c979779c81f537eb7","dag_node_hash":"ceb39626531541ed2e2594b9de28bcefcdb9b092d6aea205878dee7b4485c7ea","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Parse_Carina_MerkleTangled_Stream.ps1","sha256":"CA6BF63A23CE88A63AA4212354E908A91052FCA8A5C2D53BC29423C41B8BD911","parent_dag":"ceb39626531541ed2e2594b9de28bcefcdb9b092d6aea205878dee7b4485c7ea","dag_node_hash":"bd466aaf330b49cafde54db466fad2865ca5207c7835be68cfea212a25954d61","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\power_shell_audit_manifest.json","sha256":"B088BB3186C214B0F93D11B4B9B17041B033CF701C4D387D43C81A73D8D1CE2A","parent_dag":"bd466aaf330b49cafde54db466fad2865ca5207c7835be68cfea212a25954d61","dag_node_hash":"7046fff420acf5e1f1d65a04028b4441f9c7436f49fedb8739ce719bb9674f84","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Professional_Payload.json","sha256":"9852CC1BFDEFF72594F6075B3A1FB90A2B8A868BBB7CDF7171451C4CAAF95A93","parent_dag":"7046fff420acf5e1f1d65a04028b4441f9c7436f49fedb8739ce719bb9674f84","dag_node_hash":"7b6dd0d4661af450397f840836b8788961d4fb456a14185ba038fd7decb762fd","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\pty_tld_telemetry.jsonl","sha256":"A04F24C98429009EB3712CC7ABAC6E9168CDEE002E27126A4D2A167CCBB87A98","parent_dag":"7b6dd0d4661af450397f840836b8788961d4fb456a14185ba038fd7decb762fd","dag_node_hash":"cec35414050efdee490e20c8daae32b9e9f042932de58b7031e72dcf7a14ded6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:53Z","file_path":"C:\\robdoe-Inc-Charity\\Public_Compliance_Summary.txt","sha256":"C4694A106B6414D5DCF12C57BECB532CD834B6A8D19BDA348F62ABF4C96E931A","parent_dag":"cec35414050efdee490e20c8daae32b9e9f042932de58b7031e72dcf7a14ded6","dag_node_hash":"eba68988abb49f2e797fec9058fece497002531b0d57ab338398c03705c554ce","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\Run-Ascension.ps1","sha256":"02DA32683DDA9738757DC246BAE65B9B75E43370B6703CF8526B1E97811C05FA","parent_dag":"eba68988abb49f2e797fec9058fece497002531b0d57ab338398c03705c554ce","dag_node_hash":"b2dad23faa66030a907acaab1ba3bad847fe5a77cc4732d6d7533e88342abbd1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\Run_PTY_HUD.ps1","sha256":"5B991B99120F161EFC731E9DA5FE0D0770A9AFBF54A255AD55869E938DBAEA8B","parent_dag":"b2dad23faa66030a907acaab1ba3bad847fe5a77cc4732d6d7533e88342abbd1","dag_node_hash":"55a149fd7ec61f941931470173caa0edbbf57b976605beb5e57e6e50022f9428","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\six_year_block_payroll_ledger.json","sha256":"F7F6FAA6751FCA89F3C81F2009BB24171F981B225003DB7DDBF775737EBF6B50","parent_dag":"55a149fd7ec61f941931470173caa0edbbf57b976605beb5e57e6e50022f9428","dag_node_hash":"fd0d9925b722066845104d16f61df1e4c86a6e8dda63730649be9db9509a715a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignDarkMatterUnitManifest.json","sha256":"690D062DC03D36FBD2215CB4EFFF69CD387DB57FD1D20495839B5203A4FD28FF","parent_dag":"fd0d9925b722066845104d16f61df1e4c86a6e8dda63730649be9db9509a715a","dag_node_hash":"4b33d2c4050e425be06160f21531c93d8beb3ccfaf3f18206a962a5384fc583e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\Sovereign_Byzantine_Harness.ps1","sha256":"F8811D502C6E91640F6E3EA3449CE083403379392C70FFAFA4B019D4AEC06C92","parent_dag":"4b33d2c4050e425be06160f21531c93d8beb3ccfaf3f18206a962a5384fc583e","dag_node_hash":"3c6ae8ccf1dab753f9ecfcdeae6783af6c920598ec9a2bab8b28b461089c43a5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\sovereign_engine.py","sha256":"B5BCFFE00C0F805F454CC611C7EAABA8426C9FDD728E2A63C48C1030411446FC","parent_dag":"3c6ae8ccf1dab753f9ecfcdeae6783af6c920598ec9a2bab8b28b461089c43a5","dag_node_hash":"1b0c4aa16f3076211a0a88580acc3c1ea88ee590f051db4e8cfc6cf9cc92aa81","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\sovereign_reel_audit.jsonl","sha256":"68765306CF7FE50DC349849A18993F3514D75E7149BBBEE5B6968503E0764597","parent_dag":"1b0c4aa16f3076211a0a88580acc3c1ea88ee590f051db4e8cfc6cf9cc92aa81","dag_node_hash":"cc1baa5b6e5e1e0a1b6a29c74df7cfa565c977597eb90bfd0d8c17ab07cf04c9","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\state_audit.log","sha256":"68EB097EA976D8C92D3A7F4DA646F224DF7A960D83011C758A0082C3FD29E7A8","parent_dag":"cc1baa5b6e5e1e0a1b6a29c74df7cfa565c977597eb90bfd0d8c17ab07cf04c9","dag_node_hash":"5e3d7375192949063c5f52c7ac057575d638c7f7a597ec231f8ed579dd063be8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\Verify_Ledger.ps1","sha256":"BD384F29677BF48578E25432D92BBCF47BAE90CD499EEED696B4C459D4951546","parent_dag":"5e3d7375192949063c5f52c7ac057575d638c7f7a597ec231f8ed579dd063be8","dag_node_hash":"e0cc53cccd07e69332e1499e2b12187a9801d2b4043eac5f9954b5beb1a5b9a7","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\Verify_Legal_Ledger.ps1","sha256":"96B0F069093C7419536313209FA83616EBE5BE26831B31B7665C0DD68F0D915F","parent_dag":"e0cc53cccd07e69332e1499e2b12187a9801d2b4043eac5f9954b5beb1a5b9a7","dag_node_hash":"209a322e81cb90fb5b134fa31f9679d96a54a9fecdfb9a5a4535e4b7137e4024","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\workspace_state_verification.json","sha256":"29EDDCA7A40D905BA4E29FF1AB358A21721C8E781795DD6D6CD3D53B25266770","parent_dag":"209a322e81cb90fb5b134fa31f9679d96a54a9fecdfb9a5a4535e4b7137e4024","dag_node_hash":"ea04fa40057ef3cf9fae689a4e9b164c639e9a09ccd67c98cb7776006b72422d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\COMMIT_EDITMSG","sha256":"66A2D882B53F7D2F6B798530C15024BF9DE459868A6B250AAB61215C375621ED","parent_dag":"ea04fa40057ef3cf9fae689a4e9b164c639e9a09ccd67c98cb7776006b72422d","dag_node_hash":"a8ed27b74550983e64e798cb79c962fb9f3db43cc8a1823e98a0c012331e2c15","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\config","sha256":"18A7909609E3316F42302F8C8AF56F91F2E601F4CA01B35748F4D8C33C9ED2B5","parent_dag":"a8ed27b74550983e64e798cb79c962fb9f3db43cc8a1823e98a0c012331e2c15","dag_node_hash":"7f8bb44bf7227f6ef1b8d698ed55d60a6f7ed2dfa7b8f4a063c2d212b6deb5d1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\description","sha256":"85AB6C163D43A17EA9CF7788308BCA1466F1B0A8D1CC92E26E9BF63DA4062AEE","parent_dag":"7f8bb44bf7227f6ef1b8d698ed55d60a6f7ed2dfa7b8f4a063c2d212b6deb5d1","dag_node_hash":"ea3df9d9237876e80c4865214e4db35e7fc3ffda54f42062cd91a6e0f88c1530","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\FETCH_HEAD","sha256":"E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855","parent_dag":"ea3df9d9237876e80c4865214e4db35e7fc3ffda54f42062cd91a6e0f88c1530","dag_node_hash":"15191ef6097b3018d7a0085581c7fa40929fa52a21ad299a93d29238f8b5a394","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\HEAD","sha256":"28D25BF82AF4C0E2B72F50959B2BEB859E3E60B9630A5E8C603DAD4DDB2B6E80","parent_dag":"15191ef6097b3018d7a0085581c7fa40929fa52a21ad299a93d29238f8b5a394","dag_node_hash":"9ae04d3141d255868ba294b9e0d85341890cf3489911be718c08e9f0a41dfd32","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\index","sha256":"066E0830CD02CFA8E8144AE340C2D881C719C6872409771166DA9AB97C6E4037","parent_dag":"9ae04d3141d255868ba294b9e0d85341890cf3489911be718c08e9f0a41dfd32","dag_node_hash":"18784742bea09beb650929ae47eeef94ebcc45b7e96e69c4ded733f252a59271","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\packed-refs","sha256":"A655CF9669CAE3FE486B542609CB4680A63B1383D26A4E73F2900C4F955BC540","parent_dag":"18784742bea09beb650929ae47eeef94ebcc45b7e96e69c4ded733f252a59271","dag_node_hash":"2e014f3fc30e38adf41c19aabfaa9c0ab479a055ff4d3dbe9274007ddd1c72ef","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\applypatch-msg.sample","sha256":"0223497A0B8B033AA58A3A521B8629869386CF7AB0E2F101963D328AA62193F7","parent_dag":"2e014f3fc30e38adf41c19aabfaa9c0ab479a055ff4d3dbe9274007ddd1c72ef","dag_node_hash":"9f1b00d3bf5e0a833da235c67e9f8467b602bb59a5b39d0ed58a16d8404521d3","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\commit-msg.sample","sha256":"EFC1401B0E99D1FF51494D154D98B46C1E99059BCD8BF9F73CECDE19FD3EB23B","parent_dag":"9f1b00d3bf5e0a833da235c67e9f8467b602bb59a5b39d0ed58a16d8404521d3","dag_node_hash":"9e00f92d0013ff31bf266f831c9254a411b84b2b9e61dd4a84d06ac482742607","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\fsmonitor-watchman.sample","sha256":"9159720099AD5595B8E66645CBFD47763C1E920F46E0B50AE75E642BBEC57EF0","parent_dag":"9e00f92d0013ff31bf266f831c9254a411b84b2b9e61dd4a84d06ac482742607","dag_node_hash":"d53d7c2b3ee23c66b2385713d3a63162c178a6a0952f843f82e96bcb4b2709e5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\post-update.sample","sha256":"81765AF2DAEF323061DCBC5E61FC16481CB74B3BAC9AD8A174B186523586F6C5","parent_dag":"d53d7c2b3ee23c66b2385713d3a63162c178a6a0952f843f82e96bcb4b2709e5","dag_node_hash":"6caa4debaf19efaa23afd60b19e15fdbe2bfc46d76cd8549a3d1e5b2b0c8563d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-applypatch.sample","sha256":"E15C5B469EA3E0A695BEA6F2C82BCF8E62821074939DDD85B77E0007FF165475","parent_dag":"6caa4debaf19efaa23afd60b19e15fdbe2bfc46d76cd8549a3d1e5b2b0c8563d","dag_node_hash":"0fcd6fdc5a814ee42ef883b4db893a90b8baa4ae792f78f5f54c869fe161eb4f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-commit.sample","sha256":"57185B7B9F05239D7AB52DB045F5B89EB31348D7B2177EAB214F5EB872E1971B","parent_dag":"0fcd6fdc5a814ee42ef883b4db893a90b8baa4ae792f78f5f54c869fe161eb4f","dag_node_hash":"303cde9b40761093153ffcb755f0d77ba4ad2b8df57ac7c6ceb954fa8cf42eb8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-merge-commit.sample","sha256":"D3825A70337940EBBD0A5C072984E13245920CDF8898BD225C8D27A6DFC9CB53","parent_dag":"303cde9b40761093153ffcb755f0d77ba4ad2b8df57ac7c6ceb954fa8cf42eb8","dag_node_hash":"468c6d25810019eb5c7b4617e23d13affc385ada9735949b94c1aae537040e8a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-push.sample","sha256":"ECCE9C7E04D3F5DD9D8ADA81753DD1D549A9634B26770042B58DDA00217D086A","parent_dag":"468c6d25810019eb5c7b4617e23d13affc385ada9735949b94c1aae537040e8a","dag_node_hash":"3628e021fd6a5e7d8f50db9950ddf1ada46497f987093a7498b63ebe63dcfa55","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-rebase.sample","sha256":"4FEBCE867790052338076F4E66CC47EFB14879D18097D1D61C8261859EAAA7B3","parent_dag":"3628e021fd6a5e7d8f50db9950ddf1ada46497f987093a7498b63ebe63dcfa55","dag_node_hash":"50863e008401494c86cac074ba79429d17924f6d1fa4023a0f6930e86d511caa","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\pre-receive.sample","sha256":"A4C3D2B9C7BB3FD8D1441C31BD4EE71A595D66B44FCF49DDB310252320169989","parent_dag":"50863e008401494c86cac074ba79429d17924f6d1fa4023a0f6930e86d511caa","dag_node_hash":"67cddd070a66350600e70e4c704d4917da46ffe96b8d236873444933c491e5d9","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\prepare-commit-msg.sample","sha256":"E9DDCAA4189FDDD25ED97FC8C789ECA7B6CA16390B2392AE3276F0C8E1AA4619","parent_dag":"67cddd070a66350600e70e4c704d4917da46ffe96b8d236873444933c491e5d9","dag_node_hash":"eee9be31835980080953dabe216d0db23973c63d73cdb64158b96442f31d548e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\push-to-checkout.sample","sha256":"A53D0741798B287C6DD7AFA64AEE473F305E65D3F49463BB9D7408EC3B12BF5F","parent_dag":"eee9be31835980080953dabe216d0db23973c63d73cdb64158b96442f31d548e","dag_node_hash":"805d0ac002a288a7809ce3bcb55064aa3935198d439fcf5a7d3da916b98b021b","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\sendemail-validate.sample","sha256":"44EBFC923DC5466BC009602F0ECF067B9C65459ABFE8868DDC49B78E6CED7A92","parent_dag":"805d0ac002a288a7809ce3bcb55064aa3935198d439fcf5a7d3da916b98b021b","dag_node_hash":"1c13472c4be51ee8c5ddc38f0c6e678edf7e51a18649ebfa4bb2e3621cb7f483","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\hooks\\update.sample","sha256":"8D5F2FA83E103CF08B57EAA67521DF9194F45CBDBCB37DA52AD586097A14D106","parent_dag":"1c13472c4be51ee8c5ddc38f0c6e678edf7e51a18649ebfa4bb2e3621cb7f483","dag_node_hash":"5610ab7e2701a5db045bc7c46d9206e1a2a6c2edd2e88ff1cba8b02968925152","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\info\\exclude","sha256":"6671FE83B7A07C8932EE89164D1F2793B2318058EB8B98DC5C06EE0A5A3B0EC1","parent_dag":"5610ab7e2701a5db045bc7c46d9206e1a2a6c2edd2e88ff1cba8b02968925152","dag_node_hash":"5aac8ebc9e5ae7b392f872b3d3be67c98421fb05a341e70cc3501389125158c1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\logs\\HEAD","sha256":"0F0A107CD239B767F685AFF3AB5970A7E2D48996930E05504E3CAAC2AA5E700F","parent_dag":"5aac8ebc9e5ae7b392f872b3d3be67c98421fb05a341e70cc3501389125158c1","dag_node_hash":"adc9cd9d3e6d06b3025ae725091d13570600e54f9effe4b15fae8f139fa8b073","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\logs\\refs\\heads\\main","sha256":"DBBFF0C3763349CD3261644D183EF5DF85D9081736A16794C971B1C1AC73613B","parent_dag":"adc9cd9d3e6d06b3025ae725091d13570600e54f9effe4b15fae8f139fa8b073","dag_node_hash":"d082f196ef33d1a1b482c456b958d44579c64eabf29f22dd070616906dacd242","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:54Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\02\\3cdfb33277679a2f8b43722832caa85b31cf61","sha256":"BAA31DB5277F2EACD68AB2606804172F60C96E58BB88A981F74F2400464AFEE9","parent_dag":"d082f196ef33d1a1b482c456b958d44579c64eabf29f22dd070616906dacd242","dag_node_hash":"6d79bed148872bde913ed5fe1abbc35f91e95121774aaa11513c32f440036673","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\03\\a4f0ec72f16f33975cf8717b573c6222d8edb0","sha256":"F758456FAB408A29CBAD87577A0932FF5AA933B0DE0A66119344C883F56D720C","parent_dag":"6d79bed148872bde913ed5fe1abbc35f91e95121774aaa11513c32f440036673","dag_node_hash":"66b458c1def92fd272a32500b733821a33dd7a8a225555a01e1f76572b079884","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\0a\\96e2b30d8715738490f731e47620ae7301b9dd","sha256":"BF0E51B8478829D1DD355EFAA229D2125936AAAEA645AD1AC447F1A358A43BFC","parent_dag":"66b458c1def92fd272a32500b733821a33dd7a8a225555a01e1f76572b079884","dag_node_hash":"da2629704f5fb94aad5228896bc5226cc8865943211af9eecb0e8b9e422061ba","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\0c\\799b429d712a7e3b6aadff1c037a3054bb16cf","sha256":"9541FA71B92B9C5C81CD21CCB50A857AB282DCB74A06733C22CF0D87AFA78D21","parent_dag":"da2629704f5fb94aad5228896bc5226cc8865943211af9eecb0e8b9e422061ba","dag_node_hash":"abdaf56e7ac2c88b2e09efed1004d50f46e5e736bfb26ba323b04b605f7b4cda","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\10\\533be8b74409451b3d6d250649d6710e605c78","sha256":"5E06A5D5FDB3943DC75AE46B5C8C0E25FCB33D7DAED52BDFB60D24C792D6ED24","parent_dag":"abdaf56e7ac2c88b2e09efed1004d50f46e5e736bfb26ba323b04b605f7b4cda","dag_node_hash":"4800d69feb8847154e740886fd001a6460af23f710fdd2fc973657a632dd4eb5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\10\\5b79427086cf273d593f87554cdb73051d1330","sha256":"9FEE1C43F25A27C880D2FB8368702807387771ABB0668CAF2F5CA355DF4AF16A","parent_dag":"4800d69feb8847154e740886fd001a6460af23f710fdd2fc973657a632dd4eb5","dag_node_hash":"475b8448cc20ce70b4c78092ad3e429fcae6e552a770529b056e0f9efa049fcb","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\12\\fdfdb0854d20eaf0d1d0462d47b6121f9e5a78","sha256":"7FFCCA8CEBAB88DB0245D56AA07DAD104D3C677720F730DA6A1BF59E022D23F3","parent_dag":"475b8448cc20ce70b4c78092ad3e429fcae6e552a770529b056e0f9efa049fcb","dag_node_hash":"c0805bbccadd96d690790ad437464d4f6a48001b65ab8e69e29eee16fb42b68a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\14\\36f7b18b4ca217de4854fef29d14510349831e","sha256":"7E011FE1C90BBC19F7914FAA291119E6AA49372036CC13E8F6A9BF3C3A0EC2A7","parent_dag":"c0805bbccadd96d690790ad437464d4f6a48001b65ab8e69e29eee16fb42b68a","dag_node_hash":"70b312cdf9e76d8bfd05685fa6a9f7e8590f26fda8683c930dc349b48ac57e9c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\14\\3b1c0de8192f0154ff9d916c17d9270e2445c1","sha256":"AC55C41BE5221D09AA039F6C65683E36656A7A926FAF2C953DC5F7811C497DD1","parent_dag":"70b312cdf9e76d8bfd05685fa6a9f7e8590f26fda8683c930dc349b48ac57e9c","dag_node_hash":"a099d655221e692f4bbd15c11110d45f9fb87198df2ebc28ed42516444effcea","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\14\\c5d1c7263267a45ae87f511fcb36f7d1642a3e","sha256":"5B8A89025DB968441430818AA3BF9F9FE49F1208AA1EE8BA6CAB34E25E69CCC4","parent_dag":"a099d655221e692f4bbd15c11110d45f9fb87198df2ebc28ed42516444effcea","dag_node_hash":"846cf5c4b9712cea3ce7d859dbf168515fef2a9ec9c7e902730f924ed8cf6233","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\15\\b036c310148cc79d12f34bc470f4a1ecaa68c5","sha256":"33BB15289BB2D7D9C0A63A1B3CCF42AAA73A3A6C7A5CCF667539DACE4098C2F4","parent_dag":"846cf5c4b9712cea3ce7d859dbf168515fef2a9ec9c7e902730f924ed8cf6233","dag_node_hash":"cbadabc24fab22b6dcdc94814541085f9c4d9a2196ca93d805cd3ca4a6b0b200","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\19\\02ffd3228e4f92b8291cafc3141ba04c36d44e","sha256":"59349257FAAF2962ADDF5183EBDEDA69A273CBD93E5765BB2EFABC842ECA8A74","parent_dag":"cbadabc24fab22b6dcdc94814541085f9c4d9a2196ca93d805cd3ca4a6b0b200","dag_node_hash":"043d7013be8cd684ae55f8d44dc802d9ab002b7342bd8e2a12f0a5eb10936ef8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\19\\2596a04d429a89662af40d0d8a5076e51a4faf","sha256":"8890CAC9C7F97D164F483C114BA4E5B3ABE148258631DE2589AEEC02103FD4C0","parent_dag":"043d7013be8cd684ae55f8d44dc802d9ab002b7342bd8e2a12f0a5eb10936ef8","dag_node_hash":"40271421d6cb2d5c913ffc9c2064fa2af47b5362814503323beac79362008d22","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\1e\\42226efd0e6c291733fb1f76d46339ef91436f","sha256":"34BE4C13A5C39F7A8C02DD6EA7BFC8908F0DB5A843A8638C1D4A0E110DC457BC","parent_dag":"40271421d6cb2d5c913ffc9c2064fa2af47b5362814503323beac79362008d22","dag_node_hash":"65d9055e94192d11eb36cdaf5010e4291f49c2e722898e13f6082a23208ac447","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\24\\d9cd8721b758f8028ae5755f4c1485185bc740","sha256":"7DCEFE083822950F6039392B72E5B9928D7D1344408C8004782E2D81B0217A32","parent_dag":"65d9055e94192d11eb36cdaf5010e4291f49c2e722898e13f6082a23208ac447","dag_node_hash":"79f7b39f50bab2095ca2f358b50ed51e5a1ac667690fbeed01fa79bce5e55d75","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\28\\3f6077ebbd84a56993049d434b413c084f240c","sha256":"EB3827D5AB6893BC4054CC89680089BEB9ED3881F90B0D81F3D3FD1590ED46F9","parent_dag":"79f7b39f50bab2095ca2f358b50ed51e5a1ac667690fbeed01fa79bce5e55d75","dag_node_hash":"4623f5823cae2cd4ecbccaaad7f063acc41c1524d2602e9bf5984e3f95695fd4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\29\\8677be12e46235d5bac3c4f36d24a6f4f2d965","sha256":"2E532724FBCE57C4F560D879F4BC5EE6B350CF5833CA17074ED94AF39C890396","parent_dag":"4623f5823cae2cd4ecbccaaad7f063acc41c1524d2602e9bf5984e3f95695fd4","dag_node_hash":"8424c4d2f259a779d3c3d72fb12a82455f37e6f29552794209b3e21cd7a66d8d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\2b\\e33d0012bc0e0abf60e87527421fec8f0806c8","sha256":"6131BA3224B1ABE6BF080AA2F0953D3DA754D59C459896A60D1791A1787FF51E","parent_dag":"8424c4d2f259a779d3c3d72fb12a82455f37e6f29552794209b3e21cd7a66d8d","dag_node_hash":"7399b27997a561d4fae6225e33d724fc678963be02ce9ba5e8001ce69298027a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\2c\\e5eda36655159a377a134e09301d37259578fa","sha256":"442AC8AE4F05E883CC55FC11D3CB1F5B1E63D3294A4C905522E99CB719E2F8F8","parent_dag":"7399b27997a561d4fae6225e33d724fc678963be02ce9ba5e8001ce69298027a","dag_node_hash":"d7b2ee68d903d071634206827aca8b2a07e89b8aba0ca07cfab0b67d657f386e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\2d\\8000f2c0358aebc53107dd1002f5536b05ab13","sha256":"54A705749608B68E2D83316A8C0E54F6C455CFCFFA7F6A80F7FCB95890F6A863","parent_dag":"d7b2ee68d903d071634206827aca8b2a07e89b8aba0ca07cfab0b67d657f386e","dag_node_hash":"e118a726001584a96df6f4df5437e014330f3d883ebc299a6e6af0a60a3c427c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\2d\\8f65944fcde6b984f964b1d3eae1674537ea2f","sha256":"22E44D3B1F42984E2AB891B95E910F8FE9C254B940A13406939A06DC307576B6","parent_dag":"e118a726001584a96df6f4df5437e014330f3d883ebc299a6e6af0a60a3c427c","dag_node_hash":"bc6a4a1f1d213712239bccba2469370920b8ed4a5357f9776009e87660062327","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\2e\\b8d53308aece26f55e93ce0b30cc9aac3c55fe","sha256":"41BE639308DDF849805A561733B4D301D9B8669282133AF0279B6DA88099CCEC","parent_dag":"bc6a4a1f1d213712239bccba2469370920b8ed4a5357f9776009e87660062327","dag_node_hash":"0c968cfefb6eaa6f39ee62fc83225f11f5e372449653b35f63afe345f41ea071","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\30\\5b1882a8c9a890a676f0f7917eb6fc038ad742","sha256":"13D366914CD856BB2A66AE904630686CF8483AD0DACF5115523FFAD4EAB98E39","parent_dag":"0c968cfefb6eaa6f39ee62fc83225f11f5e372449653b35f63afe345f41ea071","dag_node_hash":"a29077fb501034b127d56dcd79aa40041273a3c0c5f2329808e459e6c871843d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\30\\b87ea289f92e20843e7cd58a7b868444f8fc40","sha256":"8FC246F581DFB2684BE3F04BAC4D618ECDF2FFFA37BB1ABD61E7367FCD74B97D","parent_dag":"a29077fb501034b127d56dcd79aa40041273a3c0c5f2329808e459e6c871843d","dag_node_hash":"82410a43283db334abc8a3210c72a57c20cac80e696704b025e6cf5badb79113","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\35\\142382cedc457370fea4a24c3e9ee015d75894","sha256":"098B032037EBDAD3E23C48C6DE67CCEBD9CE235FF582C10C06016D16595D34B4","parent_dag":"82410a43283db334abc8a3210c72a57c20cac80e696704b025e6cf5badb79113","dag_node_hash":"0a972f5edb3dccaf044b7c75bc6f4c600b331a354762e7bfbe94f2a99898d5ea","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\35\\8d6933efd77cea32f86e39141036868ff20071","sha256":"C1DE472EC23B70A45AA844778031EB261366EC7DA3022092714260794D4A28AF","parent_dag":"0a972f5edb3dccaf044b7c75bc6f4c600b331a354762e7bfbe94f2a99898d5ea","dag_node_hash":"881e6f72194ccdc51d205233f9b62f46c1ab0a0e8331f488f087f1176f1dca43","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\39\\eb516a895c0816cfe11fa79fdfa65427a27a70","sha256":"DA86A4DA1D0F9CB336B8CAFEE4C1AE430A559038B8D5C9C9B3CB59034F0B6354","parent_dag":"881e6f72194ccdc51d205233f9b62f46c1ab0a0e8331f488f087f1176f1dca43","dag_node_hash":"1ce8f243e98a6829e42773637af437ac0360b29e3e6d4ab7903d7e1fd9352879","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\3c\\345bb84ef3a9e0b4658ad6a426c6caecd2833e","sha256":"E7A6FFA6D1C97A3FD853BA41725A46EFA0362819B79663266B8BF9D473107469","parent_dag":"1ce8f243e98a6829e42773637af437ac0360b29e3e6d4ab7903d7e1fd9352879","dag_node_hash":"ec23f6859d8a78b88672f3b686098ee9ecd68d98efc05566cd6e034302f7d342","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\3e\\8e24701e669b0908c3a4ea02d773df8a55464e","sha256":"5A262DD81F843355DBFF8AE2363E2FC6AAAC5504B638A939BF9E52B6D54710ED","parent_dag":"ec23f6859d8a78b88672f3b686098ee9ecd68d98efc05566cd6e034302f7d342","dag_node_hash":"a6757c4fd7df5c5e35f4362cd0b282f5ace38fb0ba86e87002bbd4daaa1c6921","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\3e\\de28f211dee3ff278173eda0d4819fd6bc6b73","sha256":"A29B802F48E36EDACA18007E8A4EA9B503C1A51462CA5DDA9C3641F57AB05092","parent_dag":"a6757c4fd7df5c5e35f4362cd0b282f5ace38fb0ba86e87002bbd4daaa1c6921","dag_node_hash":"a0b2b4b5fa56c4dc6d461034dc3498ea4dd6def05095df46ad9a7fedcbef83aa","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\44\\d2c198758a95db4b738bdf85ff2b63946690cc","sha256":"BA38866A7F8D60C25FF24BD5C2E420ED0AAB71AE4A8AEBAC7FE20362874CBDA2","parent_dag":"a0b2b4b5fa56c4dc6d461034dc3498ea4dd6def05095df46ad9a7fedcbef83aa","dag_node_hash":"1855f81db66654a8cf1872e5c2fac6ef0a1761d9fa254b03c146878b1dab31b4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\46\\28e2bfe4cab0b740f4183ea8e3f21ca874addd","sha256":"BA65E9A312BF43F36C3142D4EDBC0348F394268DB83A8A1FE47F08BF67E7CA12","parent_dag":"1855f81db66654a8cf1872e5c2fac6ef0a1761d9fa254b03c146878b1dab31b4","dag_node_hash":"d1b8b0c1bbca5d3684d5d5aa3f6863bf2801336f00e5d1d8838da55dbfb238a1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\46\\9c788cee121fdc4fcf262349310030ed6c2ffc","sha256":"35229881480BB2D29424E7B26435297ED74EB56548360A2CA58A8B6E3E3F6B08","parent_dag":"d1b8b0c1bbca5d3684d5d5aa3f6863bf2801336f00e5d1d8838da55dbfb238a1","dag_node_hash":"c69a8286ffbf2d6f799e057d7db4a53f7fa537c7edcbbd16a1c2c0f2ea25e536","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\47\\11f538c76c58c53433eb0893fa6e434a3162da","sha256":"B62285713D89D2FE3C24F9E6A55266915177DD63A219310CDF99A2EE12FB0B95","parent_dag":"c69a8286ffbf2d6f799e057d7db4a53f7fa537c7edcbbd16a1c2c0f2ea25e536","dag_node_hash":"842830379610aaebef4875697ee7170bcba0b83ce74f6d1ae9efe0f9f3850d0f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\47\\75aa89722a89a9a2efe7e29af9dde8d4a4decf","sha256":"2A09FA36FA4C6C39CE7DEF332E885BFB8CBF06E7C260471C69235287BF605E5C","parent_dag":"842830379610aaebef4875697ee7170bcba0b83ce74f6d1ae9efe0f9f3850d0f","dag_node_hash":"745a4f08298a66c8c4488061f38fe850e08eb510c34b47baf3a6764044ed4cb8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\49\\5f87cc097b78beafc805cc52c43dd2606c83a8","sha256":"FBF8D30181CD8A1C1F70FFCBED45F75FAA2BDA80FCA6A5D8CB40F67E2DE938DD","parent_dag":"745a4f08298a66c8c4488061f38fe850e08eb510c34b47baf3a6764044ed4cb8","dag_node_hash":"4eece004bb267aa36e5a5c747fecd16e0e4f9bd130bc96c68cad3e09a60995b6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:55Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\4a\\59006bf858e1f45d99fd73c23688b9eba04a31","sha256":"3A9691A08A5F013B9E5483E1CF7732537A9E2C6D1F49D1659277EE824E2E3FB1","parent_dag":"4eece004bb267aa36e5a5c747fecd16e0e4f9bd130bc96c68cad3e09a60995b6","dag_node_hash":"9f05518e61c2b907760291171391458561a4e2a76f91fbd4562a98414935a4b6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\4a\\d0d2ff1ab42f6dbe389c9c6f681132082f11e9","sha256":"3B9EFA5C44C46FCCB8C233DF6430C30227B90B7FCD4B94F0306D1A9AF06C9F68","parent_dag":"9f05518e61c2b907760291171391458561a4e2a76f91fbd4562a98414935a4b6","dag_node_hash":"36e4b4cc65b292ecc8f5f867e829a69361f9245555ae2cef1fdb8e6fdda54dec","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\53\\1b41634425a2d1f971f643ee0ba9d7a53a0e8d","sha256":"35002CC4960DEF11CF58E10508C2B3DB74A1B081977CAD455A093466692FF993","parent_dag":"36e4b4cc65b292ecc8f5f867e829a69361f9245555ae2cef1fdb8e6fdda54dec","dag_node_hash":"6faf5ce4a9e7f52c9ec3e707845656f54ebc1518a945a9ee784bba53022431cd","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\56\\10cde74996e4e1c80410d3f66e1167bffc2066","sha256":"FACFA97305D6DFC4C3F3AC454CBA746805A9ACD2A518F06B390B5F4B27F7E94B","parent_dag":"6faf5ce4a9e7f52c9ec3e707845656f54ebc1518a945a9ee784bba53022431cd","dag_node_hash":"3c57da5ec50611b7d88ee7d44a2605faf32fa1fccbb1dca53d957acb8e40cf38","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\56\\adc67bcb1cf0abe4198cdb2b742191e3e91e3d","sha256":"643F10F7D9FFCF6D737CCF6E08218B238B925ACF2B66846EE0B2CB4949497CCA","parent_dag":"3c57da5ec50611b7d88ee7d44a2605faf32fa1fccbb1dca53d957acb8e40cf38","dag_node_hash":"c005666673d5a4c4caef8d53b4a33ab1c2e7072c7b19787c6f252fa61758d617","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\57\\d20573b23e1710567f59c006846890ca437ce2","sha256":"FF7CD604653FB6AB2F252ACFE933488E28335FB2057B52852444CE8EA5DB7D41","parent_dag":"c005666673d5a4c4caef8d53b4a33ab1c2e7072c7b19787c6f252fa61758d617","dag_node_hash":"4f8c5af79c24e49ac699948eb535103640ef7bd0bdd533bb298847edb672390d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\59\\13f8fb5890bd67333db3e151cb84286dfbb290","sha256":"C5D7FB3AF12E0593815AB70D28729CB60DA0E6AA6726A874F60203940D3B68D8","parent_dag":"4f8c5af79c24e49ac699948eb535103640ef7bd0bdd533bb298847edb672390d","dag_node_hash":"295eac0cd9ea04cde7c50b48bb5376ca2167228452003b6e33617825de583db3","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\5a\\fe75c46a7e17b428264e230b71032557b7bc30","sha256":"23C019F91271FE582F3212B55D1A6B9BE386AD7C3F0E120D42D52D1F4C057F90","parent_dag":"295eac0cd9ea04cde7c50b48bb5376ca2167228452003b6e33617825de583db3","dag_node_hash":"3169e9c7f8e7b09a7c3242ad629bb0fe00f9301d58fa94d353635d4052c948be","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\5b\\4cb5dda6db42f2345ad8d48fc17b41d32afbac","sha256":"30872C47B87D00035077C1170E6FAED6030F312C26E9E33F63CB40F7F69DDF4B","parent_dag":"3169e9c7f8e7b09a7c3242ad629bb0fe00f9301d58fa94d353635d4052c948be","dag_node_hash":"ae66678a8ec184d4e959760f1a131f86af1f8028e4033a20e4a5773a46fca3e0","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\5d\\d6dcf02be2a01a99a95452790ba26ac8c5bab3","sha256":"844D5EF03CED50BD0CB9FDA84D02C76C58639B9EE9DE1FBE5EB12FAEE244318C","parent_dag":"ae66678a8ec184d4e959760f1a131f86af1f8028e4033a20e4a5773a46fca3e0","dag_node_hash":"479fde120c003a3fe5cdc3bcb666a2bb9e9d4c6dd704ee18127f49173d162da4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\5d\\fbf1de05207cc47135f48c0a79f8b4a0a32e7e","sha256":"8518D2DC199F9A83C131EEE455F11B14911F60BF3953585524924F26D7FC6862","parent_dag":"479fde120c003a3fe5cdc3bcb666a2bb9e9d4c6dd704ee18127f49173d162da4","dag_node_hash":"d867c815954431fff0ca9a10e52d271579e21620fd2f4ed50cd3e617e83fa3eb","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\60\\3c6463a7bcacf2d37ae7a183cb23f564e69457","sha256":"587FDC4678472A8319C2FB3AADA5DDC9E25247F00A771ADEED7ABCC74FD2C93D","parent_dag":"d867c815954431fff0ca9a10e52d271579e21620fd2f4ed50cd3e617e83fa3eb","dag_node_hash":"6db389e0f895da1bcb760d9cd4daadb2f6768ad7f9dffdeff92f4d00d873baa7","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\63\\f3c804e67a218f01328523147df27176decf36","sha256":"4BFE322A0551F3BDEFD0F560698ABA74046EE648E0CA8E54F79D2E6B5D45F5DD","parent_dag":"6db389e0f895da1bcb760d9cd4daadb2f6768ad7f9dffdeff92f4d00d873baa7","dag_node_hash":"dbfde92c00a34093c90e0e2801d3261e3cd19c49cff7904fc6056b991d3f6dba","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\64\\991b433def5e88ee15eec61f61bb6d60a38a57","sha256":"541117BE042E8C177ABDF2D8BCB3CE793DAB3CD4FB4A29D5FF61FDE2B53F5467","parent_dag":"dbfde92c00a34093c90e0e2801d3261e3cd19c49cff7904fc6056b991d3f6dba","dag_node_hash":"ee55d746a35fa082a355bf2ed855bc3811467dd8347260a16867bc982c8213f4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\66\\b5c3ed48e441fd026490f46b8d996e4d4472a0","sha256":"C24415398DED92CED8AD7E79B6A3647413259EF3F6CADA6A86FE820CA7ABB44F","parent_dag":"ee55d746a35fa082a355bf2ed855bc3811467dd8347260a16867bc982c8213f4","dag_node_hash":"d3cc637e39dab7e02ebd6bad6d284c1573294ccd328d04668b81b3dedf02235f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\67\\5c9a3318d93f23b074e2ac6d22ba8fdf33c6ea","sha256":"404051AE335C818059F1F1462E585398801E9DBD2F533CBAEC624FAC056B443C","parent_dag":"d3cc637e39dab7e02ebd6bad6d284c1573294ccd328d04668b81b3dedf02235f","dag_node_hash":"04cc46b998e7327c8a97169b46a355a1344dcf5bb93b597352ae63890fda6eb3","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\68\\1fef47b75c6c6960f0f6f88d5429aeea3f6280","sha256":"C4EFBF30C0E91BE200B456908960C8057C776661714D77AA55CCDC5589E0D9E8","parent_dag":"04cc46b998e7327c8a97169b46a355a1344dcf5bb93b597352ae63890fda6eb3","dag_node_hash":"aa0aa7c2ad7a09f0adc02379bfe3891b8e38b1037541ea5ca0376fd1a3bab9ea","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\6b\\bee9361ce1f3fabe9ffa8b59ae352b3ccec955","sha256":"0B0EC2202BAC44FC2D18B33EBE21856619468D1C1F87016AA4440B3EB14B8A5F","parent_dag":"aa0aa7c2ad7a09f0adc02379bfe3891b8e38b1037541ea5ca0376fd1a3bab9ea","dag_node_hash":"a25eb73ea12aa3c5fb82254030c1bc063bcdf0a241d9a5a949fd2097e955d316","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\6c\\c3c94493315188bcb0d6968c38740de5ce2b2f","sha256":"BD205B9E9BB4A57E4D99203D05F6F16A57EF70051DBA5D49CE18B79F3EA5AA8F","parent_dag":"a25eb73ea12aa3c5fb82254030c1bc063bcdf0a241d9a5a949fd2097e955d316","dag_node_hash":"9a34cdc62569e9122fc2c45746a196a9a6f05177c6f231e762b74ed8106c9f86","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\6e\\acdceb59eec01fd0738e7eee5a2a8d3820e474","sha256":"DD025B8870DC46106DDF8673EC7CCFFEAF6343EEE68E94F6741D30396F90DD9B","parent_dag":"9a34cdc62569e9122fc2c45746a196a9a6f05177c6f231e762b74ed8106c9f86","dag_node_hash":"e019c2d69dd0c4bc07fa878c5fe1ff3b89f68fdfb41512e12ea94628be99b7ca","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\70\\cfe15891dfe0a970bbda5e003a7544ad7a3a89","sha256":"F978AA031AEBE351E726E8942055B20DA047293186DA47047FDDAE0E7493B94B","parent_dag":"e019c2d69dd0c4bc07fa878c5fe1ff3b89f68fdfb41512e12ea94628be99b7ca","dag_node_hash":"f0c3ab2b73529a0b3fef11e6a1a9b8e66757d5779b1f566fbce0df11cc7e2549","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\73\\2800d71d0b842099806cace7cb7508748f71ad","sha256":"3C68C895BBB7CD17713CEA3365EB2106275B199D986B234CA194D2895AE4CF73","parent_dag":"f0c3ab2b73529a0b3fef11e6a1a9b8e66757d5779b1f566fbce0df11cc7e2549","dag_node_hash":"aef6d91c3115f00024cafa2aecbcfb199005eab176e454317092ffcb8f645538","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\74\\7348f14bef5089fbad00b28e56c8608860357d","sha256":"F43AD11690D7E6C190F8A6F886C08654902D2D6FC70D6A475DD1B3EA15CA16F2","parent_dag":"aef6d91c3115f00024cafa2aecbcfb199005eab176e454317092ffcb8f645538","dag_node_hash":"6be2cdf1fa3e7bc946fee5cd5b2783e2997b43b714bb9c3c8554077321e21815","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\79\\412d18c1c9df011c4f69a3d4f4c9ab287d1336","sha256":"B688E29FFE8E17F2E2DE9D3A5CF8C4301E007F8FCDF38A3BE3E5F2E9A1A5B0B0","parent_dag":"6be2cdf1fa3e7bc946fee5cd5b2783e2997b43b714bb9c3c8554077321e21815","dag_node_hash":"57afea208f401cb39292300b0d60218010da931d4bdcb39f561b3c9abf8ae64f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\7a\\f7d3464456ddbb3b0bc2af5a1d836deb5d6745","sha256":"069261AC2C6765E03C9E4D5CD8534AE26D7ECB87854641CF93DA167ABD0BC529","parent_dag":"57afea208f401cb39292300b0d60218010da931d4bdcb39f561b3c9abf8ae64f","dag_node_hash":"729ed31a2c5d467e8634aa5dfc9a4b528e59656c1dc86270bed1f69432b688d6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\7b\\9ed109dee43035bd238b12e14ae51344de900c","sha256":"66BA41AF2AAC385D479E46F7C84BEEB17F58FEB48CF6BF5BD40F165654698B12","parent_dag":"729ed31a2c5d467e8634aa5dfc9a4b528e59656c1dc86270bed1f69432b688d6","dag_node_hash":"5cab85e1ac3abb278ce8da6bbd2aa5a89f120b0bdbf1b4e9ee55d2d0df6a85d8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\7e\\afb0d85195bc9bde36eb5ae866856fcac6347d","sha256":"E9D2D31C27F5505AA0FCE4113D078C46CF36F41A302614D8CEA5F07DAB26B177","parent_dag":"5cab85e1ac3abb278ce8da6bbd2aa5a89f120b0bdbf1b4e9ee55d2d0df6a85d8","dag_node_hash":"ce88f16dff92691a63d86ec6a3c1473269f876d921223681545d0ab1a89d46c1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\7f\\96ddbf7113a3f2bef0bae721c0115177a2ca9b","sha256":"EEF6697364E00E3EB3B9D513888DD1FE8B4D7AAA6FADB6E5F13E377F26AEF520","parent_dag":"ce88f16dff92691a63d86ec6a3c1473269f876d921223681545d0ab1a89d46c1","dag_node_hash":"39fd0b003e5d3e591dd847bd38682c762c154aaa148c572ddd3c44d752a2e737","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\82\\b79dbe4921b548be664907df0c83ff3716f327","sha256":"8ABA77F72E2990470BC5D450889D25A513E013CFC99769BCBE451AC218B71AD2","parent_dag":"39fd0b003e5d3e591dd847bd38682c762c154aaa148c572ddd3c44d752a2e737","dag_node_hash":"35f41805aa6458d27917c97c564b7683e4cb21abf5b8b4324630d3830738e57b","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\83\\89a60889c6e2cc3d0caee11bd2dcfd342b167a","sha256":"71947BB85DCB90BDE798DBB5892BE6DF459A1841BC5E5EAE11CA12DB50089473","parent_dag":"35f41805aa6458d27917c97c564b7683e4cb21abf5b8b4324630d3830738e57b","dag_node_hash":"0d1e1cd98d0564e4e90efd62700d461a29cc9b1a2c6dbedec958a29146c7eb6f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\85\\4d603b6c9610382bd407f584397ae57b727d82","sha256":"E86AD32CED4B820C2BDB1E1F8CDF2C3015181DB772D76496B1A6A14EC54911A6","parent_dag":"0d1e1cd98d0564e4e90efd62700d461a29cc9b1a2c6dbedec958a29146c7eb6f","dag_node_hash":"0bc5c5f9fd28b30dcfb49da7d9f981f020b57a51995ebbc8d3a211ba93e78b22","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\85\\c2c3e1c31f0d53b1bb7a2040709ab5d73a5ab4","sha256":"11A5FD1523DA9CA134A8D3C2A0D8A0BFC6D7634DB8AAB69E0505ADB8A98AEEF0","parent_dag":"0bc5c5f9fd28b30dcfb49da7d9f981f020b57a51995ebbc8d3a211ba93e78b22","dag_node_hash":"19d3a00d82e56fc8d9f35b6a0384904d5aaa3327a8a96571039da8d97efc266c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\85\\e1d36342987d0fc080bda2e953cccbfd73b1d2","sha256":"EB4AF949D1242A0BDEF0926A350F4FBE809B22FA15AB272F296B199B90F9C51C","parent_dag":"19d3a00d82e56fc8d9f35b6a0384904d5aaa3327a8a96571039da8d97efc266c","dag_node_hash":"441de9d532352e68b4f488e7b35f704d853be7f9f5c08098771dc5999317dead","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8a\\498a393f9fe265ef56c3050d8d38abe4cb2953","sha256":"16E69E097E50EFD4F0942CC0403210B98BFA146E7FA85B00454EA850E8C12D73","parent_dag":"441de9d532352e68b4f488e7b35f704d853be7f9f5c08098771dc5999317dead","dag_node_hash":"a35431917499877b84b1ac6cc28c503efe6611c82cb7de435849bc523434c018","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8a\\8209cfdbff18f6a9654a48d45283c8693405de","sha256":"CA1E28487C6B8B01CA853D6CA2B2CFE68DE66277F0C9BD8ACAD78069A8B0C416","parent_dag":"a35431917499877b84b1ac6cc28c503efe6611c82cb7de435849bc523434c018","dag_node_hash":"1bc20d95245b8b8835e3161987aa165dbfe8205fc832f62b0c1c51f9c6bd958f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8b\\3b0f5d7f69586f747fdc9b5af21a35417262e5","sha256":"4597B077F0F65FA055712841D668A62FA1AD2695225B33C9717B2EB54D8D68C2","parent_dag":"1bc20d95245b8b8835e3161987aa165dbfe8205fc832f62b0c1c51f9c6bd958f","dag_node_hash":"b48117b70d4a8b60b519493ed4830692bfde62450080de1407621d72753e82a9","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:56Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8c\\8b6ab3bbaf7b8e01d05be3c63deeaeae162883","sha256":"82A2FAD847F70C23533C66130AFD272E2E5D6AA0691870DAB18E61B095ECFAFF","parent_dag":"b48117b70d4a8b60b519493ed4830692bfde62450080de1407621d72753e82a9","dag_node_hash":"292164528e77777bf96521d9f4eae33dd21b91fe3444dd8279fc0a2e6bea8daa","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8d\\c3b5f4f8353b8efbb123307d5893bf8998def7","sha256":"1F15D4E98EDF1A4B32E12C8FDC3D8911D5CC51C68DFFE1ABA059E0C381AED3C9","parent_dag":"292164528e77777bf96521d9f4eae33dd21b91fe3444dd8279fc0a2e6bea8daa","dag_node_hash":"b597dd352331d2de7de0a1d9e4c77506f045310007cb6178aec688e003230518","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8e\\b7a843ea3909ab70d98c09749fdaa9aba5c432","sha256":"1077A90AF297F851A79F2985B163AD424ED4031B6DE0F35476371CBE37DFF991","parent_dag":"b597dd352331d2de7de0a1d9e4c77506f045310007cb6178aec688e003230518","dag_node_hash":"469f0718aa93ea58e43175562908397b9b2e039278eb9a097a3b1b65cc98ff15","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\8e\\f825584fdae955a331961482ef4570b769e3ab","sha256":"C4F621D36592B2363864076C02D6382EAF9FBFA63A8C6E468C96A01D087A56E5","parent_dag":"469f0718aa93ea58e43175562908397b9b2e039278eb9a097a3b1b65cc98ff15","dag_node_hash":"d8271269c66159e8dcbd8ec6fe28036a39af19a973f3bffbb032224856cce2ff","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\91\\610857ca59451a4e53023b35a45a1ec5409013","sha256":"40E3BAEAFD49D15015F5FE645A3D9748D7E2FE84338D98137E8D260383A10D39","parent_dag":"d8271269c66159e8dcbd8ec6fe28036a39af19a973f3bffbb032224856cce2ff","dag_node_hash":"aa768645faebbbbca6c8aff933f3b5a88339f8e51ce79f096051225db3492840","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\92\\876fdeadf358d54c50a2a85659cba70fe21ef6","sha256":"7FF506B4B4A26A0287C21C98BF902E72955DE1D3B3123F76EE5B1BCF79F8F366","parent_dag":"aa768645faebbbbca6c8aff933f3b5a88339f8e51ce79f096051225db3492840","dag_node_hash":"0eba67a4ff1eac5a51fafda7a3cae0afb51bf75b6beea0110f9802c3efc47808","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\92\\d861d8dfa34c65e958539d2addfd4f7538bd7a","sha256":"51CD22A35B9D27F88762330257A2222E1045143E148021C9AABB970A3C6A9D75","parent_dag":"0eba67a4ff1eac5a51fafda7a3cae0afb51bf75b6beea0110f9802c3efc47808","dag_node_hash":"792942fe3675caaeef7b48cae0a0685365c26fa24e622becac4fbac367c6c243","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\93\\3ac24f526387a72a310de3580f889c70e21c45","sha256":"E0E14B680F93A1BFC68CE62C797708B212C9E35D651ED9433578CC49CF1BEECA","parent_dag":"792942fe3675caaeef7b48cae0a0685365c26fa24e622becac4fbac367c6c243","dag_node_hash":"d6e42063d778999ecdc3a18720b6bd911c1a031b88ac4712e0e39d3ab6f0c22f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\93\\7207f7f8a46eaab99a3abd9a002460ac8a33bd","sha256":"A0B89AB240343E8B47B7D5FE3CDF57C295C8FA2B012B3CA9F2022E55D30D4C58","parent_dag":"d6e42063d778999ecdc3a18720b6bd911c1a031b88ac4712e0e39d3ab6f0c22f","dag_node_hash":"2e61c93f4940f8d5f64efc0a63ac17d38473d8a0a465995ccbe600fdd9e366a5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\94\\7d9e6b033b581a6ba6134b757b040dbea8107f","sha256":"81AFF8B32394956438EFA25FB23FB4F7FAB4A7B181FDE8AB1FC0AEB44EA0EFD2","parent_dag":"2e61c93f4940f8d5f64efc0a63ac17d38473d8a0a465995ccbe600fdd9e366a5","dag_node_hash":"dbb169124e607d9d7b3c522e283f41efa4744724e9b2a9354a1e54b9900bd9e8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\97\\ccb5a02794aabf1627be146a37eb46e64a8595","sha256":"CE21A21824FE41B0809753427B0688F7E0887A3C91C462AAFFF6E5874E7A866F","parent_dag":"dbb169124e607d9d7b3c522e283f41efa4744724e9b2a9354a1e54b9900bd9e8","dag_node_hash":"74215f6e7d556a336e336a5e9ac593768ad671faf4482550e68138e7d7e6152f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\98\\09c227751301ffb31a1ebf63eaf432550fb72e","sha256":"26C183CF1834CE9280D77DEECE893F1FD5C59586ECA059AACC958503CD942E55","parent_dag":"74215f6e7d556a336e336a5e9ac593768ad671faf4482550e68138e7d7e6152f","dag_node_hash":"4ba92f92a6e421312caa55d039721efe3f78393a7756e9e68d820dab0a0450ec","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9a\\eac494eee16a527a7a550cf5e94f321177798e","sha256":"19B940860F8639F86BD52879D4CFE279333A5C6000EF282BF8B33D0B82F211CA","parent_dag":"4ba92f92a6e421312caa55d039721efe3f78393a7756e9e68d820dab0a0450ec","dag_node_hash":"6f97192382f3851d3fc86b4ef096fccaa4e9f6d13303d1b2b3de9f135504f1bb","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9c\\0808eb6277ab0cd9b089b28b3bab399a066d30","sha256":"895FBFDA0D1A51F4B8D145677D9A801E4E055ACFB27B85954FAC599700420186","parent_dag":"6f97192382f3851d3fc86b4ef096fccaa4e9f6d13303d1b2b3de9f135504f1bb","dag_node_hash":"74fc82be46c76747a718b8453ff862f37c66defe559fa58d16343d0657bc8c58","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9c\\3c28d72653f53be1c61cd30c15661450c308ce","sha256":"06869C4E253731FB1634E0562BD8751D9963261670A7121FD0A7A76EBCB65E06","parent_dag":"74fc82be46c76747a718b8453ff862f37c66defe559fa58d16343d0657bc8c58","dag_node_hash":"6f2f40d44128a387778976f3adf307caadd13586202ef8a15583c0131475f8d6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9d\\9e7e64a323f96407cd55c9d50440b5d84f5dd6","sha256":"6FCB0875660C7294D8EC17D8E0A1F5FE60E3555D45B0BFE10C3A44A0598DAF95","parent_dag":"6f2f40d44128a387778976f3adf307caadd13586202ef8a15583c0131475f8d6","dag_node_hash":"550f8cb0f38413f06834bcfe3635a88f43e377c32dab5c3703a82aed26a25c6c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9e\\1f03fb963af54a13b4f50db7d5a001e6ab901a","sha256":"E4746BC778F4F4C4680D06F35960575384A34E1A72002DF0C4BF4BD756AB7713","parent_dag":"550f8cb0f38413f06834bcfe3635a88f43e377c32dab5c3703a82aed26a25c6c","dag_node_hash":"ef8f614921d591e2dc9f907cdb3991735d69fb77ec69c82593b0b8d471375cde","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\9e\\c2289e7680e676b1e53926d96f1607d27ac8f7","sha256":"9FBEA53941D053F94C0C92BA467BFF3FD69E331357E1F203775C1FAD4B6750C2","parent_dag":"ef8f614921d591e2dc9f907cdb3991735d69fb77ec69c82593b0b8d471375cde","dag_node_hash":"7c890a1a56753789fe6e270fe4b0ea926125f6461722c56eda45704e41b0f24e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a0\\b69aa1b3e621c680188a58716180ef69c7e239","sha256":"C7E96A337128AE3D84F30E7DA994751C96CAD83DD65DF08936E72332C2D2C78C","parent_dag":"7c890a1a56753789fe6e270fe4b0ea926125f6461722c56eda45704e41b0f24e","dag_node_hash":"8dfb910a59da562de017483fb9e2806742717222772185584d5ce0908d93aee4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a2\\424296ef3c6c84b43cc6a919e184a8849f038e","sha256":"7B3A708770F8237BFD734808E2EBFFE3D3A8A409C33CA2A082F40504B82F76A9","parent_dag":"8dfb910a59da562de017483fb9e2806742717222772185584d5ce0908d93aee4","dag_node_hash":"b94328e929e84ad53492ef4096bbb7981838168368999c97734fc53af76e5417","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a2\\436e0b9a8c8185fd90ca16593bd5bce180f42e","sha256":"6948211703BD734F16A106DD66F120F38CD25B1333563DED6FDD252E3D9837D1","parent_dag":"b94328e929e84ad53492ef4096bbb7981838168368999c97734fc53af76e5417","dag_node_hash":"8e3f9342ddbcf8bc1513592d9a0222826e68cecd2f8b97a8b4d4f0a8d9efc165","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a3\\1a3e71328d24e57272a78ec8d71e9af1473de7","sha256":"588205D8E51535EC1DF16C69D587E68602381367B0D8702782C8DE17288287FD","parent_dag":"8e3f9342ddbcf8bc1513592d9a0222826e68cecd2f8b97a8b4d4f0a8d9efc165","dag_node_hash":"06357be47159a87a22094818717c84d4855c4479203259b89a959fed675c5f8e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a3\\bf2a728c98c6bb7da5cd5bf280d40d732a97a5","sha256":"0796EA9452CBA39D1869D5E4004DE06233A3A21FB4FB70E4DB3C74EEB2763557","parent_dag":"06357be47159a87a22094818717c84d4855c4479203259b89a959fed675c5f8e","dag_node_hash":"0283286a424b7c32a557b2f3d78cb2eded5464dd708fb190138b55f234dc6df8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a4\\a62c3549b4caf97ce1c70161f75b804863fde9","sha256":"4969F73BC87FCAA2E2B7FF2DA6C32967FA6531FB72AF0FA4E81D2A55F4BAA771","parent_dag":"0283286a424b7c32a557b2f3d78cb2eded5464dd708fb190138b55f234dc6df8","dag_node_hash":"37a236b2ded6bcac579945161d671a4427e27ddd2db3ccea09598ac86a0cb860","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a5\\94f9654ed7534ef2f564093442df5eab3c8e5b","sha256":"B2A41FBCF7EE35F551BB598E9FCA8E99B05D80514B947A2AC507FE2284FBF985","parent_dag":"37a236b2ded6bcac579945161d671a4427e27ddd2db3ccea09598ac86a0cb860","dag_node_hash":"e470386a5c07d5d87f98b1edcb98b08495e52e4948fa7fac6f18a5baff4ba2f6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a6\\49b847827481be917dcce40b2867de49669bdf","sha256":"9ED0971D3F810ECEBB7AFB8E57466C04A58C014FCF1B1354BF955988365ADDD5","parent_dag":"e470386a5c07d5d87f98b1edcb98b08495e52e4948fa7fac6f18a5baff4ba2f6","dag_node_hash":"407728b034c60b5b22c68921919408d142daefcb26e3fc8f1a4d3179085c4135","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a8\\afef5d669708601b908874a3bbb68f7e1168b7","sha256":"86089F499607A2D47FDBB158E3139AAB12D1C59F6569235EC0906450EEBDA6AB","parent_dag":"407728b034c60b5b22c68921919408d142daefcb26e3fc8f1a4d3179085c4135","dag_node_hash":"27d5370e37fdba8aca81e683be9dfa71ec9d19837bb96368151e6e3fc70312de","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\a9\\c92974b73439a2f00710b794f5fba1a6036d60","sha256":"48717BB080E483808B21E55ADBB14E24DD7E51E3139388B596912407F9849C4D","parent_dag":"27d5370e37fdba8aca81e683be9dfa71ec9d19837bb96368151e6e3fc70312de","dag_node_hash":"4fc994a1db2041ce8aaa4f2e4847a54cd01dc0e14e78e2624cb92b4f2732ca10","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ab\\90d7b12f5389e832dbb9c2b66a6879453832d1","sha256":"F450A2484166FABB4A47B29F5BFBA44576CE3294700BB4C9D30BDBD3DC56545D","parent_dag":"4fc994a1db2041ce8aaa4f2e4847a54cd01dc0e14e78e2624cb92b4f2732ca10","dag_node_hash":"ef4c091039acd7431813e2e14f6d82010627d031f8d19c5c96bb547448fb3391","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\af\\91a11f3820b538cdd38bab072fb345f0c8449a","sha256":"60E8422FDF7E9C521C1D38A9EF6E28D83A5FE4F10824F2D54B6C81E4C9DF4282","parent_dag":"ef4c091039acd7431813e2e14f6d82010627d031f8d19c5c96bb547448fb3391","dag_node_hash":"e2e66e0bc6b9d765abfca9ff42ebc229ccfa8cfb4d247bc32e1c81baed0e226e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b0\\eab5346cc0c0606dffc794f50b631feab0018b","sha256":"AE08001E8DB3B6668547B26A10E02F50B136C69696E761F1FDA7CB5DF8405ED6","parent_dag":"e2e66e0bc6b9d765abfca9ff42ebc229ccfa8cfb4d247bc32e1c81baed0e226e","dag_node_hash":"30d4e269f688b808013e857f176810798eca30088990e15bfc14de475fd66ee2","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b1\\991644871e687ac1d4080718b2aa96caedcb36","sha256":"36EE466EF31E21E4A2CD8BFB3A04A4B40D8B7FF1C41AECDDB05762BC20578DE8","parent_dag":"30d4e269f688b808013e857f176810798eca30088990e15bfc14de475fd66ee2","dag_node_hash":"1ad79df3099c4e7c01374765de0c24371289055ea3bbf067ce906dbb70c685a2","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b1\\b9109ee98c8a2920758719c875945ce37816cd","sha256":"40540180E8CD0831741042AEA687E285A7914E6C2528A10C4B76D2B0F0D209D5","parent_dag":"1ad79df3099c4e7c01374765de0c24371289055ea3bbf067ce906dbb70c685a2","dag_node_hash":"8c9d7b66f66e55838df5e22bb34e9ede8034b11587d371f3442924119529419f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b2\\8bde74a312c38507341d4d740b398c77ed71a1","sha256":"4D1023ED07AFBACE8F2BC14BCC254E7133C48299F4F11547A6FB8FFD0F51AFDA","parent_dag":"8c9d7b66f66e55838df5e22bb34e9ede8034b11587d371f3442924119529419f","dag_node_hash":"4d12a7477a699b88cd0bc305f04de82d5a823b74e79931333ae630a321723f24","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b5\\4cfbde5729b2e1eaba29e69b9085107271344f","sha256":"879674B2E18642BEE919C09F478B68B9F398DDFED604925CECD1029B49B3A255","parent_dag":"4d12a7477a699b88cd0bc305f04de82d5a823b74e79931333ae630a321723f24","dag_node_hash":"5660786c6c31265a4cd5419afe5ba41cdc648e69093945a6a92179946eb9f2ff","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b5\\6e23b4d86112560d7da04acd2344c4d3a6eba2","sha256":"BB229EB7394968E42D31872B218446B8A29144218E52D2E92A350FB178928E94","parent_dag":"5660786c6c31265a4cd5419afe5ba41cdc648e69093945a6a92179946eb9f2ff","dag_node_hash":"d97604273d545ea99779337e56b54b829b4c59b75880d89b3edd8d0d547f36c0","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b5\\928f6d32db109cdb0043c09c61cf66cd59451a","sha256":"82CFD37E1DBB8659D121AB03D37DD2B3173D1C84503219D744438543FD819CD0","parent_dag":"d97604273d545ea99779337e56b54b829b4c59b75880d89b3edd8d0d547f36c0","dag_node_hash":"c1aab9cabbef8d3049fcc66f86d2197feb0bbe22233f834c77ff1f57f1551f81","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:57Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\b8\\f074068322626a7dcf670c7da5a5c9a3c4844d","sha256":"36B031DD7E9BF72E68E58E6C7563472971C1E7629740A2A5FBA584765087657C","parent_dag":"c1aab9cabbef8d3049fcc66f86d2197feb0bbe22233f834c77ff1f57f1551f81","dag_node_hash":"2b7bdcd4c863b9ef56fb8c2b243e0769ecd43ea13543a9a4dbcf60ab10f1c484","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\bd\\bddebb5aee1a8c7ed35693ba11889ad51ea3f1","sha256":"7E277A058FB3A2349CDDD514FFDBC2BC1F9F7A205178A2946FD86E87EBB30D6B","parent_dag":"2b7bdcd4c863b9ef56fb8c2b243e0769ecd43ea13543a9a4dbcf60ab10f1c484","dag_node_hash":"4e0d5e51db2bb7979a7a29cbaa5c590af02c7f90518f1f6a459b3d11cf6202b4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\bf\\26d608d28bef32823a96e9d0944aae34302faf","sha256":"67886EBC9DF0AE4F125B372D4475EE62D1B61D6C66C8B93DED353E5E96FFFD45","parent_dag":"4e0d5e51db2bb7979a7a29cbaa5c590af02c7f90518f1f6a459b3d11cf6202b4","dag_node_hash":"d734c1e4b0a075340425596df70ec46b003a9d781a773e5bd42b4be8b2e9c688","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c0\\5a4d48cddf225bb6e6d297b33f86db7ab42bfc","sha256":"0A40129B4B31D2A33E047C26FC67B20C3A6A10B9FA916FF4B0F33C4300025FB1","parent_dag":"d734c1e4b0a075340425596df70ec46b003a9d781a773e5bd42b4be8b2e9c688","dag_node_hash":"f8cea1c6067d4b1f2203c9214787be55cbabaf0573ab85159480ce69fc8ca055","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c0\\d4007766997fae36e2f40b7581f0d02ad5b307","sha256":"1A9BB69B68BC916E5CFBEBE1C1666E02D6750AE483FB423C41434002BD8D1EFC","parent_dag":"f8cea1c6067d4b1f2203c9214787be55cbabaf0573ab85159480ce69fc8ca055","dag_node_hash":"271c8563b13ba292f4f7699299e559009568e0fe6ccbede5357d38a74c5322b2","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c0\\d859f12bf9215bd0819c61e0209f412a390b3d","sha256":"D86CBC3627C2D0164776822514A0B04307B770ED5517A157420313209A6D7B8F","parent_dag":"271c8563b13ba292f4f7699299e559009568e0fe6ccbede5357d38a74c5322b2","dag_node_hash":"d4d7f532238a4976a90631698f6e35db8093b7abc6ef67a391c04aa60c62418d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c1\\9e9d5325971bc34d1689356efa97194f949547","sha256":"072123789E11BE56AAC76F843941B3903777B7205C6EEF9E4711C16068541192","parent_dag":"d4d7f532238a4976a90631698f6e35db8093b7abc6ef67a391c04aa60c62418d","dag_node_hash":"23d85db2ff22ca50ffbfb0f8e471d70e3b128924400b7057c1891809e93cd6b8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c2\\43b7a604a1e97924b99ccd937bad984245dcc6","sha256":"0DC79A6FFBAC0E73BBC424700CC58366B3E0B78BA42C39FA42D2158E1BABD965","parent_dag":"23d85db2ff22ca50ffbfb0f8e471d70e3b128924400b7057c1891809e93cd6b8","dag_node_hash":"17c866916e3b03fdcb92b56659f10afeec8c4a6f7faf25fa55573bd8c5845868","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c4\\e2148f5f2d6525d2995d1a579fafd92d3bec63","sha256":"1B8C38C34C0A0B6514E46C2D3931F011FE037C71BE9D2F4A47AA9885EBA57E49","parent_dag":"17c866916e3b03fdcb92b56659f10afeec8c4a6f7faf25fa55573bd8c5845868","dag_node_hash":"c7de0e8991bc71c724f8ef96b8b4c1c7616b69c32cd067e106b71752189cec98","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\c5\\6c46658591ca1115e98217909bd158b4c2389a","sha256":"CD6BC6E9BEE7EB470E4B3FDB30CC5BE4EAE4A290B1105D35036F3B2E24A6D3F1","parent_dag":"c7de0e8991bc71c724f8ef96b8b4c1c7616b69c32cd067e106b71752189cec98","dag_node_hash":"b6d2d0141029403c336ea9cce6bd2cebcee5d525958c6bc2ea684cc749007043","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\cb\\66e93c76ecdb6f1af95a1fa2efed23d03f3c57","sha256":"CC01E3A5980D1CBB2A826242031ED44C20D0A0CE9ACBD579E23A0CABCFD53372","parent_dag":"b6d2d0141029403c336ea9cce6bd2cebcee5d525958c6bc2ea684cc749007043","dag_node_hash":"dd82689e045bd616f6186a9f2b0ae6a3b3b275b6484250095f3362875cb4a999","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d0\\08e29e9c806171b8ca431b29bbe1c29c30cbb8","sha256":"A79F30B7DA571085022EBDF286F0643C3394B4332B1FA02453EE7A94539C7F9F","parent_dag":"dd82689e045bd616f6186a9f2b0ae6a3b3b275b6484250095f3362875cb4a999","dag_node_hash":"ad36729bc366c3643444838f89c76f1ec04fadc3c954f5476099fd6b24f93533","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d1\\c296c085909cb7a390ed93a2393de6d1f62171","sha256":"891A36E23D2E14EAA20E1689B1590B695F487E899097691539889C98544DB0C0","parent_dag":"ad36729bc366c3643444838f89c76f1ec04fadc3c954f5476099fd6b24f93533","dag_node_hash":"a35688306e17b9253929bfaafa1cc7ca941525ec23a29b120fedde17d7d39c12","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d3\\3b6156264134478e87ca4d6298d4c5044064c1","sha256":"DA4A0FE21B064310AC39B9499C599CD254FF2F406A429A6FB4E0F108187707B7","parent_dag":"a35688306e17b9253929bfaafa1cc7ca941525ec23a29b120fedde17d7d39c12","dag_node_hash":"d681d9612cdce537ba857a0ebdff43122e02003ac40fec1f76acc84a2aadc692","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d6\\b4a7b80ddeb513e95b804177ed891ca490a9f8","sha256":"B8E64B8BAE11341B0B51972C75138FD234E4BD66CD6D837A46FE85936568489D","parent_dag":"d681d9612cdce537ba857a0ebdff43122e02003ac40fec1f76acc84a2aadc692","dag_node_hash":"6afde7afaf999275644c3928d1258c4150cc46006f83686bcfb25f6f9a526c16","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d7\\30a5afc7ea0ba4ae3fc1a21f65b1433c2fa53b","sha256":"D8445C9FC36543730E9FEEEE0E25D11FF10363721D1041ADC42C560BF3A0BE2D","parent_dag":"6afde7afaf999275644c3928d1258c4150cc46006f83686bcfb25f6f9a526c16","dag_node_hash":"6a051acbd87a2043e663a6511f599f29f2b399198863e5593991d3bec01d0cbc","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d7\\a45ff326c876c812ba436afa1a3536acd9b31d","sha256":"464A0BAB065B79F29BF729E0F943D3B007C7FDA0FA7B7DC0B7C4513F6479C777","parent_dag":"6a051acbd87a2043e663a6511f599f29f2b399198863e5593991d3bec01d0cbc","dag_node_hash":"ec096f5128229c99f25a131f0194a8a472d7880454bbce2ddc062313a5ee5893","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d8\\81582a80503a44d2bb2fa1d3c2d778a3572396","sha256":"7C015A93E6E88D0B50A5BCB8E2EFB544B55858F9C14531BA60593650CB3039C7","parent_dag":"ec096f5128229c99f25a131f0194a8a472d7880454bbce2ddc062313a5ee5893","dag_node_hash":"8da6b72b758c4cda38becf18d72705784af5cabbc7738cb044eae7cc4140bec8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\d9\\f175283014860e4ea03e5e81062ac34784b409","sha256":"59513E9A81D10277D4DFA01FE591DD13D6C837FC778345CB2F19FB5F4516D87F","parent_dag":"8da6b72b758c4cda38becf18d72705784af5cabbc7738cb044eae7cc4140bec8","dag_node_hash":"2f4d2462daa9df9b70c59fc9b3cde6f8e0d2247fc2ed44b419ea58e83ee4f948","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\da\\0e84948165d043a11602c5fb312905bb9b4e65","sha256":"DCB65F50069D00E33EFDE2EB48C235BE0975D23A40AB4E252151C195B2F52E74","parent_dag":"2f4d2462daa9df9b70c59fc9b3cde6f8e0d2247fc2ed44b419ea58e83ee4f948","dag_node_hash":"7353b48a08332a6952e8f986b7ef81deefec07e972eb0ef512bf2ee5d155c325","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\dc\\763641066d72153f7a390826fc89c6d214c7b9","sha256":"F4DC5132F08F47BC6149EDF19C90EC56F48FC911E33F43B47E213FFAF65B48E8","parent_dag":"7353b48a08332a6952e8f986b7ef81deefec07e972eb0ef512bf2ee5d155c325","dag_node_hash":"b0d50ba760d7532326dde7d143c3b92ee1187d8ae8e4e31ee43fb1c1c550aa60","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\dc\\f95bba4ed92f2133d93bef025be2beff226280","sha256":"0DCBB8EFC523E0AB76A6FAF075A64CD51E56DC69295AF6BB195DF8E3D0466F53","parent_dag":"b0d50ba760d7532326dde7d143c3b92ee1187d8ae8e4e31ee43fb1c1c550aa60","dag_node_hash":"5e84cabcec17ec0775edd657c52395773fb8491e690ee72dc9a20147f967e22d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\de\\92ab5183e2dc38f8e9af36e6e63733c918ebee","sha256":"B307D41EA8C5E23A5BC35FD4E7C52AC80D25A78B271FFACEEC507E61FE7E7BFD","parent_dag":"5e84cabcec17ec0775edd657c52395773fb8491e690ee72dc9a20147f967e22d","dag_node_hash":"8174ade120588186bf83dd40340a4b59abd6f416c7b6771fabd20047864e1952","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\e1\\e9ef07d4d0f8790bed991d8745638c0e663009","sha256":"7392FFD288889A1D0AA6EDE1ED177C52567E8AFA4B2D400CE12FEB165DBFFF92","parent_dag":"8174ade120588186bf83dd40340a4b59abd6f416c7b6771fabd20047864e1952","dag_node_hash":"0bfe54ea2839da6b9da2f8e84af08fffafd9f9332d96d32d31bc8d0fb0caf082","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\e5\\7970ecb3b956a147f56c086d5179133609b265","sha256":"ABF3B564A91349CE419C645DB6765D3AA46FB6E8CA230B2D87A4B9D2A2E5264F","parent_dag":"0bfe54ea2839da6b9da2f8e84af08fffafd9f9332d96d32d31bc8d0fb0caf082","dag_node_hash":"1aa987c716bdb5ef6ff35e450a5d97b88b69d386e96f4a2e8ddc5ec1c11ba648","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\e5\\c1e33c3c25ce01f3ad0b1d3be7b38b1b95b1ff","sha256":"49F8CD804A242288D9B6C268318C758B7E3A83665FC56D9799F886A53B2EA61C","parent_dag":"1aa987c716bdb5ef6ff35e450a5d97b88b69d386e96f4a2e8ddc5ec1c11ba648","dag_node_hash":"4e0ba15dbf2c027a3fee9c14834a6c93f3c42a5363f3fb8685a44ec543211e1a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\e8\\870c380d87542ac36f1b4c894b58fe0376080a","sha256":"C0CAF7C3369E6B906A9A83CD74766BF9339F98322FEAB1B5310AF36A496D1BBD","parent_dag":"4e0ba15dbf2c027a3fee9c14834a6c93f3c42a5363f3fb8685a44ec543211e1a","dag_node_hash":"efa48cbeb5fddae00b7c77332556c21d2e89c0896e6924c4a5e0a9d91152ddcd","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\e9\\c350d680eeede9e0b4a7ebf363688de7390c07","sha256":"141EF424CBA6E95491CD4D96270C1E68172D246D8886E8F10D6CD365CE1DC1D4","parent_dag":"efa48cbeb5fddae00b7c77332556c21d2e89c0896e6924c4a5e0a9d91152ddcd","dag_node_hash":"643b3d277382640063b282e48c96a58de82f342422369b64cca9d0b88ec13660","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ea\\16b9e955268597a357e394582a7af8746854f2","sha256":"02FD543FBCF7F5812073FA29820F18D786B0F2D2B65683C6B17DE8E21D8BDF7E","parent_dag":"643b3d277382640063b282e48c96a58de82f342422369b64cca9d0b88ec13660","dag_node_hash":"0a19268d877c27a706de48fce6b7c1f8c250181ee14bcd926fec608f27913823","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ec\\3b08f58d6857fd20a83bd8c73474a83b54dd43","sha256":"2A9A8B5C6308427DA929D87E5EEACBC6BB6B11AEF7F6FC7A21ECF1B1A5DBDB31","parent_dag":"0a19268d877c27a706de48fce6b7c1f8c250181ee14bcd926fec608f27913823","dag_node_hash":"d779cfa2f48f8e708dcbf1a2c9d3fdbfb4d6264daa2cf59fa577aad8aaf8a9e0","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ee\\c4fd55fc4f7ef02ef5e5f342df9df5ba9707b0","sha256":"9F13460C5D18ED2E0ECBFDBC996A6D19DFD06175EC2C0EDD35F2B291CB0DCE95","parent_dag":"d779cfa2f48f8e708dcbf1a2c9d3fdbfb4d6264daa2cf59fa577aad8aaf8a9e0","dag_node_hash":"95716f131b4e7454dd60cf94fbe15fedf9805c7dfcbc7f99130733f45d65ea05","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ee\\dcd183b4414c2e4c32558e89888f77adb1adfe","sha256":"42E6B5B0EE2EB0C9AC7ABDCEF43085569ED8458429B01E009BE9E6821238A4B0","parent_dag":"95716f131b4e7454dd60cf94fbe15fedf9805c7dfcbc7f99130733f45d65ea05","dag_node_hash":"21a8cd3b43c680a3ab7061219f17a792391086a37219247b96774f019d6c28e5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ef\\14acbced5f4fb7473acc1aab558fbc89a8833c","sha256":"01127E654C372A797EA55BE57FD9D74D5085AC498F118E80C16775D117D0FA37","parent_dag":"21a8cd3b43c680a3ab7061219f17a792391086a37219247b96774f019d6c28e5","dag_node_hash":"7a10068c2aa305243567b8e7564e10b02f5c0eac1b26882057ad6021da1b93c1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f1\\5959cf7dd443a5a0b03c173efe26212309539d","sha256":"97E146387643820D8091564C4197BB09E6F33767D79AEC76146613B28BEACE7C","parent_dag":"7a10068c2aa305243567b8e7564e10b02f5c0eac1b26882057ad6021da1b93c1","dag_node_hash":"91f321e447d07bb4c3d6b7526486d1ab88aaad484cec651d4a1b9cb739da71bc","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f4\\dc95e087782e39fb037d417baaba97f4e483ec","sha256":"9D085228F4F582B8565C5F53860FBE0D4A2DD9B7E759BCEC020ECD9DF300008D","parent_dag":"91f321e447d07bb4c3d6b7526486d1ab88aaad484cec651d4a1b9cb739da71bc","dag_node_hash":"8b3828695cf96825aaf8ae3528f6bcfb607e425a3daab4d5bdad00b2a536bb71","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f4\\f254dac3ed384042e13259ba100cf22dae94e1","sha256":"AE94624A0FBA86A040A849B253D075F8F513EFC2086E61C6CE9FC733E099E947","parent_dag":"8b3828695cf96825aaf8ae3528f6bcfb607e425a3daab4d5bdad00b2a536bb71","dag_node_hash":"736220c3c1de6b0aeba3273ba31b3fd79215f1d3eb214f4a859eb52eeec04e2b","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:58Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f4\\ffcfbfd425ebbcd59cf7fd07e277c7497d5f6a","sha256":"2B3827D30D8C263352777DCB784192041D47C663E8FE7CA9CC8CD1541F0FFED4","parent_dag":"736220c3c1de6b0aeba3273ba31b3fd79215f1d3eb214f4a859eb52eeec04e2b","dag_node_hash":"fdb887a9e44af8b844b18c9900b49ddeb8ce259e69bbf4ba7ca7c3b9fd82fd78","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f6\\08b98b3bb215aa9849589a2ad4356320218d79","sha256":"DAF89C7582680818CACA4DEFC0F5EA9D799A401E5B93693737745BEC1AE84909","parent_dag":"fdb887a9e44af8b844b18c9900b49ddeb8ce259e69bbf4ba7ca7c3b9fd82fd78","dag_node_hash":"8a38a37e1fbecb0968bde8e57f79876dbda11b5e357ba022e1f9db537d52390b","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f8\\bddbb11fcc3c47dca8d4f78937d37162a02b69","sha256":"381B8EC17BD13619E7DF062977893DD8776A338B398B8DE33E9539EFB4FC61FB","parent_dag":"8a38a37e1fbecb0968bde8e57f79876dbda11b5e357ba022e1f9db537d52390b","dag_node_hash":"ba74c47a09c06bf836eb410dc1597bde19fcdc72aea9f89d246c481023c9ce2d","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\f9\\3b3ae623bf8d68e862d4c1049a6f368e52432b","sha256":"88128CA0B0B1820C687B5883E338467D140DA3B2CC185E21E8BDAEE3D0475E6E","parent_dag":"ba74c47a09c06bf836eb410dc1597bde19fcdc72aea9f89d246c481023c9ce2d","dag_node_hash":"56feee5900eead0ddb7451ec953327ab2d4ddff3f40be97747d2e888f019a85c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\fb\\09b06172aeadbe2d62c53c2dbf2b83abb7969b","sha256":"DD97DEF4C007448E251EA0B3E72D49A9A13346F274D21891B9EF15C9658ABB5C","parent_dag":"56feee5900eead0ddb7451ec953327ab2d4ddff3f40be97747d2e888f019a85c","dag_node_hash":"e32ace90257e3a57d392968508f04ae4f6798a0bf2af3f77ea3bfcfbc56e0cac","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\fd\\c6fb55d01e232c6b13e1ecf8f2ca1e51d8062d","sha256":"B216B488711C86749A8F1E9B38B9479B5B6294E22585739AAE62F920626AA8F6","parent_dag":"e32ace90257e3a57d392968508f04ae4f6798a0bf2af3f77ea3bfcfbc56e0cac","dag_node_hash":"46d0b9a7b4418d1a4f198e744340869c3a4109ab1c9dbd8d5a5038fa0a91254f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ff\\2bd0f40d5d867563920efb64db2415871e494c","sha256":"FE914F3F45C19200C68DBAEF3AEEED4A56139ED2EB437FB4BB44854D6B51AEAE","parent_dag":"46d0b9a7b4418d1a4f198e744340869c3a4109ab1c9dbd8d5a5038fa0a91254f","dag_node_hash":"b058da1c820f12dba3beddbda7e87e0e084bc1548af8c71c9019af30f4ed016c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\objects\\ff\\cb730c494fb07986c0ac4eaf88438cf83a8f27","sha256":"738E0E1A0D1536C31AE426C4FFC856DF669EC40E6C92F445BF406B7C290A1EAD","parent_dag":"b058da1c820f12dba3beddbda7e87e0e084bc1548af8c71c9019af30f4ed016c","dag_node_hash":"46713b600767b187c92c7f17ea66d86d530c436d9126aae248cc0bd57649f67a","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.git\\refs\\heads\\main","sha256":"7D2AEC537100023AB3DFFBCC6CFC775C3C8E304C0B55DF9C503989DF3380E72E","parent_dag":"46713b600767b187c92c7f17ea66d86d530c436d9126aae248cc0bd57649f67a","dag_node_hash":"b6badedb28f491e63616a0643a824564535cbf067e949ec8239a2672fd5951c4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\.github\\workflows\\lattice-ci.yml","sha256":"92E89AE999B67D04ABF96E29892666361E5AB9BC48066381024A2E495F8A0D78","parent_dag":"b6badedb28f491e63616a0643a824564535cbf067e949ec8239a2672fd5951c4","dag_node_hash":"587d38f064b4a6cf2063086556d244e7ef99f21e8fd7999a2bdce0b7d68d2fdc","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_01_Bridge_State.json","sha256":"74AEADFBF2C9D34F3683AD2BC52B78EC7155EC0338BF9DE910BAD4DDDAEC6253","parent_dag":"587d38f064b4a6cf2063086556d244e7ef99f21e8fd7999a2bdce0b7d68d2fdc","dag_node_hash":"6d6605eab657ea09d97549b31c15296f906081028186a46ce9b810879bc4fd9e","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_02_Merkle_Root.json","sha256":"9531D89F3497648A67CF731A5ACE2958B11AAE9BDBF1344E9CC75D992225BE2C","parent_dag":"6d6605eab657ea09d97549b31c15296f906081028186a46ce9b810879bc4fd9e","dag_node_hash":"f46ff0666c352f656b8cca65b51fef78133b1ba03bae0062f15c7ba8534a42b5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_03_NPP_Alignment.json","sha256":"A3A731455C8B02B7E953E11D0BD81FF31F5E28C917EE16DB8246ACDBD051AA42","parent_dag":"f46ff0666c352f656b8cca65b51fef78133b1ba03bae0062f15c7ba8534a42b5","dag_node_hash":"5f04bc804f421805b48814d01125771928cb06bf2cc7e568565f4966ff44c383","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_04_Backend_Web3_Alignment.json","sha256":"A5BAE770D0661372988E4ED33B132108606C67323933766D28EC0AB5DC1BA76A","parent_dag":"5f04bc804f421805b48814d01125771928cb06bf2cc7e568565f4966ff44c383","dag_node_hash":"77ac46ea04d25f348a4e847bdc66551cc5e6db148f6f128cfd592569f8104cc6","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_05_External_Witness.json","sha256":"FAE269C7EDC271E934C99C30D8DBEDFB4BA9332B612E34D149BB648E0FB727D4","parent_dag":"77ac46ea04d25f348a4e847bdc66551cc5e6db148f6f128cfd592569f8104cc6","dag_node_hash":"4b42e692b3f4cb803302087c34ed2c08b52fb9beafa109855de901da90a334dd","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_06_Crown_Legal_Charter.json","sha256":"C6F0EF03D3BB5441C53B41F835844DA9B56979DF2FC370CCE5B0A340691A9532","parent_dag":"4b42e692b3f4cb803302087c34ed2c08b52fb9beafa109855de901da90a334dd","dag_node_hash":"77498190faf43637a8498ab26482a3a5e3d03f67c455c60ea3cf612d505fd701","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_07_Commonwealth_Ping_Witness.json","sha256":"071B579B9EE2E15F0D9EF5ABB36FAFD57D0017B3D1877C587FA64CBE6A7B3454","parent_dag":"77498190faf43637a8498ab26482a3a5e3d03f67c455c60ea3cf612d505fd701","dag_node_hash":"d60aac81a645f1970751272574ef5b2b52a0e9f102f8b9a625a5bb5de4c48f01","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_08_Check_Pool_Audit.json","sha256":"18FB99229B05B561061CD9A809236C1AFEF112D44CF1085054E3291B3B4A392C","parent_dag":"d60aac81a645f1970751272574ef5b2b52a0e9f102f8b9a625a5bb5de4c48f01","dag_node_hash":"1452cba717ff562a1d17286423399d0d2279f5c97c216a6f8725b81540fcc220","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_09_1Qunit_Liquidation_Flux.json","sha256":"A332D4787D34F914F8A986AB8146C6B8FBA68B9697C79EAB344FF169A6A708E2","parent_dag":"1452cba717ff562a1d17286423399d0d2279f5c97c216a6f8725b81540fcc220","dag_node_hash":"41126089909c55a34e870cd981dc2becd1677efca4bea4afcb54c5433c5590b9","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Block_10_MultiDomain_Attestation.json","sha256":"4D3AB1F3D27EF003D0F7C9693BF2A1C4A232CCDED25E2B688B6BC29B8EB79C82","parent_dag":"41126089909c55a34e870cd981dc2becd1677efca4bea4afcb54c5433c5590b9","dag_node_hash":"ba902e489fa4a25135034dc68b7b536f69c20d82516fc07af910af22990245ce","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\eshay_xyo_event_ledger.json","sha256":"2E7B0D20491AECF8966D39806C6DCF330675CC81361B1B28F856E0D1DFFA157D","parent_dag":"ba902e489fa4a25135034dc68b7b536f69c20d82516fc07af910af22990245ce","dag_node_hash":"d57e167dfb7b33232790bba8518081c934250146cc36e0ea9e3334bcaf382b29","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\Blockchain\\Genesis_Block.json","sha256":"976CA609D102245A978F489AF9B1AADFCF6F036D60B0EA4F0D06D883295F30F7","parent_dag":"d57e167dfb7b33232790bba8518081c934250146cc36e0ea9e3334bcaf382b29","dag_node_hash":"fc767f72a9285007b410b73ee425d405ce79f3d53b97382d9f20b513acee6a05","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\manifest.json","sha256":"D0C07DD80510E2C4A73DB6E615CA429961F1B2A9647DF286492936A8EE692A23","parent_dag":"fc767f72a9285007b410b73ee425d405ce79f3d53b97382d9f20b513acee6a05","dag_node_hash":"69ba8b040eeb1748e6a4f97a6775b3c79e12a8cdf4af68c094c37b7d2812d867","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\haltron_core.py","sha256":"A626B6CF595498F2ACEB4B2B372A9727F7A141ADE54972CC6832BAAFA548E9B5","parent_dag":"69ba8b040eeb1748e6a4f97a6775b3c79e12a8cdf4af68c094c37b7d2812d867","dag_node_hash":"ec455b54a6fdb121e6360e913333b87aba1d687202820a5db9074b1ba09f6ee0","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\platonic_algebra.py","sha256":"0DA5F871AC5E55F173FAD69F6994173B428400DED507B832257A40F27B5962B9","parent_dag":"ec455b54a6fdb121e6360e913333b87aba1d687202820a5db9074b1ba09f6ee0","dag_node_hash":"6b96e85ff61e3cc6a48ce58f741477a9f2b55aef93643f7cabd1ec7d1e08c6f7","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\platonic_core.py","sha256":"711447784C3D7C547F3B71F726A0A54EE724FD8F472BF60C837AF1633039566D","parent_dag":"6b96e85ff61e3cc6a48ce58f741477a9f2b55aef93643f7cabd1ec7d1e08c6f7","dag_node_hash":"dbf5007110f205eb1e7ffc4a35083a806a75e130c74ff5c892f3003f10d0fe8b","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\extensions\\sovereign_perimeter\\engine_core\\zha_chinese.py","sha256":"C647F38EA59243155F651582E950A7AC6AE1FA68F524A81A015514DC73E801C3","parent_dag":"dbf5007110f205eb1e7ffc4a35083a806a75e130c74ff5c892f3003f10d0fe8b","dag_node_hash":"c226406744cb185396322b7942717bc50be015d8d32e1839b6e677e6902653f1","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\mesh_outbox\\manifest_2026-11-10.json","sha256":"C31ED77CC87C2FBEF646E1166A8BB853325C6CBEBDDF9C62C8C489EB3168F37A","parent_dag":"c226406744cb185396322b7942717bc50be015d8d32e1839b6e677e6902653f1","dag_node_hash":"fc9f16b25e8afc74be8942841784e2de7cb127a81ec1e3f3797c24426e600019","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\outbox\\NCI_Pressure_Dispatch_20261111_205404.eml","sha256":"DA460C2580B7B421D312D8B00362969D8C25C25B1BAFF537AFF2C1AA08804CA8","parent_dag":"fc9f16b25e8afc74be8942841784e2de7cb127a81ec1e3f3797c24426e600019","dag_node_hash":"35c27ae60d9e5b10e62744841a84edeb5aed538681a79e651684cf1c5e98b7f5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Entangled_Sync_Audit_20261110.log","sha256":"01984788166E96FFA1523E2E3F46AF80F7498DF4C1BD49CC9ACD39559CBA3B09","parent_dag":"35c27ae60d9e5b10e62744841a84edeb5aed538681a79e651684cf1c5e98b7f5","dag_node_hash":"3b7cfa674fb76f352b0e5841aeaf461b0db0d7d4a496af133f24e292eb322e33","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Execution_Audit_20261110.log","sha256":"4ADAFEF0723511D1E3A34DCAA22F903BB303BCF4C188880A448D15FB79FBCB28","parent_dag":"3b7cfa674fb76f352b0e5841aeaf461b0db0d7d4a496af133f24e292eb322e33","dag_node_hash":"edece3eeb9bace168e6d5cc4142c8170dc9cba811d6bee83a1af852773d2222c","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\ledger_audit.jsonl","sha256":"362808ECD6B6E6A7798F488572F72F1E272A7F1E9FB7869EF940A641DB0975E2","parent_dag":"edece3eeb9bace168e6d5cc4142c8170dc9cba811d6bee83a1af852773d2222c","dag_node_hash":"d6badc472b3c01fb27f88b77c0e4acfb6dc4f44e988b8b81e79d6f28231590a7","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:30:59Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\NPP_Infrastructure_Seal_20261110.log","sha256":"77953B78EB658A6BDE9C534017480DA03F3A5814A91417394624C192826873DF","parent_dag":"d6badc472b3c01fb27f88b77c0e4acfb6dc4f44e988b8b81e79d6f28231590a7","dag_node_hash":"8cfd80e82534c3a044b5b669ef59252b9c97969976361f8d948979b0d313788f","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\pty_tld_telemetry.jsonl","sha256":"B29632044F5D129C8CFEE661F58C8F4F001CDCF32EDEF55DE023E53736D2C073","parent_dag":"8cfd80e82534c3a044b5b669ef59252b9c97969976361f8d948979b0d313788f","dag_node_hash":"5c789610cc8519aa46cf17ea5d2d1a621f401a2602c51cc3eb4b2a748bece1ea","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\SovereignLedgerLogs\\Treasury_Audit_20261110.log","sha256":"B501202A3E123EDE644115EC62F2A2AFD4CD83F05FC98564C619D0A25C3C2EDF","parent_dag":"5c789610cc8519aa46cf17ea5d2d1a621f401a2602c51cc3eb4b2a748bece1ea","dag_node_hash":"7163dda6866ba5c2a736bb42ee756b426541511139eafc44574afe9ad4d4aee8","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\StatutoryCertificates\\ATO_HMRC_CrossBorder_Compliance_Report.json","sha256":"3064B552EE10ECCE14838849FA99C6E6CA9D0A60E4E7D3575A713212345B936B","parent_dag":"7163dda6866ba5c2a736bb42ee756b426541511139eafc44574afe9ad4d4aee8","dag_node_hash":"675436de4cea270a7f56510c2e2146d90dcb3ff6826de933f4f0950362e7a6a5","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\StatutoryCertificates\\Statutory_Compliance_Certificate.html","sha256":"B2CD9B86FB46C4B20FC2827103778C6E2A56318720E258D74EED12F908A5191B","parent_dag":"675436de4cea270a7f56510c2e2146d90dcb3ff6826de933f4f0950362e7a6a5","dag_node_hash":"8963ee695c64b1b5778acf3fa993ffab10e46f3931e8154d14454a5b2a304624","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\ehf_realtime_biometric_state.json","sha256":"18C59383A58C8BFD4C9BC8A67A2E155CEA4CD037C7DE43D92234B6EEC22C2D7D","parent_dag":"8963ee695c64b1b5778acf3fa993ffab10e46f3931e8154d14454a5b2a304624","dag_node_hash":"20c9ba72606560f90fe1ac31abec4a7575fb2104de318e09342d49eb3ad7c727","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\ehf_v1.0.0_production_deployment.json","sha256":"93CED3D9A92F694B4FC7881E88E5A57A3D9F1DF1F3B788794D6A68964F7824C1","parent_dag":"20c9ba72606560f90fe1ac31abec4a7575fb2104de318e09342d49eb3ad7c727","dag_node_hash":"288e2fc756622647d0c0d83f2ae312abb6fe7cd0b097dc70f6f8fd698929d440","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\eshay_integrated_state_bridge.json","sha256":"7837F797FFD8DC51F809E0A658D71D3FD136B529E83513CBA541636B1A559D9C","parent_dag":"288e2fc756622647d0c0d83f2ae312abb6fe7cd0b097dc70f6f8fd698929d440","dag_node_hash":"97e0ec352a1eb210f76d7811d571b7c818ace4dbda481ac902822ad3d76bf887","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\esp32_hardware_state.json","sha256":"1DDE3AFC9630B8C79B23BB35EDBFA52B4B0CD152BCDC0DDCF4F9730EA3BE77D7","parent_dag":"97e0ec352a1eb210f76d7811d571b7c818ace4dbda481ac902822ad3d76bf887","dag_node_hash":"322e1ee079a2049013ae9866dca86a08e034fd6087ccb6ab37c969dbffc18d76","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\unified_zha_smart_home_integration.json","sha256":"292FD9CBF598A41F6E79B90708826400EA9CC1891040792DA1F2D1202D42137B","parent_dag":"322e1ee079a2049013ae9866dca86a08e034fd6087ccb6ab37c969dbffc18d76","dag_node_hash":"1d7ca50256bf94bd8101ea9e8b1ec12449695650ed493ca9bcbf30325143e4c4","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\zha_chinese_smart_home_integration.json","sha256":"23B4D176E61E4970A1C112A5965BE8ABA429B410EBDE49A0C492BB2B4C7D9CE6","parent_dag":"1d7ca50256bf94bd8101ea9e8b1ec12449695650ed493ca9bcbf30325143e4c4","dag_node_hash":"d91827092670c53af4467fc6dd364dd1b75596c873f4a9db31e7dc2a78176379","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\telemetry\\zha_tron_orchestrator_integration.json","sha256":"65CC1BC4022D0B2E6317C63443C9EE0D8CF5B87557429276D39C305E57584222","parent_dag":"d91827092670c53af4467fc6dd364dd1b75596c873f4a9db31e7dc2a78176379","dag_node_hash":"80ae2e2769a59b8714e9ae2bec4698afc30fdd6c7b75322e41cd7ea3f0e84430","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"timestamp":"2026-11-12T11:31:00Z","file_path":"C:\\robdoe-Inc-Charity\\__pycache__\\consensus.cpython-314.pyc","sha256":"CD585DB12CD1BBCB5AE8EEB6B4DE11F69AD2BDBF9238D28D28AAA7EE2BC78F9C","parent_dag":"80ae2e2769a59b8714e9ae2bec4698afc30fdd6c7b75322e41cd7ea3f0e84430","dag_node_hash":"1261c75ad55b5bbaf50611f5c276562039031644c0ee1ae9aa0af4143634bdbf","operator":"Rob Doe","status":"DIRECT_LATCH_LOCKED"}
+{"epoch":"2026-11-12T23:40:41+11:00","action":"PURPLE_LATTICE_SEAL","merkle_root":"D94C88E5A997A13AEE82DEC06AD37C55D33F4FB2FB43B0FCE7F4EDFFF8A28667","state":"IMMUTABLE"}
+{"timestamp":"20261113_063605","qunit":1000000000,"arc_matrix":1296000,"seal":"577d5f0da093604cc126bc58866da3128413e9fd22f024bab4eec46f9f406a87"}
+{"timestamp":"20261113_063724","qunit":1000000000,"arc_matrix":1296000,"prev_seal":"577d5f0da093604cc126bc58866da3128413e9fd22f024bab4eec46f9f406a87","seal":"b0c96532498d054cce801999b2a833116afd82edad1d14313b50ac6004f5dd59"}
+{"timestamp":"20261113_074201","arc_matrix":1296000,"asset_unit":"1QUNIT","master_seal":"0x9bc01f84e7ff542c913f93072f23580442bc9e36faceb505aaa9d032a37245b3","file_count":88}
+{"timestamp":"20261113_074512","arc_matrix":1296000,"asset_unit":"1QUNIT","master_seal":"0xb189f8f75209ab231d874f804289857f4e12d529898b1e160952c883f0fee21b","file_count":88}
+{"timestamp":"20261113_075050","domain":"robdoe-inc-charity.com.au","action":"CHARITY_PORTAL_AND_COMPLIANCE_INITIALIZED","master_seal":"0x0b8a3dc9f554c6b133d3c91d9a7caa1879d0538f9dfd793149fdd0d4b954cd96"}
+{"timestamp":"20261113_075147","invariant_base_key":932808725,"action":"NPP_INFRASTRUCTURE_HYPER_SEAL_VERIFIED","master_seal":"0xe218b5108772867c7dc99bbab80aab2f513fd4e076e125508b378f6c00d3e808"}
+{"timestamp":"20261113_075356","invariant_base_key":932808725,"action":"NPP_INFRASTRUCTURE_HYPER_SEAL_VERIFIED","master_seal":"0x541a9cfe06a0bf1f9983f66c03c5d6bee43e3f7357c0ca85dcbdde430359fe8c"}
+{"timestamp":"20261113_075535","invariant_base_key":932808725,"action":"NPP_INFRASTRUCTURE_HYPER_SEAL_VERIFIED","master_seal":"0x1d2ee8d44f06840bf3eca513779c39084c7cd9d0a2e70ef2bae3f5b9d8d45391"}

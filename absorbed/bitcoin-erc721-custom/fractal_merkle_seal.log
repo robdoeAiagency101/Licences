@@ -1,0 +1,16 @@
+﻿=== NGĀPUHI TĀNE SPIRAL FRACTAL MERKLE LEDGER ===
+Target Directory: C:\bitcoin-core
+Total Iterations: 11
+Final Root Hash Seal: 708fb256a05a23d2b4b368bdbf60df590369267c2aacf41a0b99c44ef106943e
+--------------------------------------------------
+Iteration 1 -> Z: 66718525.7513641 | Hash: 147bee4deb47bf064739b46ca1a8e416c359866952185bae61ab6747046841b0
+Iteration 2 -> Z: 4.45136174515395E+15 | Hash: c4473cbe1c15dbeebe94550b9482bc903400ce7a49024ba06113c48255d7aa11
+Iteration 3 -> Z: 1.98146213862201E+31 | Hash: f7efafc3a2edff17973fe2ff2b7919ba81281c1ad2487f412e1236a323ca8181
+Iteration 4 -> Z: 3.92619220679249E+62 | Hash: b8c340ea9b035ef7302b8ff8095e278ffa12388ff08eaaf56dd1dfa7a7a0f49b
+Iteration 5 -> Z: 1.54149852446781E+125 | Hash: a9eff234e4fa5eacbba6ccc6460abebf278589586fdebc76658d08d4d7027717
+Iteration 6 -> Z: 2.37621770093644E+250 | Hash: 86a4674495e28b5d6a77eb46adb187ea86fe2df18b09ac7165041c6d0b4f8031
+Iteration 7 -> Z: Infinity | Hash: 9baca5a690156746141b177b296daf6fe45ba364b83138d1e4d9262c51bc3ad1
+Iteration 8 -> Z: Infinity | Hash: 10c06f94e75805d7f36a16982a0ca528c1bbd88a3a616ee79b915e905c6ee848
+Iteration 9 -> Z: Infinity | Hash: 734f977cd23e0e8b73f09ce3d72db599441732f138678a958c153afd93ada144
+Iteration 10 -> Z: Infinity | Hash: 765289e858efc29eccb207b1d4e6efd9c8bc5cbfc9c9019018595ede72e1baf6
+Iteration 11 -> Z: Infinity | Hash: 6aadf3704d9f283d24f61b6b576a42e8f65bb5832226bd9ab71cabcb8f6bb63b

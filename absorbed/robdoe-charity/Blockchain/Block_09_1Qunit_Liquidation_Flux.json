@@ -1,0 +1,14 @@
+﻿{
+    "Index":  9,
+    "Timestamp":  "2026-11-07 15:11:05 +11:00",
+    "PrimaryDomain":  "robdoe.org.au",
+    "BackendEngine":  "aiagency101.xyo",
+    "PreviousHash":  "45e995a67e75d61c43189a84edc597aced6b2743a251a69c0580bbfac1db304f",
+    "LiquidationUnit":  "1Qunit",
+    "OperationState":  "QUEUED_FOR_FLUX",
+    "GatewayRoute":  "instant.gsb.apra.gov.au.robdoe.inc",
+    "InvariantBaseKey":  932808725,
+    "Drift":  "0%",
+    "FluxStatus":  "LIQUIDATION_LOCKED_PENDING_FLUX",
+    "BlockHash":  "1a7e370c40c2cad5e6db964b792d8bd7816e12500b9c44eb60ddbaa7bdb74bdc"
+}

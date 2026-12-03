@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-10T08:50:19Z",
+    "entity":  "robdoe.Inc.Charity",
+    "system":  "ZHA (Unified Zigbee + Chinese IoT Integration Platform)",
+    "protocols":  [
+                      "Zigbee",
+                      "WiFi 2.4GHz",
+                      "NB-IoT",
+                      "LoRaWAN",
+                      "Cloud APIs"
+                  ],
+    "total_devices":  2000,
+    "supported_models":  "2,000+ device models across global and Chinese ecosystems",
+    "compliance_status":  "PHASE-LOCKED_ACTIVE"
+}

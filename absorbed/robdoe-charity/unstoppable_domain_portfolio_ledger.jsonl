@@ -1,0 +1,203 @@
+﻿{
+    "timestamp":  "2026-11-15T10:35:31.998Z",
+    "operator":  "Robdoe Pty Tld",
+    "primary_apex":  "RobDoe.com",
+    "total_assets":  12,
+    "root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "portfolio_registry":  [
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "aiagency101.xyo",
+                                   "Expiry":  "2026-05-25"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "bundlco.bio",
+                                   "Expiry":  "2027-06-02"
+                               },
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "fleecedoe.brave",
+                                   "Expiry":  "2026-07-15"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "fleecedoe.pw",
+                                   "Expiry":  "2027-07-14"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "orchardappletree.com",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Manual",
+                                   "Domain":  "orchardappletree.info",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Manual",
+                                   "Domain":  "orchardappletree.link",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "robdoe.brave",
+                                   "Expiry":  "2026-07-15"
+                               },
+                               {
+                                   "Status":  "Apex Oracle // Valued at  // Hosted",
+                                   "Domain":  "RobDoe.com",
+                                   "Expiry":  "2027-02-23"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "robdoe.pw",
+                                   "Expiry":  "2027-07-14"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "robertdoe.pw",
+                                   "Expiry":  "2027-02-24"
+                               },
+                               {
+                                   "Status":  "On-Chain Registry",
+                                   "Domain":  "robertdoe.zil",
+                                   "Expiry":  "Unbounded"
+                               }
+                           ],
+    "sync_status":  "Indexed, Bound \u0026 Sealed"
+}
+{
+    "timestamp":  "2026-11-15T10:35:46.028Z",
+    "operator":  "Robdoe Pty Tld",
+    "primary_apex":  "RobDoe.com",
+    "total_assets":  12,
+    "root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "portfolio_registry":  [
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "aiagency101.xyo",
+                                   "Expiry":  "2026-05-25"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "bundlco.bio",
+                                   "Expiry":  "2027-06-02"
+                               },
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "fleecedoe.brave",
+                                   "Expiry":  "2026-07-15"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "fleecedoe.pw",
+                                   "Expiry":  "2027-07-14"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "orchardappletree.com",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Manual",
+                                   "Domain":  "orchardappletree.info",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Manual",
+                                   "Domain":  "orchardappletree.link",
+                                   "Expiry":  "2027-06-01"
+                               },
+                               {
+                                   "Status":  "Active",
+                                   "Domain":  "robdoe.brave",
+                                   "Expiry":  "2026-07-15"
+                               },
+                               {
+                                   "Status":  "Apex Oracle // Valued at  // Hosted",
+                                   "Domain":  "RobDoe.com",
+                                   "Expiry":  "2027-02-23"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "robdoe.pw",
+                                   "Expiry":  "2027-07-14"
+                               },
+                               {
+                                   "Status":  "Auto-Renewal ON",
+                                   "Domain":  "robertdoe.pw",
+                                   "Expiry":  "2027-02-24"
+                               },
+                               {
+                                   "Status":  "On-Chain Registry",
+                                   "Domain":  "robertdoe.zil",
+                                   "Expiry":  "Unbounded"
+                               }
+                           ],
+    "sync_status":  "Indexed, Bound \u0026 Sealed"
+}
+{
+    "timestamp":  "2026-11-15T10:38:03.241Z",
+    "operator":  "Robdoe Pty Tld",
+    "extension_batch":  [
+                            {
+                                "Status":  "Auto-Renewal ON",
+                                "Domain":  "romanticio.com",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Manual",
+                                "Domain":  "romanticio.info",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Manual",
+                                "Domain":  "romanticio.link",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Active",
+                                "Domain":  "soakdoe.her",
+                                "Expiry":  "2026-07-15"
+                            },
+                            {
+                                "Status":  "Auto-Renewal ON",
+                                "Domain":  "soakdoe.pw",
+                                "Expiry":  "2027-07-14"
+                            },
+                            {
+                                "Status":  "Active",
+                                "Domain":  "surchargedoe.her",
+                                "Expiry":  "2026-07-15"
+                            },
+                            {
+                                "Status":  "Auto-Renewal ON",
+                                "Domain":  "surchargedoe.pw",
+                                "Expiry":  "2027-07-14"
+                            },
+                            {
+                                "Status":  "Auto-Renewal ON",
+                                "Domain":  "theonlyio.com",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Manual",
+                                "Domain":  "theonlyio.info",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Manual",
+                                "Domain":  "theonlyio.link",
+                                "Expiry":  "2027-06-01"
+                            },
+                            {
+                                "Status":  "Auto-Renewal ON",
+                                "Domain":  "web3io.pw",
+                                "Expiry":  "2027-06-01"
+                            }
+                        ],
+    "root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "registry_status":  "Fully Indexed, Bound \u0026 Sealed"
+}

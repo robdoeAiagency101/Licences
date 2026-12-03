@@ -1,0 +1,30 @@
+﻿{
+    "timestamp":  "2026-11-15T11:24:33.709Z",
+    "operator":  "Robdoe Pty Tld",
+    "oracle_anchor":  "RobDoe.com",
+    "bridge_ip":  "34.68.218.70",
+    "master_root_hash":  "e14f9a8d2c7b5e3f1a9d4c8b2e6f7a3d",
+    "network_identity":  "RobDoeNet",
+    "ecosystem_scope":  "Unified Multi-Token Standard Architecture",
+    "standards":  [
+                      {
+                          "Standard":  "ERC-20",
+                          "Role":  "Sovereign Utility \u0026 Mesh Fuel",
+                          "AssetClass":  "Fungible Telemetry Units",
+                          "HashAnchor":  "e14f...a3d-ERC20"
+                      },
+                      {
+                          "Standard":  "ERC-721",
+                          "Role":  "Domain Deeds \u0026 Unique Sovereign Assets",
+                          "AssetClass":  "Non-Fungible Identity Deeds (robdoe.com / roberdoe.pw)",
+                          "HashAnchor":  "e14f...a3d-ERC721"
+                      },
+                      {
+                          "Standard":  "ERC-1155",
+                          "Role":  "Multi-Token Hardware \u0026 Telemetry Packs",
+                          "AssetClass":  "Semi-Fungible Sub-GHz Keys \u0026 Mesh Nodes",
+                          "HashAnchor":  "e14f...a3d-ERC1155"
+                      }
+                  ],
+    "status":  "Fully Integrated \u0026 Mint-Ready"
+}

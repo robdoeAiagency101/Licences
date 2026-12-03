@@ -1,0 +1,40 @@
+{
+    "Event":  "NPP_INFRASTRUCTURE_SEAL_VERIFICATION",
+    "PoolsAuthorized":  [
+                            {
+                                "Context":  "Anchor / Secured Ledger",
+                                "Volume":  "79.08 BTC",
+                                "Asset":  "BTC Pool"
+                            },
+                            {
+                                "Context":  "Active Yield",
+                                "Volume":  "10,600.0 HYPE",
+                                "Asset":  "HYPE Pool"
+                            },
+                            {
+                                "Context":  "Liquid Reserve",
+                                "Volume":  "500.0 BNB",
+                                "Asset":  "BNB Pool"
+                            },
+                            {
+                                "Context":  "Verified Check",
+                                "Volume":  "753.0 CHECK",
+                                "Asset":  "Attestation Check"
+                            },
+                            {
+                                "Context":  "Pool Sync (Solana/Base)",
+                                "Volume":  "10,000.0 GECKO",
+                                "Asset":  "Gecko Solana Map"
+                            },
+                            {
+                                "Context":  "MoveVM Staked / BTC Restaking",
+                                "Volume":  "500.0 ECHO",
+                                "Asset":  "Echo MoveVM Pool"
+                            }
+                        ],
+    "Compliance":  "ATO \u0026 HMRC Property Pooling / APRA Gateway Locked",
+    "Timestamp":  "2026-11-10T17:00:43.1850013+11:00",
+    "Entity":  "Robdoe Pty Tld",
+    "HyperSealHash":  "0x7270e691ee7623d49aa60eabf4c6ab8d7331801bf",
+    "InvariantKey":  932808725
+}

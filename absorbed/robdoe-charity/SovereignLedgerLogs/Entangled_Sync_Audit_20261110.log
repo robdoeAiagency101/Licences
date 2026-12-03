@@ -1,0 +1,31 @@
+{
+    "Event":  "ENTANGLED_KURAMOTO_PHASE_SYNC",
+    "Timestamp":  "2026-11-10T16:53:58.2814778+11:00",
+    "Entity":  "Robdoe Pty Tld",
+    "KuramotoOrderR":  0.0123,
+    "Workspaces":  [
+                       {
+                           "Root":  "C:\\robdoe-Inc-Charity",
+                           "Status":  "CONNECTED",
+                           "FileCount":  40,
+                           "TotalBytes":  562564,
+                           "StateHash":  "842D06E170D0"
+                       },
+                       {
+                           "Root":  "C:\\openclaws-RobDoing",
+                           "Status":  "CONNECTED",
+                           "FileCount":  7,
+                           "TotalBytes":  9459,
+                           "StateHash":  "B7A45ED3F296"
+                       },
+                       {
+                           "Root":  "C:\\RobdoeDeepSeekN-V3",
+                           "Status":  "CONNECTED",
+                           "FileCount":  31,
+                           "TotalBytes":  437949,
+                           "StateHash":  "0173C8D3D73D"
+                       }
+                   ],
+    "EntropyState":  "LOCKED_ZERO_DRIFT",
+    "CycleYearIndex":  26
+}

@@ -1,0 +1,48 @@
+﻿{
+    "Timestamp":  "2026-11-13 07:29:28",
+    "Event":  "MASTER_SOVEREIGN_SUITE_SEALED",
+    "TargetHost":  "127.0.0.1",
+    "OpenPorts":  [
+
+                  ],
+    "OsintTarget":  "robdoe",
+    "OsintHits":  [
+                      {
+                          "Platform":  "GitHub",
+                          "Url":  "https://github.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "GitLab",
+                          "Url":  "https://gitlab.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "HackerRank",
+                          "Url":  "https://www.hackerrank.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "DockerHub",
+                          "Url":  "https://hub.docker.com/u/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "Reddit",
+                          "Url":  "https://www.reddit.com/user/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "X (Twitter)",
+                          "Url":  "https://x.com/robdoe",
+                          "Status":  "INACTIVE"
+                      },
+                      {
+                          "Platform":  "RobDoe.com",
+                          "Url":  "http://www.robdoe.com",
+                          "Status":  "INACTIVE"
+                      }
+                  ],
+    "TotalFilesIndexed":  86,
+    "MasterBftSeal":  "0xaa9efd78008dfcbd3724a8a9e5447548f15f4880eb506c328eac984ba09f382d"
+}

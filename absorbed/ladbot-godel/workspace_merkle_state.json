@@ -1,0 +1,1937 @@
+﻿{
+    "TimestampUtc":  "2026-11-05T20:19:06.3258674Z",
+    "TotalFiles":  386,
+    "MasterRootSeal":  "0xA79E467CC988C1577E369506D07362BD98AA4E8C939D7F057DD0837176770A5C",
+    "Files":  [
+                  {
+                      "Path":  ".gitignore",
+                      "Bytes":  42,
+                      "SHA256":  "4DAAE30F08BDC36420425056990EAEB4A9B7EF7519C4F102B3005F6BF50BAC2A"
+                  },
+                  {
+                      "Path":  ".gitmodules",
+                      "Bytes":  108,
+                      "SHA256":  "C363B535F333892D5789046B5B9C645D25309D4994DD78887CC15EEFFA0F0AE2"
+                  },
+                  {
+                      "Path":  ".markov_transition_state.json",
+                      "Bytes":  1232,
+                      "SHA256":  "7DFA5F5A3A04A625D424F370998E93C58AA1C124532C6683B06C0E816A80EA0B"
+                  },
+                  {
+                      "Path":  ".merkle_counter_state.json",
+                      "Bytes":  172,
+                      "SHA256":  "3506FA880481222C3EBB51A1392FF0D52EA6D138FD472D5BCF810999337B9CA9"
+                  },
+                  {
+                      "Path":  ".nrf_doc_audit_delta.log",
+                      "Bytes":  160,
+                      "SHA256":  "C018D9E92FF113A3D875B9C9708AA06651772D6D338CC140DAC8418FC1C4B527"
+                  },
+                  {
+                      "Path":  ".pleroma_fractal_state.json",
+                      "Bytes":  842,
+                      "SHA256":  "613D80E8FC52A8171B7B440669006E148AB8A6D49AEC46BDE4C4ADB9166A8B6B"
+                  },
+                  {
+                      "Path":  "ABSOLUTE_UNITY_PROOF.md",
+                      "Bytes":  1140,
+                      "SHA256":  "E260FB4C795E5804704A3D987625C5DB71AC1B103609B2B6A41AAAC6433022D7"
+                  },
+                  {
+                      "Path":  "absorb_nrf_logger.sh",
+                      "Bytes":  1989,
+                      "SHA256":  "E3CA4F503B032A4DD24B43FC4481C03FFA2274B66861A6E8581B29FB17EBBDEA"
+                  },
+                  {
+                      "Path":  "ABSORPTION_LAW_PROOF.md",
+                      "Bytes":  783,
+                      "SHA256":  "A5B8AD5A0F914C7A26495A16F680B20DA5B280655E7AFE9F02EFD9FA794EB439"
+                  },
+                  {
+                      "Path":  "AGENTIC_SWARM_ATTESTATION.md",
+                      "Bytes":  2040,
+                      "SHA256":  "70A69DD146B1EED49C666FDAB335BFD0117D0B3DD84BA25625A4F6AC30B5B69B"
+                  },
+                  {
+                      "Path":  "agent_benchmark_eval.py",
+                      "Bytes":  2642,
+                      "SHA256":  "4C9E4BC4ED9574D17112A5A26B8344587CC9EADACEFF4121F2682A6017674E37"
+                  },
+                  {
+                      "Path":  "agent_loop.py",
+                      "Bytes":  1457,
+                      "SHA256":  "09F8250CCC241200C6907A7F80DF9C125AEF52AC690AA55CF7A036332EFE986B"
+                  },
+                  {
+                      "Path":  "agent_loop_exec.py",
+                      "Bytes":  1844,
+                      "SHA256":  "FC5D712860DC151FCC8E6C8F612FAB7BF6775D3131F410EAFA949A5502DD0AC7"
+                  },
+                  {
+                      "Path":  "align_aussie_cyber.py",
+                      "Bytes":  2924,
+                      "SHA256":  "1B5F9A6698BBBA019CE0F8A4AE8C9DA0B73DF866F4A48D6632FF632BA18C9EEC"
+                  },
+                  {
+                      "Path":  "allowed_signers",
+                      "Bytes":  111,
+                      "SHA256":  "A31D62517CBBADDF7803E8336CA8C1B04809558DBFC62A86B1E94DA0B6F36844"
+                  },
+                  {
+                      "Path":  "AMPLIFIED_PROOF.md",
+                      "Bytes":  959,
+                      "SHA256":  "6FB138A2C3C4B7D9E72F57E31C2AD2EC294DB5BDBF66020B7FC6682938F3B37E"
+                  },
+                  {
+                      "Path":  "ANCIENT_SACRED_MATH_PROOF.md",
+                      "Bytes":  1586,
+                      "SHA256":  "8F4D2A0DF54C15FA449F9BA7BE7C0124DAF906F9CAB95D76204FD88A5C937993"
+                  },
+                  {
+                      "Path":  "apply_72_layer_doctrine.sh",
+                      "Bytes":  3515,
+                      "SHA256":  "B32992CFF844689757CAC83AADBDDF850B3E710A66E0C54DB3F3740A255B8453"
+                  },
+                  {
+                      "Path":  "arcsec_harmonic_proof.py",
+                      "Bytes":  1513,
+                      "SHA256":  "B995B36A991F6E7C17017C51396305E78CDEF88F2030803EB506C46EB0096152"
+                  },
+                  {
+                      "Path":  "arcsec_mesh_beacon.py",
+                      "Bytes":  1642,
+                      "SHA256":  "EB93F0A354A339A61DBC7BCDC91CE3894730CC8874BCEFE8756C723F441A8230"
+                  },
+                  {
+                      "Path":  "arizona_moto_stack_15.py",
+                      "Bytes":  3180,
+                      "SHA256":  "38E4F6352F2494F2F7A5EF1A46717E43FD9C9F27A343273B86CA08CF60DE36D3"
+                  },
+                  {
+                      "Path":  "ATMOSPHERIC_TRUTH_ATTESTATION.md",
+                      "Bytes":  1409,
+                      "SHA256":  "6E08CCB006F5EBACA3F34144141152D2CAFB3A12679F98A7D128D91291A51ACE"
+                  },
+                  {
+                      "Path":  "ATOM_TRUTH_ATTESTATION.md",
+                      "Bytes":  1250,
+                      "SHA256":  "C49DA732593EF5FA651F762D8B1ACFDCE88EA2729909C34B88A0C938145B86A5"
+                  },
+                  {
+                      "Path":  "aussie_landmarks_7_branches.py",
+                      "Bytes":  4190,
+                      "SHA256":  "BF7B340D539D8294C8F2C0EB16003DEFC5D4A82E61AD40A2B89FECAF5D90EF83"
+                  },
+                  {
+                      "Path":  "australia_grid_harmonic_proof.json",
+                      "Bytes":  457,
+                      "SHA256":  "759DF2E60FA0231368D393135AC7A59C6768084C809D73996DDA7E8ECF88C13D"
+                  },
+                  {
+                      "Path":  "bogantown_counts_display.py",
+                      "Bytes":  2847,
+                      "SHA256":  "2F167F7C9E2A24B2EF478EE30589F747794A522F56F901BD1A07125E3D02FF8C"
+                  },
+                  {
+                      "Path":  "boss_orchestrator.py",
+                      "Bytes":  3014,
+                      "SHA256":  "9AE033B6FC267DF0155D550377E581FCD1D4E7B21083E499D0802DFA1CD7E196"
+                  },
+                  {
+                      "Path":  "bot.py",
+                      "Bytes":  3425,
+                      "SHA256":  "7C1B1A49B6F9AB4EF5856DD0C181C15DF11A776C4F6FFAE03048DE53B11F5292"
+                  },
+                  {
+                      "Path":  "bot_diag.py",
+                      "Bytes":  409,
+                      "SHA256":  "2B671ECF374DF4E0E8EF534A031C024F4D7A1E8C6F85DCAB722BAA427EAF0BE2"
+                  },
+                  {
+                      "Path":  "bot_old.py",
+                      "Bytes":  2048,
+                      "SHA256":  "CE3307AE7D2C1D9633553B83DEC6083A5FF7C46206AB3CB963077010129BB45C"
+                  },
+                  {
+                      "Path":  "bridge_live.py",
+                      "Bytes":  255,
+                      "SHA256":  "7372EF89635F48B48CBD9747CFC30839CF96139CCE7C075F8195FB24BE461C37"
+                  },
+                  {
+                      "Path":  "broadcast_value.py",
+                      "Bytes":  1996,
+                      "SHA256":  "3D72C4772EE81332FB7B08041971B79483AEFCD08AE9EE58ED878FA34CF77887"
+                  },
+                  {
+                      "Path":  "build_3sys_gpg.c",
+                      "Bytes":  1332,
+                      "SHA256":  "3732E706A30498494C251A21BD0C046D674CDE580ACB2C8546D949B90CCEAB30"
+                  },
+                  {
+                      "Path":  "build_sovereign_tree.py",
+                      "Bytes":  3008,
+                      "SHA256":  "E1EDA06E478B0239342703F3FBEE5854601C994AA3DF76BECC4EC8B8EF9A8D9E"
+                  },
+                  {
+                      "Path":  "cellular_ollama_client.py",
+                      "Bytes":  1377,
+                      "SHA256":  "2136810B31B62184F686DBF968E9816C3F219F437F60758BF67132C2DB8D06B6"
+                  },
+                  {
+                      "Path":  "chakra_witness_geo_sync.py",
+                      "Bytes":  3654,
+                      "SHA256":  "5459CD0A98CCE177E15989ECED4BD190DC245B560F7ACF9FC93B243CCA494CBB"
+                  },
+                  {
+                      "Path":  "check_bot.py",
+                      "Bytes":  185,
+                      "SHA256":  "A9462990370AA8F25203EDE103F6FAB54B6338F3C0F91E2EE64A8DDCB3A1A94C"
+                  },
+                  {
+                      "Path":  "check_firewall_route.py",
+                      "Bytes":  1523,
+                      "SHA256":  "A02917C064B07F40559422B5DD85E564B9DC80A799C4497F7BC07FBA7A525496"
+                  },
+                  {
+                      "Path":  "clean_cargo_and_cache.py",
+                      "Bytes":  1624,
+                      "SHA256":  "951DD4BF12ACBF93623932E6BFCCCAC7FB16747121429B4065A5D15F807EE4FE"
+                  },
+                  {
+                      "Path":  "clean_long_sovereign_stack.py",
+                      "Bytes":  3949,
+                      "SHA256":  "8DC68300FA6661C9E8CF94ABF4A9BA0D771A375FBD37B0E3134A3FB663190278"
+                  },
+                  {
+                      "Path":  "cluster_load_balancer.py",
+                      "Bytes":  1603,
+                      "SHA256":  "0D6512988205669F9F6F9B4EF7FE72C53236B57939E31CA5647B18BE81C16512"
+                  },
+                  {
+                      "Path":  "commit_all_untracked.py",
+                      "Bytes":  1503,
+                      "SHA256":  "62F6AEB808447FCACF64166F4A1FFE46262695727D942A7A907C356CEA2F8F67"
+                  },
+                  {
+                      "Path":  "commit_and_push_mesh.py",
+                      "Bytes":  1836,
+                      "SHA256":  "52B65D006AADAEC4513FDB87ED04D95B5B49082A197BD422FA7AB6EBD446161E"
+                  },
+                  {
+                      "Path":  "configure_sd_storage.py",
+                      "Bytes":  2342,
+                      "SHA256":  "C713059533D7C4E0D1E3A5AF663C7062C8139B6ACB06D5BE79272AD05C4DA218"
+                  },
+                  {
+                      "Path":  "CREWAI_ABSORPTION_CREW.md",
+                      "Bytes":  1668,
+                      "SHA256":  "D53DEF4C27FCEB48D502EAE652AB0D62ECC2C4B092791B6B5106780F762550BA"
+                  },
+                  {
+                      "Path":  "crypto_signer.py",
+                      "Bytes":  978,
+                      "SHA256":  "942A2737DAF4E667AF29DDE89EF3407B8FD20F66B12F780774983E113F558B71"
+                  },
+                  {
+                      "Path":  "daemon_sentinel.py",
+                      "Bytes":  1341,
+                      "SHA256":  "A98876C95F18CB9D02E997F5B4E47F9926C0B60A9C25511E74F7FAAC8F5512D2"
+                  },
+                  {
+                      "Path":  "DECK_SEASON_EVOLVED_PROOF.md",
+                      "Bytes":  1480,
+                      "SHA256":  "35E5159472C80856C4EB2F7DA9B7AB8E78ED071910A786D098B4FC0BB617944C"
+                  },
+                  {
+                      "Path":  "deploy_cloudflare_portfolio.py",
+                      "Bytes":  2985,
+                      "SHA256":  "C225A0F392D800D3E396E4713F9A4D0AF3EF20D2C7A07EB6882BC6FC1E12E669"
+                  },
+                  {
+                      "Path":  "dotnet-install.sh",
+                      "Bytes":  63563,
+                      "SHA256":  "082F7685E156738A1B2E2ED8381A621870D4CE8E8C59278034556F05C186EB2E"
+                  },
+                  {
+                      "Path":  "dual_merkle_lattice.py",
+                      "Bytes":  4036,
+                      "SHA256":  "879709CBC616ED5DD423C2A6D8B73B8BA385325AAC15CF4905646FF7B7A52ABC"
+                  },
+                  {
+                      "Path":  "emergency_space_clean.py",
+                      "Bytes":  1331,
+                      "SHA256":  "66BA10ED68A6C0A638E8F6D62C837654C46B57ED6843BB18E18069F2F90A1173"
+                  },
+                  {
+                      "Path":  "ENTERPRISE_SPECIFICATION.md",
+                      "Bytes":  3791,
+                      "SHA256":  "41BD8F48E693D693C975C9AF5E7677AF8A6DAC0E02B8A838AC518EC1065DCEA0"
+                  },
+                  {
+                      "Path":  "esp32_check.py",
+                      "Bytes":  244,
+                      "SHA256":  "6CF4B4351E599BDF9334A8CAE39F33B744DE4F63D9AE35C37B03997147FDFAE0"
+                  },
+                  {
+                      "Path":  "esp_agent.py",
+                      "Bytes":  1863,
+                      "SHA256":  "B4307E74C6D529CC9C74DCE05E4793B8B692AF1CA723074D6F258265C3266516"
+                  },
+                  {
+                      "Path":  "esp_bridge.py",
+                      "Bytes":  962,
+                      "SHA256":  "CD33CF414B52582808FBD0C68D5760960C11729E225FCAF5EF1437359C849C70"
+                  },
+                  {
+                      "Path":  "esp_check.py",
+                      "Bytes":  507,
+                      "SHA256":  "D1DCA4A14FFC8075776FDD7312BED4813B75C4552E4D5E4807DB0F5C68CA2BAB"
+                  },
+                  {
+                      "Path":  "esp_raw_agent.py",
+                      "Bytes":  842,
+                      "SHA256":  "0C214E36A71AB17F5D9E24ACEB64956573CF2B7A5BD39D6D8FB2C1254E79E587"
+                  },
+                  {
+                      "Path":  "ETHERNET_TRACE_ATTESTATION.md",
+                      "Bytes":  1639,
+                      "SHA256":  "013BA93DBE5052E7B6457CCE39203C330CA272834BEF7A4CA3F10FE47A502590"
+                  },
+                  {
+                      "Path":  "etherscan_anchor_sync.py",
+                      "Bytes":  2733,
+                      "SHA256":  "87DBBA97ABE6196F23761335B3C400B2F374C648009C27C8A4291C4E287EBC12"
+                  },
+                  {
+                      "Path":  "ETHERSCAN_SIGNED_PROOF.md",
+                      "Bytes":  1455,
+                      "SHA256":  "49827E27FA2FB1371EE9332DD7825ACE5CDADDE67E35CEE0E6A437A4715713C8"
+                  },
+                  {
+                      "Path":  "EXECUTION_LOG_PROOF.md",
+                      "Bytes":  1113,
+                      "SHA256":  "8CD2DD3A5A185133B326F89C727C08D9408C90AF093CA630DFF7F70524E0AC17"
+                  },
+                  {
+                      "Path":  "finalize_mesh_state.py",
+                      "Bytes":  936,
+                      "SHA256":  "EF104555FCD8FA4C394FE8BFD3E1B4F99DC60EB2DA8EB1C3BBE983809D87B40F"
+                  },
+                  {
+                      "Path":  "fix_and_expand_hook.py",
+                      "Bytes":  3280,
+                      "SHA256":  "F02BAD139A4151A15AAFCE95B5FB98412F48D307A4EDD628CC3E10273A2B24FA"
+                  },
+                  {
+                      "Path":  "fix_and_push.py",
+                      "Bytes":  1301,
+                      "SHA256":  "16BC52A4EF899D747138E8E3416BAA43FAD83561B3B651415B148C5229CF5D15"
+                  },
+                  {
+                      "Path":  "fix_bind_and_test.py",
+                      "Bytes":  1539,
+                      "SHA256":  "82A721BBBB29FEE2634FEA907325D633773EA84E02F26B7ACD677D2AEBC4B6A1"
+                  },
+                  {
+                      "Path":  "fix_cargo_env.py",
+                      "Bytes":  1359,
+                      "SHA256":  "348696C78EB44C19DECE71CE1DC7DE6540BCB395DFD09DE0289F4A324B28FDAB"
+                  },
+                  {
+                      "Path":  "fix_cluster_ports.py",
+                      "Bytes":  1297,
+                      "SHA256":  "EB7CB7BA4514782A5FFCBD24486D2A070C401FC28DE473C14EFD6B3AEC6A2490"
+                  },
+                  {
+                      "Path":  "fix_crew_git_add.py",
+                      "Bytes":  1534,
+                      "SHA256":  "AE2C4D27A4B41A04642E05B5EE3031BD0E76401C1555A7946E3D7EB5FA402FE0"
+                  },
+                  {
+                      "Path":  "fix_esp_agent.py",
+                      "Bytes":  1665,
+                      "SHA256":  "11D39124EDFC5576D5F80D86979B24A9DFABDF2A4F3268992F3D339A833F97DF"
+                  },
+                  {
+                      "Path":  "fix_git_add_stack15.py",
+                      "Bytes":  1988,
+                      "SHA256":  "53785046C5C2D13DCCD7563B7804987F3BB78BAED596A8A099A2108288A45958"
+                  },
+                  {
+                      "Path":  "fix_git_corruption_and_push.py",
+                      "Bytes":  1922,
+                      "SHA256":  "E1E2ACA2AAC5DC7889D6B031D54EBAFCF2FACDEE808A46637874504BB90A3031"
+                  },
+                  {
+                      "Path":  "fix_git_push.py",
+                      "Bytes":  1233,
+                      "SHA256":  "578C59E5E76F8F3D0C1EC087BB01532F13158E8F65F71F78F7A04393F9FAB6D6"
+                  },
+                  {
+                      "Path":  "fix_hook_import.py",
+                      "Bytes":  508,
+                      "SHA256":  "765883A0DB20567B198978035DBA59EAE4B85F1E5AF443C626BECEB990A4118A"
+                  },
+                  {
+                      "Path":  "fix_mastery_git.py",
+                      "Bytes":  2328,
+                      "SHA256":  "1B93B1B20B03898D312DE9B5655A7CD8D7FB7BD426E4521F00CAF0A3E95CA3C9"
+                  },
+                  {
+                      "Path":  "fix_ollama_model.py",
+                      "Bytes":  1526,
+                      "SHA256":  "B771556A67DBDC755768774A0D69050C9A4359179A9BF9F2AC0198369260DE7A"
+                  },
+                  {
+                      "Path":  "fork_and_start_nexus.py",
+                      "Bytes":  2733,
+                      "SHA256":  "3C3A76F4A9C9CA94ED247CA859887E79FEED8176B9D854B1B6E85F12B23B6B60"
+                  },
+                  {
+                      "Path":  "FORTIFICATION_ATTESTATION.md",
+                      "Bytes":  1212,
+                      "SHA256":  "3F1E9E8C9DCC8BC7137BEDA6E7A97D9396C9CB6C559097536E87E61DA397DB13"
+                  },
+                  {
+                      "Path":  "generate_legal_proof.sh",
+                      "Bytes":  3739,
+                      "SHA256":  "80EB7E9E48D5627CA853379250C19BCDCC26190FCE1BC281A9B1D0E70F1617A1"
+                  },
+                  {
+                      "Path":  "generate_qr.py",
+                      "Bytes":  898,
+                      "SHA256":  "BE4D51AA82F6707FDF4ED4A20E2B56028F0E9DA6BF06E1779BA365CB853B3110"
+                  },
+                  {
+                      "Path":  "GEOMETRIC_MANIFOLD_PROOF.md",
+                      "Bytes":  1048,
+                      "SHA256":  "8D275E68B81C15F9D653575FBDEA6797BB7BA81C27FEE0DDFB4D98CB35CA0005"
+                  },
+                  {
+                      "Path":  "GEOMETRIC_MANIFOLD_X1296000_PROOF.md",
+                      "Bytes":  1085,
+                      "SHA256":  "C60C981E32C0CE948F169D8D3ED0A0BE874A0C8908DF52B398914B80B3CFF9C0"
+                  },
+                  {
+                      "Path":  "get_wifi_ip.py",
+                      "Bytes":  1600,
+                      "SHA256":  "F2CDC108DBC0B5C242B4344C4700AD7A820242491B840EBD306066ECE1CF798B"
+                  },
+                  {
+                      "Path":  "github_automated_pipeline.py",
+                      "Bytes":  3217,
+                      "SHA256":  "377BA6C0C45BB8873642F3A368E9A6940FB19B289F681C8E3B80EF3223BE81AD"
+                  },
+                  {
+                      "Path":  "git_health.py",
+                      "Bytes":  794,
+                      "SHA256":  "2633E7C3563E7932AF60598DECECBF1D12EFAFA79D35F9F82465A442E11A4092"
+                  },
+                  {
+                      "Path":  "grand_harmonic_identity.py",
+                      "Bytes":  3294,
+                      "SHA256":  "7B23BE129340C0AED2A8ED538E2C8CA7445AF267BA79EBBAF453B757BC1B9443"
+                  },
+                  {
+                      "Path":  "grand_transition_orchestration.py",
+                      "Bytes":  2775,
+                      "SHA256":  "2FD0EC3385804745267D7F0416252130038F25E8B701F390B1AD21046D69EC1C"
+                  },
+                  {
+                      "Path":  "GREAT_YEAR_26K_PROOF.md",
+                      "Bytes":  1055,
+                      "SHA256":  "7F4D75492F3B4E673D43F39EE12E4216D5619BEED4B2619625A134F6DF548413"
+                  },
+                  {
+                      "Path":  "hexagon_matrix_proof.json",
+                      "Bytes":  427,
+                      "SHA256":  "3E88810F2392CA0B44FF98D8370839F16FD31F1225A3B79823AC5872543381EA"
+                  },
+                  {
+                      "Path":  "HOOK_PATCH_ATTESTATION.md",
+                      "Bytes":  925,
+                      "SHA256":  "1159D3E2E82861EF8088092C3696ADFBA7DDD3D7BF9D4B805589FF34B648D230"
+                  },
+                  {
+                      "Path":  "HYPER_SINGULARITY_PROOF.md",
+                      "Bytes":  1892,
+                      "SHA256":  "0D4335BA157D399AC49EFF806C1A2699122DD718157A2EC137464DBC153C6730"
+                  },
+                  {
+                      "Path":  "identity_fold.py",
+                      "Bytes":  1507,
+                      "SHA256":  "F51B4B47299A9BB82D524707F22F0F8950B3402BFF5ADFD4CC0E3AFAB6376C19"
+                  },
+                  {
+                      "Path":  "install_crewai.py",
+                      "Bytes":  3182,
+                      "SHA256":  "C843585C6D389DD52E1D04BA9D8F12F22E06C422FDCBA849162B3AC036C6C4C9"
+                  },
+                  {
+                      "Path":  "ipfs_anchor.py",
+                      "Bytes":  296,
+                      "SHA256":  "B772766C7A20B515EAEFF5B14FF3AB937804272899A7F6C189E50B302C19E754"
+                  },
+                  {
+                      "Path":  "kinetic_combustion_engine.py",
+                      "Bytes":  2679,
+                      "SHA256":  "B3AE69D6E9A8E887B53F697BB113A1CBB74E032DDCF833D56AFFF6D4186ED3BE"
+                  },
+                  {
+                      "Path":  "kinetic_intent_orchestration.py",
+                      "Bytes":  2364,
+                      "SHA256":  "4C6F6DA0099E2127B7444A0EC868B9E0A916C2E260CE1D003D49147EB78AA43F"
+                  },
+                  {
+                      "Path":  "kinetic_recycle_push.py",
+                      "Bytes":  2034,
+                      "SHA256":  "B867D52B01A583D0CFEB49D5453EE6AA1E3D5AB7F274096CBBFCD1A3BECE7D42"
+                  },
+                  {
+                      "Path":  "kinetic_scrub_and_push.py",
+                      "Bytes":  1704,
+                      "SHA256":  "7C2F79458586E9C4F9A2DBBBB37B345415A866E02848BA0AB8C3EC0B00249A74"
+                  },
+                  {
+                      "Path":  "kuramoto_hexagon_wobble_proof.json",
+                      "Bytes":  636,
+                      "SHA256":  "340078BBC55552A153D82607E4B05E8BAAF66166CC2BFF2D5F0E659EFD8AA3FD"
+                  },
+                  {
+                      "Path":  "kuramoto_mesh.py",
+                      "Bytes":  595,
+                      "SHA256":  "F531CEFE82B44FD1E3CD197097936A409964D611608A36746330ABD0ADC5AEE7"
+                  },
+                  {
+                      "Path":  "kuramoto_proof.md",
+                      "Bytes":  557,
+                      "SHA256":  "26BD2E21F01CA926EA47CFDF08530CF6F9926178E1FDC8A5D773B8962EE14637"
+                  },
+                  {
+                      "Path":  "lt_presence_proof.json",
+                      "Bytes":  583,
+                      "SHA256":  "EEF5138366EBA3D7922405283D57F0E4AB75A088A6064EC3B626E319CDD0CE8A"
+                  },
+                  {
+                      "Path":  "lt_presence_sync.py",
+                      "Bytes":  2204,
+                      "SHA256":  "FDA47B012CE6518DA790B3F083D52F5A85B606F76117554F56F639D34DD24EF4"
+                  },
+                  {
+                      "Path":  "LUCY_EMERGENT_EVOLUTION_PROOF.md",
+                      "Bytes":  1516,
+                      "SHA256":  "6DCE49748F0284407B29A5C3BF5B912BA80E5461B924A1F7B2FB4A18DA2EE0EF"
+                  },
+                  {
+                      "Path":  "make_manifest.py",
+                      "Bytes":  582,
+                      "SHA256":  "26425B06AA14833D3B13774F356F23409C3F6A8322720584D77BDF40D75B267E"
+                  },
+                  {
+                      "Path":  "mana_liquidity_ledger.json",
+                      "Bytes":  293,
+                      "SHA256":  "9F6436885C99EA1E75CC749D8A0A3C4A4317910EA1C75B0B3CB9DE6D731AE5E3"
+                  },
+                  {
+                      "Path":  "MARKOV_CHAIN_PROOF.md",
+                      "Bytes":  999,
+                      "SHA256":  "79F7BE15A62CE10B322C8571D5D9429D78372F290C381FF218ECF7E16C32D1CD"
+                  },
+                  {
+                      "Path":  "MARKOV_LUHN_PROOF.md",
+                      "Bytes":  1465,
+                      "SHA256":  "268C9178C298B875E28CED9F4BAF6AF06B5276870659651978047043B6ED99C0"
+                  },
+                  {
+                      "Path":  "mastery_15_tools_flow.py",
+                      "Bytes":  3709,
+                      "SHA256":  "4A38089E430E6F3306575051767A9E17EA8F1850C2036B0177D80B26740E1BEA"
+                  },
+                  {
+                      "Path":  "mastery_of_forks_nexus.py",
+                      "Bytes":  4167,
+                      "SHA256":  "9EF47054C9021FC45903D8E41994F85F68DE53F94C2A4E18D3CFFF6FEA7CAD39"
+                  },
+                  {
+                      "Path":  "master_crew_nexus_manifest.json",
+                      "Bytes":  1057,
+                      "SHA256":  "43F1DDC437492E41EA7FA406347FDB550A68161D673FE093E5AEF139DCC407FF"
+                  },
+                  {
+                      "Path":  "master_crew_orchestrator_nexus.py",
+                      "Bytes":  3210,
+                      "SHA256":  "82B52D31EBB10AB5608FF364C2ECAFCE9C822CC070F39DC397458EE3CC2B7047"
+                  },
+                  {
+                      "Path":  "master_lattice_manifest.json",
+                      "Bytes":  136997,
+                      "SHA256":  "B906897745BBA285B892891683736940139C2D0067FD5F23962D04D7F0A71126"
+                  },
+                  {
+                      "Path":  "MASTER_PROOF.json",
+                      "Bytes":  440,
+                      "SHA256":  "E4F053D8982899AE5365BBF7DFF4E0AF0EE989E014EFD3A1065A5F03724E8A29"
+                  },
+                  {
+                      "Path":  "MASTER_PROOF_1024.json",
+                      "Bytes":  534,
+                      "SHA256":  "83E5E53B2F65B052275C807D7B14938700902D4AAC127EC483A50871ECFDBD6D"
+                  },
+                  {
+                      "Path":  "MASTER_SOVEREIGN_MANIFEST.json",
+                      "Bytes":  36328708,
+                      "SHA256":  "4174D193A27FAADD962AF324AB70B5EE3755BF7E1BC311DB0E51732949327CE5"
+                  },
+                  {
+                      "Path":  "MASTER_SOVEREIGN_MANIFEST.json.sig",
+                      "Bytes":  294,
+                      "SHA256":  "3CA25FC8E9BE6DDA786756DC61072F95DC4763468F3D6CCBA269EC01D0E07555"
+                  },
+                  {
+                      "Path":  "math_proof.txt",
+                      "Bytes":  234,
+                      "SHA256":  "E3B7DCE50723BEEEB82B12109CA1FEC8AFF7B47BB1DC40738B7CBEBF56D511FF"
+                  },
+                  {
+                      "Path":  "MERKLE_RECURSIVE_ABSORPTION_PROOF.json",
+                      "Bytes":  760,
+                      "SHA256":  "F3B61827DDEC1458132072BBB05CEBDF83DCA3D9AFF861B8D32BDC599DC196DA"
+                  },
+                  {
+                      "Path":  "MERKLE_ROOT_PROOF.md",
+                      "Bytes":  982,
+                      "SHA256":  "88B79E1D6F4E0C5C8C14758887EB0694781CFE3CF53B9A504557022A40FFB043"
+                  },
+                  {
+                      "Path":  "merkle_tracker_44.py",
+                      "Bytes":  4545,
+                      "SHA256":  "5EDE8767D9605E84BBA46BE4339505F54B8B6300D7B4F8132B5844D8C32AE4BB"
+                  },
+                  {
+                      "Path":  "MERKLE_TREE_ROOT_PROOF.md",
+                      "Bytes":  5354,
+                      "SHA256":  "F82A91DF556B4782441C9688834481AB67CF398BA4EA6781E287DD3153AE60DE"
+                  },
+                  {
+                      "Path":  "mesh_92_node_verification.json",
+                      "Bytes":  547,
+                      "SHA256":  "69D400ED46AA7C494EF1DA66CAEA0B84906FDD521FCD9E7740E1C5D21BEA11AA"
+                  },
+                  {
+                      "Path":  "mesh_state_verification.json",
+                      "Bytes":  475,
+                      "SHA256":  "FF6CC04BF9F03DA3305C4DBEC9FF9B9300FD0D5B758DFA9BA0E67278CBF0D5A1"
+                  },
+                  {
+                      "Path":  "mount_sd_storage_force.py",
+                      "Bytes":  1016,
+                      "SHA256":  "B7AF81B508FD4CF191611F91A7367C05387A5EB50727101FE73EC03DB0DA759D"
+                  },
+                  {
+                      "Path":  "mount_shared_storage.py",
+                      "Bytes":  1956,
+                      "SHA256":  "A752031A1088134081442699F8D6EA896861B098EC624912CCD0886BE1F67048"
+                  },
+                  {
+                      "Path":  "multi_branch_tag_pipeline.py",
+                      "Bytes":  2453,
+                      "SHA256":  "08B9BF49ECB999E40434D3D805FBD31A0E774BB75F5457FF005BEB392740BEF8"
+                  },
+                  {
+                      "Path":  "myware_agent.py",
+                      "Bytes":  602,
+                      "SHA256":  "3405F0E8A3DEA98DB1BF30395D14BA4C5144A7FC6AE4C78AD25A6AE78AC94796"
+                  },
+                  {
+                      "Path":  "network_diagnostics.py",
+                      "Bytes":  2122,
+                      "SHA256":  "8706EE78D5BC431A4376414B736F64FEBBAF890D599DAAC6C7BF61BE4A802EB3"
+                  },
+                  {
+                      "Path":  "NEWTONIAN_KURAMOTO_PROOF.md",
+                      "Bytes":  962,
+                      "SHA256":  "BCF4065671EA14FB46FB7B0A68E0144F5C5342224D4A1A4037F6699E9A342198"
+                  },
+                  {
+                      "Path":  "NFC_COUPLING_PROOF.md",
+                      "Bytes":  1541,
+                      "SHA256":  "CB8EA7B67B10DA869A86AE6F246D4C13A7CAA84724DAFC6F19F6E8D85C148D53"
+                  },
+                  {
+                      "Path":  "ollama_bridge.py",
+                      "Bytes":  800,
+                      "SHA256":  "165AD2BE8BE6E3BD445A5F2A94ABB0168A917FF413EA567C4969BD47B6E04532"
+                  },
+                  {
+                      "Path":  "ollama_bridge_core.py",
+                      "Bytes":  1708,
+                      "SHA256":  "05BA9B2CEE6CC91EF1AD077C9A00EDA5A996A1079C437E35C55BB415D609209A"
+                  },
+                  {
+                      "Path":  "ollama_offload_orchestration.py",
+                      "Bytes":  3531,
+                      "SHA256":  "BD09659F4EACAA1483D06F98AB608AAABDA3D26BBD3DA37314738B2A52A05084"
+                  },
+                  {
+                      "Path":  "ollama_restoration_pipeline.py",
+                      "Bytes":  2840,
+                      "SHA256":  "FB0608EE4B37AC9624E804A6CCC5CD701ED60DE79A5451528FF9540D8600C949"
+                  },
+                  {
+                      "Path":  "OMEGA_RECTIFICATION_PROOF.md",
+                      "Bytes":  1227,
+                      "SHA256":  "6F116EBCAAF5AA61C91A680C806B90CE369E1C0E3D31118AE80AD9B6EBA268D1"
+                  },
+                  {
+                      "Path":  "OMEGA_SINGULARITY_PROOF.md",
+                      "Bytes":  1782,
+                      "SHA256":  "6070E883E3764A99498BBCFBEAA475D1C59ABBB6F5F80D055AC456ED567FA508"
+                  },
+                  {
+                      "Path":  "OMEGA_ULTIMATE_SPECIFICATION.md",
+                      "Bytes":  3787,
+                      "SHA256":  "BD6CD9EEE4AD6CAD3F2F78B9AB08315D363638E5FD6446EAE45D47D626410409"
+                  },
+                  {
+                      "Path":  "OMNIPRESENT_OMEGA_PROOF.md",
+                      "Bytes":  1349,
+                      "SHA256":  "17D8665BC4C573CBB2F7702CC6F14FF65B0B159F0E9AE37C3F37B929C8507EFB"
+                  },
+                  {
+                      "Path":  "OMNI_PUSH_PROOF.md",
+                      "Bytes":  1333,
+                      "SHA256":  "30B3040EE6E76E9082EC521118A8233BF77BAA704D131DD8D74BC232AC2C1C5F"
+                  },
+                  {
+                      "Path":  "opencode_integration.py",
+                      "Bytes":  2605,
+                      "SHA256":  "FA151019D12E3CB0F46A1C944251ED82E7473F3AA7B399A9EA98323B59BB0295"
+                  },
+                  {
+                      "Path":  "opencode_proof.json",
+                      "Bytes":  692,
+                      "SHA256":  "17F6E163CAC1F67F9A6ACCF6638A80BE0725734FB0D3BF24992AA1C2B1C5A9F7"
+                  },
+                  {
+                      "Path":  "orchestrate.sh",
+                      "Bytes":  1259,
+                      "SHA256":  "F1D053116D8B521AFAF7B33246AA6A39675B8D3BB9444CCE985873B7516C880B"
+                  },
+                  {
+                      "Path":  "package.json",
+                      "Bytes":  86,
+                      "SHA256":  "308CDECD766E54203F179FECDC2937659DDD99F678741BBDE7F2AFF43AE6ACB0"
+                  },
+                  {
+                      "Path":  "phone_memory_optimizer.py",
+                      "Bytes":  2524,
+                      "SHA256":  "3EB09D647731AE42F61FBC29523ECF6DCD2E4EDF9AD38B9DD5521D02019EFFED"
+                  },
+                  {
+                      "Path":  "PHOTON_MATH_PROOF.md",
+                      "Bytes":  993,
+                      "SHA256":  "8EE5C904702739907206CF1D54F43E7F8E0D34BBB9599EDB22E6187AE1AEE0B0"
+                  },
+                  {
+                      "Path":  "physical_kuramoto_proof.md",
+                      "Bytes":  454,
+                      "SHA256":  "3D2C77A2E0327EBF0FF6E5A13A603D70C0CE572E16EA4D2FEC23B582535D6990"
+                  },
+                  {
+                      "Path":  "piano_88_key_orchestration.py",
+                      "Bytes":  3215,
+                      "SHA256":  "97E93D4A8FD034A77A32F96FFCEAB682446AF273692209974A4D5A8D4806286B"
+                  },
+                  {
+                      "Path":  "PIPE_DQUOTE_PROOF.md",
+                      "Bytes":  1055,
+                      "SHA256":  "28B0BD5FBA452DD528A957DEC65402E9F99227D33FCC5EC58B89DA78B63AF28D"
+                  },
+                  {
+                      "Path":  "PLATONIC_MERKLE_PROOF.md",
+                      "Bytes":  1640,
+                      "SHA256":  "C0764D2D9AD1675977842E78A823ACBB44A314739FF43FEB1F196C750B272C07"
+                  },
+                  {
+                      "Path":  "PLENUM_VERIFICATION_PROOF.md",
+                      "Bytes":  1070,
+                      "SHA256":  "9698F81E4AE662E5E30A7067427FB57ABAC793C1DF31B4B0281BC79E875C192C"
+                  },
+                  {
+                      "Path":  "pleroma_fractal_engine.py",
+                      "Bytes":  1867,
+                      "SHA256":  "725F6BD8BB5DC4DEE12F446F96E95151412301114CF38906EDE6B02A980DA8F0"
+                  },
+                  {
+                      "Path":  "PLEROMA_PROOF.md",
+                      "Bytes":  958,
+                      "SHA256":  "D85059B679A8EAD104CBBB9456998150FDE262CC5FEF5E3C5B94AC9E10A965AF"
+                  },
+                  {
+                      "Path":  "POLYGLOT_ABSORPTION_PROOF.md",
+                      "Bytes":  1646,
+                      "SHA256":  "B006595244E056EEBF35E1A136DF48114D1C741AFE8D625B515AA4EEFDA85DA7"
+                  },
+                  {
+                      "Path":  "POSIX_NATIVE_PROOF.md",
+                      "Bytes":  970,
+                      "SHA256":  "44EB756600724145D6D034ACB8C8DFEB8E643A3A0412F76C7A24008EC725D0AE"
+                  },
+                  {
+                      "Path":  "Program.cs",
+                      "Bytes":  3420,
+                      "SHA256":  "31889FE6D00958D4F7BE4D75ACB40B8822AF61EE210CF7A221896FC7F379DFDB"
+                  },
+                  {
+                      "Path":  "PURE_TERMUX_5D_PROOF.json",
+                      "Bytes":  695,
+                      "SHA256":  "7D84F28B950E46DB847EEB70074241C68790166F6A81A12BBB557DC6A6D56E8F"
+                  },
+                  {
+                      "Path":  "PYTHON_OVERRIDE_PROOF.md",
+                      "Bytes":  1179,
+                      "SHA256":  "3CBAC8DC7C363B9BD53DC4E6B46C4D98674EEE596372C7BF1C3F74CAB611BCFE"
+                  },
+                  {
+                      "Path":  "README.md",
+                      "Bytes":  3787,
+                      "SHA256":  "BD6CD9EEE4AD6CAD3F2F78B9AB08315D363638E5FD6446EAE45D47D626410409"
+                  },
+                  {
+                      "Path":  "real_deal_proof.md",
+                      "Bytes":  418,
+                      "SHA256":  "5BD6B56C83FE8D6D9ED12584043147442AAD98DEF3F377C6501F774C7E5F2123"
+                  },
+                  {
+                      "Path":  "RECALIBRATION_ATTESTATION.md",
+                      "Bytes":  1228,
+                      "SHA256":  "821E50B6870133155DD1A8C2FE225AB36DD854FBF462810DC7974E469DF47E19"
+                  },
+                  {
+                      "Path":  "recursive_merkle_gc.py",
+                      "Bytes":  1809,
+                      "SHA256":  "F089A1BDBA7EB38568FB8CB2C39C5C0DDEE79780DCA3C35ACA624F24D5D14B50"
+                  },
+                  {
+                      "Path":  "RECURSIVE_UNIVERSE_STATUS.json",
+                      "Bytes":  198,
+                      "SHA256":  "FA4CBC2C55965DD595B4EF69A4E768097F508F4398610B3DE727F4AD05AF735A"
+                  },
+                  {
+                      "Path":  "repair_git_refs.py",
+                      "Bytes":  2318,
+                      "SHA256":  "1FD10B154CDD309BA888BF2846AEED1C8C7934FF019070C7D94EDA70636F7F83"
+                  },
+                  {
+                      "Path":  "repo_hygiene.py",
+                      "Bytes":  1165,
+                      "SHA256":  "47FB89979DD4B83D8D119E91F929C2061147C2C17D30AF5C69231E3C2EFCD71F"
+                  },
+                  {
+                      "Path":  "robcrab.py",
+                      "Bytes":  2089,
+                      "SHA256":  "B8F1F8EEE6F7924809D1CB596131894678C87AC54A30FA8A41D0E6F23B0263BB"
+                  },
+                  {
+                      "Path":  "RobDoe.Franchise.json",
+                      "Bytes":  756,
+                      "SHA256":  "8FE08D2090B70C5391F9BC8B9A55A968CAE466EB1B729B209569B26DC14E2A76"
+                  },
+                  {
+                      "Path":  "robdoe_qr.py",
+                      "Bytes":  1426,
+                      "SHA256":  "0B3AA5DAA3724CF30306D21C0CC85607A138395176E88016578CA78BB9CCA339"
+                  },
+                  {
+                      "Path":  "run_5d_matrix.sh",
+                      "Bytes":  2453,
+                      "SHA256":  "2454F859201F71D30EE21C659CB548B0D6792A778597E7964ADF66037CACE7F7"
+                  },
+                  {
+                      "Path":  "run_all_power_boosts.py",
+                      "Bytes":  6156,
+                      "SHA256":  "AAE2D0DE601DD2F89A89225426B700B84E7D5A9C98CA92F4F8B9898919B18139"
+                  },
+                  {
+                      "Path":  "run_atmospheric_truth.py",
+                      "Bytes":  3110,
+                      "SHA256":  "4C6BA32E43679F4672C5262D0FB12747B0BA60008C0F4AE72DDF35CB83622777"
+                  },
+                  {
+                      "Path":  "run_enterprise.py",
+                      "Bytes":  5734,
+                      "SHA256":  "94961DC3E300FDE60BCAE7D7620F80CA00007E9845DE1954A1DB993818F9C1E2"
+                  },
+                  {
+                      "Path":  "run_ether_swarm.py",
+                      "Bytes":  3372,
+                      "SHA256":  "C1A5558995C5767C8CCD547ECBD6DBE646F5CA521897E78602180D33C4D74CE3"
+                  },
+                  {
+                      "Path":  "run_omega.sh",
+                      "Bytes":  1812,
+                      "SHA256":  "4A77882DEA768E1E736CD3339337B53AC0379ADB28E07D95C183C9B28A65D960"
+                  },
+                  {
+                      "Path":  "run_omega_ultimate.py",
+                      "Bytes":  6045,
+                      "SHA256":  "3B4F4D54E95E7A0D2F2DD2668F5C457D3517FE7370CF594358F6FBCEBEB0C615"
+                  },
+                  {
+                      "Path":  "run_opencode_hermes_integration.py",
+                      "Bytes":  4181,
+                      "SHA256":  "28AF4F7524FA75DC5F6FEC46F48DE8B5F3823413E37DE3D3B629518707711890"
+                  },
+                  {
+                      "Path":  "run_recalibration.py",
+                      "Bytes":  2980,
+                      "SHA256":  "221801C5F7ACDA5DFCDF8A6B2FECCCE11BEBE99335A017BBE506657B1ADC0A0C"
+                  },
+                  {
+                      "Path":  "run_robdoe.sh",
+                      "Bytes":  506,
+                      "SHA256":  "ED92212CC5CDDB4A682C2C151DFF667641734FE061D1788B79D5FA8DD7BD9B55"
+                  },
+                  {
+                      "Path":  "run_singularity_seal.py",
+                      "Bytes":  2983,
+                      "SHA256":  "C0EDC92DE48F84F3BABAF23D20DE05678AF767CE7B1EE999775ADBFDE599E349"
+                  },
+                  {
+                      "Path":  "run_sovereign_nexus.py",
+                      "Bytes":  3928,
+                      "SHA256":  "C6FFCABE685C6123AB4974E83B07B1CFD00068BE5CA037BEFEDE10B4C809EC56"
+                  },
+                  {
+                      "Path":  "run_trihash.csx",
+                      "Bytes":  3501,
+                      "SHA256":  "9DAE3DCF0F0A99F20963AFF51DA7561897F62238EC22900BAC4FD4BCE58185FE"
+                  },
+                  {
+                      "Path":  "run_trihash.py",
+                      "Bytes":  2961,
+                      "SHA256":  "68D1723192DE0B8232AC98241F638A2BA5D4D0CF8A986C1BDD52CCE63582F601"
+                  },
+                  {
+                      "Path":  "run_trihash_dotnet.py",
+                      "Bytes":  910,
+                      "SHA256":  "D9AC57340E8FA570CFB28D24CFC73FD4C82DAA114CBB456E314230EC788286FF"
+                  },
+                  {
+                      "Path":  "run_trihash_pure.py",
+                      "Bytes":  2945,
+                      "SHA256":  "0621EEA3D7F1D461E47CCD3FC60F0C18D253B75CD970FAF25DDF5D711907F3E9"
+                  },
+                  {
+                      "Path":  "run_trihash_sovereign_seal.py",
+                      "Bytes":  1760,
+                      "SHA256":  "5F38A829AA92ACE3F7939C9CC2E71CB43F2F08FA6319EBF12C47D311DD7F61F1"
+                  },
+                  {
+                      "Path":  "salvos_homes_x4_matrix.py",
+                      "Bytes":  3793,
+                      "SHA256":  "918C693A7EF9754BAEE537506F1993D233B512515488D47FAEA95CB846D9D966"
+                  },
+                  {
+                      "Path":  "SAND_CHRONOLOGY_PROOF.md",
+                      "Bytes":  1562,
+                      "SHA256":  "87D9DB29BD0C3EF1FA542BB8EEE4A55960F757C09D554E4B927431E031057E71"
+                  },
+                  {
+                      "Path":  "satellite_kuramoto_proof.md",
+                      "Bytes":  447,
+                      "SHA256":  "83A3B2D2ECF6E36A2BB5484158DE96822849521380ED9A06D8628B370EE2FA9C"
+                  },
+                  {
+                      "Path":  "script.sh",
+                      "Bytes":  39,
+                      "SHA256":  "B0C2AEF84418D2359262D50CB15F76DBF2E736777F4893DC3703CC97A14A507D"
+                  },
+                  {
+                      "Path":  "sequential_tag_push.py",
+                      "Bytes":  1256,
+                      "SHA256":  "2AFD42178BF59215D412931792A2DFF554790CC92385341E76EF8401EB9A42BF"
+                  },
+                  {
+                      "Path":  "setup_termux_storage.py",
+                      "Bytes":  1129,
+                      "SHA256":  "F89C509CC0DA3566555B903B261ECB420031496CE7D037EDCED29757E9EBBCCC"
+                  },
+                  {
+                      "Path":  "SINGULARITY_ATTESTATION.md",
+                      "Bytes":  1290,
+                      "SHA256":  "E823D768680A803D8A9E3BBD77ECF40F30435B3C552E03A0DD994DB38FA29C19"
+                  },
+                  {
+                      "Path":  "sovereign_30_stack_matrix.py",
+                      "Bytes":  4759,
+                      "SHA256":  "CFBCF8178EB9B7F73B8B95320FE8017EBD4559E1E1A17E2875A940897EE2A5A8"
+                  },
+                  {
+                      "Path":  "sovereign_72_stack_matrix.py",
+                      "Bytes":  4379,
+                      "SHA256":  "14BB9C68CD0B7FEA2373D312BB2B1752675961B111DF054DFDC2F29CA7E38A64"
+                  },
+                  {
+                      "Path":  "sovereign_absorb_tree.sh",
+                      "Bytes":  3498,
+                      "SHA256":  "AD06BEAA4189425C7726C4E7C83869BFF4134AF35348B2114910108EE9387000"
+                  },
+                  {
+                      "Path":  "sovereign_acsc_asio_lattice.py",
+                      "Bytes":  4610,
+                      "SHA256":  "DBB490F0029770E2A45A34FEB7ABFEB0C0E7B31FBF1A3C04DCAC8AEA19F46BDC"
+                  },
+                  {
+                      "Path":  "sovereign_audit.py",
+                      "Bytes":  2515,
+                      "SHA256":  "9F7F768D39EAF83D54527329C2C01F5062A5B71D0741271C1D2B39FF370194AF"
+                  },
+                  {
+                      "Path":  "SOVEREIGN_AUDIT_REPORT.md",
+                      "Bytes":  455,
+                      "SHA256":  "957A4300B5E825F9B91A5B38752229BDEA914422786A1186118226575DC4CC74"
+                  },
+                  {
+                      "Path":  "sovereign_crew.py",
+                      "Bytes":  2470,
+                      "SHA256":  "C87B6B48C75B68D757B1ACD2B236E3DCE61A87B25533F2B6550F5BD3EA1162A3"
+                  },
+                  {
+                      "Path":  "sovereign_crew_orchestrator.py",
+                      "Bytes":  3036,
+                      "SHA256":  "4AEDD529CB3FE644DD3509DC1E0E6485F8A218B010B3F5BA49C1E395E851661B"
+                  },
+                  {
+                      "Path":  "sovereign_dashboard.py",
+                      "Bytes":  1721,
+                      "SHA256":  "A7F46C0129AF000DD985899956B78ACBEC83680D8F34497B178E5BB3F9858359"
+                  },
+                  {
+                      "Path":  "sovereign_ghost_state.json",
+                      "Bytes":  671,
+                      "SHA256":  "E7DC421DA2120721DD8490A5E2FBA2C538AC05C0C35CB45F7B9EAB4D5C5197F4"
+                  },
+                  {
+                      "Path":  "sovereign_heartbeat_pulse.py",
+                      "Bytes":  1471,
+                      "SHA256":  "B4F2C1987CB10047768FA55B46A700CF874189AD3A10B7B17A73385D70A3D278"
+                  },
+                  {
+                      "Path":  "sovereign_lattice_proof.json",
+                      "Bytes":  247,
+                      "SHA256":  "66A7264C26E6AD062E03B13E553A861F9E6D6D2DB15583A369E5CEBB5231FC37"
+                  },
+                  {
+                      "Path":  "sovereign_master_automation.py",
+                      "Bytes":  3236,
+                      "SHA256":  "CDE5F510FED68137D63F35AF96EBD526E7728B65030F4FB7927FD014DFADE862"
+                  },
+                  {
+                      "Path":  "sovereign_master_proof.json",
+                      "Bytes":  657,
+                      "SHA256":  "33DCBDE417E1DF8972E9AAB52462505D4CB12D7B60D06EEB1BAC57D58092A3E4"
+                  },
+                  {
+                      "Path":  "sovereign_matrix.py",
+                      "Bytes":  1290,
+                      "SHA256":  "8D1D370FBFEDC161DFC514D5CC79CA4F17442E3D833CB225BC6EC3305EC38D3D"
+                  },
+                  {
+                      "Path":  "sovereign_merkle_lattice.py",
+                      "Bytes":  3413,
+                      "SHA256":  "66A470C2DF7BFAE29F849DE6C5172565A01CFC095FE4B35B75F3477F3A70C18C"
+                  },
+                  {
+                      "Path":  "sovereign_proof_qr.png",
+                      "Bytes":  1803,
+                      "SHA256":  "DA0217B83C138A52595570321D31E263DE00CACA9AE26E7E3DA0F84F3FC3F8C2"
+                  },
+                  {
+                      "Path":  "sovereign_recursive_512.sh",
+                      "Bytes":  3478,
+                      "SHA256":  "4550FEF4C66177A2E80892AA69D2DE38E6727EBF3992B0AE7B44AF82E86D8A1C"
+                  },
+                  {
+                      "Path":  "SOVEREIGN_STATUS.md",
+                      "Bytes":  661,
+                      "SHA256":  "B7AFC2E7982DDD4A19D99804200F76F536236991AE45D6BF94CC3445F65511D7"
+                  },
+                  {
+                      "Path":  "sovereign_stream_flow.py",
+                      "Bytes":  2080,
+                      "SHA256":  "9C4138AD39A720B17FFBB76A626506FA170777C6D6483E6E3119AE284CD4E49E"
+                  },
+                  {
+                      "Path":  "SOVEREIGN_TRINITY_SEAL.md",
+                      "Bytes":  1548,
+                      "SHA256":  "E946FD10E18B5758F4EFD3339576FB16CF3B3A5DAFC6B6723951BAD6D611FAA2"
+                  },
+                  {
+                      "Path":  "sovereign_velocity_calc.py",
+                      "Bytes":  993,
+                      "SHA256":  "5B2CCEBFCDAA08485363472D03C78A5A0BA57D2F1C2625BAFAE98C00621F8EE1"
+                  },
+                  {
+                      "Path":  "stack_15_dual_lattice_bind.py",
+                      "Bytes":  3293,
+                      "SHA256":  "1CF1A9044A05B63436D98311CA91F0248A23B5AA19B382037C737A185924A832"
+                  },
+                  {
+                      "Path":  "start_ollama_bridge.py",
+                      "Bytes":  1337,
+                      "SHA256":  "365F3574ECD23A6D8D58C7A70C22A082FB0AF400B1AE7C74AB4E61330F4BA65E"
+                  },
+                  {
+                      "Path":  "start_single_ollama.py",
+                      "Bytes":  3260,
+                      "SHA256":  "840C9CA73176D79D6790BC4C255A8627DC2477B6281D300910C9603B4E56D778"
+                  },
+                  {
+                      "Path":  "statement.txt",
+                      "Bytes":  55,
+                      "SHA256":  "F5CE6ED8B99B226137FD15791B4BB47D4B54A8770937374610BF66E391255884"
+                  },
+                  {
+                      "Path":  "statement.txt.sig",
+                      "Bytes":  294,
+                      "SHA256":  "CA0BBA2B5E20C8640E6083035053187A6FF1C66E6D1FA47AB6094C4466DC2D16"
+                  },
+                  {
+                      "Path":  "sweep_unindexed.sh",
+                      "Bytes":  3621,
+                      "SHA256":  "92D52A6223F73AE95B8D1C10343DF7FEBEDD929C844CA8990B3A266DE6FE4188"
+                  },
+                  {
+                      "Path":  "SYSTEM_SEAL.md",
+                      "Bytes":  814,
+                      "SHA256":  "3FE6AEDB82BABDE057A9D5D99FDF1EA1C7F8CF2F28B905D3ECA67280A365549B"
+                  },
+                  {
+                      "Path":  "system_telemetry.py",
+                      "Bytes":  662,
+                      "SHA256":  "94F98565677ECA0E52F1433B2800AF6D200596687109B9A350E5E9A69B839ED7"
+                  },
+                  {
+                      "Path":  "termux_daemon_manager.py",
+                      "Bytes":  1284,
+                      "SHA256":  "C3CC02EFFF6BDA720C75C056FD7830EA94AB53044F926E12BA206AC3712395BF"
+                  },
+                  {
+                      "Path":  "termux_ready",
+                      "Bytes":  2089,
+                      "SHA256":  "B8F1F8EEE6F7924809D1CB596131894678C87AC54A30FA8A41D0E6F23B0263BB"
+                  },
+                  {
+                      "Path":  "termux_sovereign_daemon.sh",
+                      "Bytes":  819,
+                      "SHA256":  "3DC78BD770D7652EB98F933EC219AA5A7E836B7732055C3A3D38080BF3C8F00D"
+                  },
+                  {
+                      "Path":  "test_backup.txt",
+                      "Bytes":  0,
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                  },
+                  {
+                      "Path":  "test_crewai.py",
+                      "Bytes":  355,
+                      "SHA256":  "66547D26344F1BDF4C3E4EE439A15A5C5385D6239DA34A786663646B5AF1A481"
+                  },
+                  {
+                      "Path":  "test_crewai_local.py",
+                      "Bytes":  3062,
+                      "SHA256":  "CCBB1A4F94F45C466D61598C267C65696A3A461BE7CCE9741AC845037F71C15B"
+                  },
+                  {
+                      "Path":  "test_openai_crew.py",
+                      "Bytes":  2452,
+                      "SHA256":  "CCF878B40FE7A931869F876BCF8925BF9FAF019F9A9A7089880436700BF63FD8"
+                  },
+                  {
+                      "Path":  "timeless_harmonic_proof.json",
+                      "Bytes":  602,
+                      "SHA256":  "C2145096111005322891EBF5A2ADB6674C80F30C034AD64F81BF828F5A002FEB"
+                  },
+                  {
+                      "Path":  "timeless_sovereign_identity.py",
+                      "Bytes":  2640,
+                      "SHA256":  "2B23A5B41B11651CEAE5709E427FFADD1091D6729ED0EB4EAE7638FCB1EE7EC4"
+                  },
+                  {
+                      "Path":  "timepiece_arcsec.py",
+                      "Bytes":  1216,
+                      "SHA256":  "7DB505085FF29B0E67B3E789EC22256E42183AB35A3DF7CA403050A54854D419"
+                  },
+                  {
+                      "Path":  "TRIHASH_PROOF_ATTESTATION.md",
+                      "Bytes":  1136,
+                      "SHA256":  "C2B1DE4FCC001AEBCD3CB368B551CDFC1DE51E8AADC571D88676099FACA107C0"
+                  },
+                  {
+                      "Path":  "triple_omega_sovereign_matrix.py",
+                      "Bytes":  4383,
+                      "SHA256":  "ED77D08403BFF5F715560AFBF41B4D5734DB918B89471F671CF43A5D02595778"
+                  },
+                  {
+                      "Path":  "truth_value_tagger.py",
+                      "Bytes":  1658,
+                      "SHA256":  "F5FFE448B730E964136B2D83A8881BA5191F1EFD56A218C3FFC1E055FB30689E"
+                  },
+                  {
+                      "Path":  "update_target_repo.py",
+                      "Bytes":  1497,
+                      "SHA256":  "47B446FCFFF5505C7C2DE824240E69061C427A32B40FE75DFAA04F8BEAE264E3"
+                  },
+                  {
+                      "Path":  "usbraw.py",
+                      "Bytes":  240,
+                      "SHA256":  "716C1D96386A42F2099DD03AF043B124FC39C7DC2FB858E00A1EB3D75053D2A6"
+                  },
+                  {
+                      "Path":  "use_cellular_ip.py",
+                      "Bytes":  1491,
+                      "SHA256":  "1501E2AC69643073E642BB03D1A16012444256C188A9D367D8AD5CAA50271652"
+                  },
+                  {
+                      "Path":  "verify_external_connection.py",
+                      "Bytes":  1190,
+                      "SHA256":  "925CDE94EE621574A931CF2525949BF8A6434EFB221E9863937115A24A245289"
+                  },
+                  {
+                      "Path":  "verify_proof.py",
+                      "Bytes":  1875,
+                      "SHA256":  "A12EA4A2EDF52549F4788E611E808615D238F94CED4C476CFAEE3B3D59F126C3"
+                  },
+                  {
+                      "Path":  "webhook_alert.py",
+                      "Bytes":  539,
+                      "SHA256":  "E38D5B15F441771CA96E9EDCBBC2869FBD0093A4FFFCB764F8B0BDBA9B974A2B"
+                  },
+                  {
+                      "Path":  "witness.py",
+                      "Bytes":  599,
+                      "SHA256":  "B102B6C0998DC184701ED92C183CAB1F856F692AB1BA96D1FBA52F8DE496C0C6"
+                  },
+                  {
+                      "Path":  "witness_tag_stream.py",
+                      "Bytes":  2273,
+                      "SHA256":  "14385D2CB0C6C2E12CE4E5CCEA778AD6E24F005E2C9E86FAE0F5C05688C93A6B"
+                  },
+                  {
+                      "Path":  "xyo_event_ledger.json",
+                      "Bytes":  3407,
+                      "SHA256":  "6181DBCE567E7A6485A27DBE8861DEA2DAA47DFA78C3BB79DC2BD8715848E7DB"
+                  },
+                  {
+                      "Path":  ".github\\workflows\\astro-sync-deploy.yml",
+                      "Bytes":  1874,
+                      "SHA256":  "B2166A0439F7CBDFCC26CEAE8BB667D0A04C0A67A6BAA4B04CEF67E9686F2168"
+                  },
+                  {
+                      "Path":  ".github\\workflows\\build-firmware.yml",
+                      "Bytes":  583,
+                      "SHA256":  "CBC3D76A1D4950DACAB75BE0286F8BB3D10DC5AD3308C363210FEB3E78C4B9D8"
+                  },
+                  {
+                      "Path":  ".github\\workflows\\sovereign_seal.yml",
+                      "Bytes":  841,
+                      "SHA256":  "578D6873503993698488C95F41C247A56ABA2BA19FD479FB8C3A6A8B62565BDA"
+                  },
+                  {
+                      "Path":  "04_agents\\gev_crew.py",
+                      "Bytes":  1155,
+                      "SHA256":  "8215F1921931433EF11D06C5FB6F4475FD45B0A4AF595DC9D25230CA82F66D8A"
+                  },
+                  {
+                      "Path":  "04_agents\\sovereign_1024.py",
+                      "Bytes":  1432,
+                      "SHA256":  "F2126CA5C049BC11C57512D6B0F4865D2DF5407DA3637ECE773E3E2E3B50E13C"
+                  },
+                  {
+                      "Path":  "crewai\\__init__.py",
+                      "Bytes":  2747,
+                      "SHA256":  "ACE77E27DAF1626E0447BCD816A72A7E47B8F23B3F06BF2141CE9497C0479A3A"
+                  },
+                  {
+                      "Path":  "crewai\\__pycache__\\__init__.cpython-313.pyc",
+                      "Bytes":  5551,
+                      "SHA256":  "0D550B1109EAB39918D5DA621B77B99CB612E4CD4AB39F2752593D1258EC8378"
+                  },
+                  {
+                      "Path":  "deep_seekN\\ATOM_TRUTH_MASTER_NEXUS.md",
+                      "Bytes":  1250,
+                      "SHA256":  "C49DA732593EF5FA651F762D8B1ACFDCE88EA2729909C34B88A0C938145B86A5"
+                  },
+                  {
+                      "Path":  "payload\\agents\\payload_handler.py",
+                      "Bytes":  332,
+                      "SHA256":  "DEC31362A6A36E8974295CE467F5F7A6DFF692C2F5C2D3BE206A4DB405BCCED7"
+                  },
+                  {
+                      "Path":  "payload\\firmware\\sovereign_core.bin",
+                      "Bytes":  40,
+                      "SHA256":  "F94D4475DED8D76A26F53FDD0549F934DD0969E69892082D991B14764FDD3DBD"
+                  },
+                  {
+                      "Path":  "payload\\state\\lattice_payload.json",
+                      "Bytes":  286,
+                      "SHA256":  "3E2DDE7FFDB6EB7845AEAABB24979FA3209C2D761FB3911B035143FBB59E58FB"
+                  },
+                  {
+                      "Path":  "public\\fonts\\atkinson-bold.woff",
+                      "Bytes":  23780,
+                      "SHA256":  "F0DE8CCB0AF6E50FD1B51D50D5032C6824ADC0F1B435345919FCA1D9B72B3623"
+                  },
+                  {
+                      "Path":  "public\\fonts\\atkinson-regular.woff",
+                      "Bytes":  22792,
+                      "SHA256":  "B51D2E16226A56E304AB9BA67D22F504AFC5BDCEAB1CAEFE386063A26EE4BC0B"
+                  },
+                  {
+                      "Path":  "src\\kinetic_recycler.py",
+                      "Bytes":  1928,
+                      "SHA256":  "E3727623146EFC26B2CC511DB2E77336FB1F7E018FAC023F7A0F806A8C148DA6"
+                  },
+                  {
+                      "Path":  "src\\swarm_grid_engine.py",
+                      "Bytes":  2961,
+                      "SHA256":  "0E96FD70FF6906487422099A24AFB3B79D6D6FBE0474648FB9D3A7533A545917"
+                  },
+                  {
+                      "Path":  "src\\sync_engine.py",
+                      "Bytes":  1444,
+                      "SHA256":  "74E65718CCDD0C303C7C97A97057A153BBDDAE661D3769797D073D483C65A7F9"
+                  },
+                  {
+                      "Path":  "src\\assets\\fonts\\atkinson-bold.woff",
+                      "Bytes":  23780,
+                      "SHA256":  "F0DE8CCB0AF6E50FD1B51D50D5032C6824ADC0F1B435345919FCA1D9B72B3623"
+                  },
+                  {
+                      "Path":  "src\\assets\\fonts\\atkinson-regular.woff",
+                      "Bytes":  22792,
+                      "SHA256":  "B51D2E16226A56E304AB9BA67D22F504AFC5BDCEAB1CAEFE386063A26EE4BC0B"
+                  },
+                  {
+                      "Path":  "src\\components\\BaseHead.astro",
+                      "Bytes":  1703,
+                      "SHA256":  "19C40153153D824E1B2AAC57B6138F7DB27EFC9AFDE8C5D760B3F8F967ED8101"
+                  },
+                  {
+                      "Path":  "src\\components\\DirectoryPage.astro",
+                      "Bytes":  904,
+                      "SHA256":  "A4191E161A3B1C2DA14C4D7A6D77996FF9070C227DDEB12C2E0A242F6CA07F3C"
+                  },
+                  {
+                      "Path":  "src\\components\\Dropdown.tsx",
+                      "Bytes":  1217,
+                      "SHA256":  "33C873495CD84DB66490884FACFB8512093ED6F66810488A164CB3A3309568F5"
+                  },
+                  {
+                      "Path":  "src\\components\\Filters.tsx",
+                      "Bytes":  3042,
+                      "SHA256":  "802CB2EEA62AEC9DC18D506335680C3CE32D7BDC31870057EA8B5BDDDE0B9D4B"
+                  },
+                  {
+                      "Path":  "src\\components\\Footer.astro",
+                      "Bytes":  3731,
+                      "SHA256":  "0A910E049B8E83535F914C6578083FC1BA4EE6AC4228C3C5ECAE1DA2709A7375"
+                  },
+                  {
+                      "Path":  "src\\components\\FormattedDate.astro",
+                      "Bytes":  412,
+                      "SHA256":  "17BD4C9BE0D476D16B082A88547878C49A097906AC64F08445F993F836F9B311"
+                  },
+                  {
+                      "Path":  "src\\components\\Header.astro",
+                      "Bytes":  1971,
+                      "SHA256":  "0F15D05C31821D34554B3017602162EEE98F13EE44A92C210BAD5E3DD7BCAAB2"
+                  },
+                  {
+                      "Path":  "src\\components\\HeaderLink.astro",
+                      "Bytes":  529,
+                      "SHA256":  "4B910D2BBD85774E3B6E65E201D5A8B7E4F996427FD1F2046C2EA100D61411D8"
+                  },
+                  {
+                      "Path":  "src\\components\\ui\\accordion.tsx",
+                      "Bytes":  1994,
+                      "SHA256":  "9342187B744B0BEEC6300632266EA135D7C70E864DCDE12285BBA118FDDCD8CD"
+                  },
+                  {
+                      "Path":  "src\\lib\\paths.ts",
+                      "Bytes":  462,
+                      "SHA256":  "140E387806B13A0CAE4C1927C8BC795069E3D33F1A148C12F97A8EAD3B6DF5D2"
+                  },
+                  {
+                      "Path":  "src\\lib\\utils.ts",
+                      "Bytes":  170,
+                      "SHA256":  "6EBF3250FC1D89508954F928FF651AF8BD54ADEBE58C413B25374FC460909847"
+                  },
+                  {
+                      "Path":  "src\\pages\\contribute.astro",
+                      "Bytes":  1199,
+                      "SHA256":  "64DE8CE9BFC05680DF5218C4ED754BB7DBF4EA6F42ADD109884C07A00E08641D"
+                  },
+                  {
+                      "Path":  "src\\pages\\index.astro",
+                      "Bytes":  1912,
+                      "SHA256":  "9F78509BF07831A63C44925D9EE37352CA12D3B97F5C221796315A17B3742F36"
+                  },
+                  {
+                      "Path":  "src\\pages\\blog\\index.astro",
+                      "Bytes":  1926,
+                      "SHA256":  "C3AF4337CEFB3F5FD7BBAA98583302B568F942FD4E1979C81175629818218363"
+                  },
+                  {
+                      "Path":  "src\\pages\\directory\\index.astro",
+                      "Bytes":  1927,
+                      "SHA256":  "58826530B75C89B32617F7F7006F2B99FBE40323FD2B5F1CD45BEFD177495BFF"
+                  },
+                  {
+                      "Path":  "src\\styles\\global.css",
+                      "Bytes":  5026,
+                      "SHA256":  "A2590CF14CDDBE874004337D34DDD6F1DA407E71E053108745166C8279E12B8F"
+                  },
+                  {
+                      "Path":  "telegrambot\\bot.py",
+                      "Bytes":  913,
+                      "SHA256":  "9DE0B371E657A1AC7C8D874E8818C9FCEB005D85B5EB2FBE5CE7131FFA946460"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent1.py",
+                      "Bytes":  207,
+                      "SHA256":  "DBB6857F3DF7E5774D2EE38DB07E1848F6CEA380D9F8217E4FB7F697AC788CBA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent10.py",
+                      "Bytes":  209,
+                      "SHA256":  "C91D6A81E395982901530E810633E7B8DEFAB41918F90CDD9FA3872BE144B478"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent11.py",
+                      "Bytes":  209,
+                      "SHA256":  "A0CF56FC0BE89938DBAB75A36D123489AA9F231D8624DC6E33C3194CC9891C8D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent12.py",
+                      "Bytes":  209,
+                      "SHA256":  "C4E7BD43BAE1DF4613F95BDB6EE9D48BCB9B3A4DD795A17347A3DAA4D8A3826D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent13.py",
+                      "Bytes":  209,
+                      "SHA256":  "70FB2BDB13BA2FA7B2FF8CF8FDEF1AB6145D6B52EEEAFF1C37D1BD15A14654DB"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent14.py",
+                      "Bytes":  209,
+                      "SHA256":  "08FD10A4437491D57C59D286DB917694B49F8AAFF600F0209B1D814C2100C838"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent15.py",
+                      "Bytes":  209,
+                      "SHA256":  "A5C50F80124B9DCB05800C1507FB4BCE848FE2A56E7E6A9046381661F935E256"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent16.py",
+                      "Bytes":  209,
+                      "SHA256":  "1E71741442B3E4F3D4A74E8ADB9EFE613150F8E90069D76E8CE8319802BDC74D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent17.py",
+                      "Bytes":  209,
+                      "SHA256":  "12A29BD83EF345B5E18B4E1D2875E2A1C38F1C86B19909F2BAB6F4522FA44192"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent18.py",
+                      "Bytes":  209,
+                      "SHA256":  "1CE3F461500B49BC3B4EB2D21FBE79A05DE2D47C6C7494ECB81698CA49849D56"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent19.py",
+                      "Bytes":  209,
+                      "SHA256":  "99C7F7C87EF60E6499F2C42FDDA380AC0031456CECA0E02BB57FE8803D40053A"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent2.py",
+                      "Bytes":  207,
+                      "SHA256":  "F75B1CE58A730F68CBC46D3EE1AEF6F46616421B46628CFEF96823CAFB0DDAAA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent20.py",
+                      "Bytes":  209,
+                      "SHA256":  "AB765233FBF18CE095E9025663B34B9527E923D7E20D0828A08097E2E33865B9"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent21.py",
+                      "Bytes":  209,
+                      "SHA256":  "FF7AEC4B63B86C03ED7735FE6AEBC1C6D3B5E43213D9A545F362C39CFB715238"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent22.py",
+                      "Bytes":  209,
+                      "SHA256":  "E4048D79910855A6EB21A5CDAC97C6FA267902636196EFBFE8C93094BF09C07C"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent23.py",
+                      "Bytes":  209,
+                      "SHA256":  "9D37308CC925B6031D87FE42DC74E7E91D27588A48169DCC57402CD215E0D5AF"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent24.py",
+                      "Bytes":  209,
+                      "SHA256":  "2CCB4E87A62BA2B21CD9E3B8221D3B3588809419E04EAF8C8306D7A554D6F0E4"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent25.py",
+                      "Bytes":  209,
+                      "SHA256":  "8F6F614EB8C6E54462D967B754AB6F2E9195D10B024362487B9ACAEA1CFDE163"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent26.py",
+                      "Bytes":  209,
+                      "SHA256":  "683566D04D428D62458E97E1F8A6CF72684011E52A5DE9858F83BCDC2376AF82"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent27.py",
+                      "Bytes":  209,
+                      "SHA256":  "4DC87591933F2CB3D3368E9B8137DA80EA43DA95FA20E918CA45CAB8EADE3984"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent28.py",
+                      "Bytes":  209,
+                      "SHA256":  "C49CF647931E33FC22DA50247B4716B5F35971E6A4BD2F0DE0BB8624587F4D43"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent29.py",
+                      "Bytes":  209,
+                      "SHA256":  "B2263ECE0A78952A4E048FC59E0E2D21A8A70830998526AADAFD4CD7001E8829"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent3.py",
+                      "Bytes":  207,
+                      "SHA256":  "0E59CC8AA15AE525C726BBFED235CA739B0A3D99C176BC0A5507FA03965015B4"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent30.py",
+                      "Bytes":  209,
+                      "SHA256":  "B92F941E12BC5543724F4DC252F713506E4456536F3E0A32164EE7F0195F0F27"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent31.py",
+                      "Bytes":  209,
+                      "SHA256":  "F837A558B57F33F7AF2A76AFD185C1C47E3A3DBAC285CD503B3D109CF21DFC45"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent32.py",
+                      "Bytes":  209,
+                      "SHA256":  "ED1507E9AAA2D92A93A3A587ACA9C320DD2B7D414900DBBCD82C11FD3F5BBDFA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent33.py",
+                      "Bytes":  209,
+                      "SHA256":  "33EF00B1CCD640B3EE4BF6B9250F8C0F01D464E57FE0BED003D514DE62EB52C3"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent34.py",
+                      "Bytes":  209,
+                      "SHA256":  "66174F70752BB4E9ABBCD156AF42ED92C772EF9E16288011094A1AA016CCA84F"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent35.py",
+                      "Bytes":  209,
+                      "SHA256":  "DA13A7F744989F79DC2980C426081D1B8C681F880EED8A4BACCAE064EEDE4A6E"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent36.py",
+                      "Bytes":  209,
+                      "SHA256":  "EE4E0488136EF25BB6B2FA32EA1D2898B7F955E19E6F57EF82BD51048F4468B4"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent37.py",
+                      "Bytes":  209,
+                      "SHA256":  "DA44E0BA977F54591B6D9B9CCB5D7A34B3FC421C7ABC19C2A27C6711A4445503"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent38.py",
+                      "Bytes":  209,
+                      "SHA256":  "0200D8AB985814C8BA9E2F96ECF23603B9B72F0850DC44BFE2F7CA022EC9DBBA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent39.py",
+                      "Bytes":  209,
+                      "SHA256":  "8240CEA53203679E1DCB3A9F9081FB61AB4C23EBBD18D31662C8D3ED97EDA95E"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent4.py",
+                      "Bytes":  207,
+                      "SHA256":  "1B2AE902000FA9A418D8B858004C0FA1989277516254D420E29AB14B8D908247"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent40.py",
+                      "Bytes":  209,
+                      "SHA256":  "22FC972ACBF27D63A50EABAD2F90781D6C32D179FC12520F708D20FE2B72E72E"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent41.py",
+                      "Bytes":  209,
+                      "SHA256":  "F49DD0561E864A3AEBDC6C55B17DC8317DDDB939DE49EB7DD9E003B184AA2647"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent42.py",
+                      "Bytes":  209,
+                      "SHA256":  "B6AFCC6514B26F79F3B62864A1355E571BE0AD83F0B6243AE5950541BBE97E18"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent43.py",
+                      "Bytes":  209,
+                      "SHA256":  "D7E9C2ED56A6146AE82CC875191FECC2DF05F1367EFE9B64A7F2CD678D6BD1C2"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent44.py",
+                      "Bytes":  209,
+                      "SHA256":  "0AF758D91A64D63A279D2ED7680B72D945CBBA80CC566AC199C5C11F272F33BC"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent45.py",
+                      "Bytes":  209,
+                      "SHA256":  "73ECAADD24D400F6F77723CACC669E43B0D68D58C1422F27F7AF920048C22389"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent46.py",
+                      "Bytes":  209,
+                      "SHA256":  "45022A45252366FA3958422FC029E74FC43F0153F3F41D7443D381ACFC104287"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent47.py",
+                      "Bytes":  209,
+                      "SHA256":  "408DDD43881FBAAA717EE29948ADB313E078BCD77AEEF24F60AD8D00EC6563A6"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent48.py",
+                      "Bytes":  209,
+                      "SHA256":  "FD8AF533AD09469A56DC15F9FAB3097C2787351E02F1FB120C2895BF0000D72B"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent49.py",
+                      "Bytes":  209,
+                      "SHA256":  "B39C58DB4891B27AE59C4CA491BF58F27E0633EF77AEFD82986C2071D5180A34"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent5.py",
+                      "Bytes":  207,
+                      "SHA256":  "EE241549802C6F28B0462F1D749119F7040E3A405517D06C7DB450A3F49DE4DE"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent50.py",
+                      "Bytes":  209,
+                      "SHA256":  "A3017E473DA322DD6EA307CE7E7C73260559AF2EF6E6627E4A16AF66E2B90A86"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent51.py",
+                      "Bytes":  209,
+                      "SHA256":  "82A1D4A4399BBEAAA00289C77CFAE30A4DD97E1E7741BFE2997148855B785F81"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent52.py",
+                      "Bytes":  209,
+                      "SHA256":  "99B5FED6BD909C4D7393683FECB68BDC5373D2A062672C064211E1229E1C854B"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent6.py",
+                      "Bytes":  207,
+                      "SHA256":  "64105DAFDABE8529A60C0BE4E3AEC1F9A32F9405CABBB08ABB51F17CFC1B4AB4"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent7.py",
+                      "Bytes":  207,
+                      "SHA256":  "172CF7B1D793E0A981B678197515727988650A629EC36AA4686F0B05C1E8D719"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent8.py",
+                      "Bytes":  207,
+                      "SHA256":  "1AF3157CFAE1EB951F94C1397ACFDE2F72C48A676A96CD316403718370367912"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\agent9.py",
+                      "Bytes":  207,
+                      "SHA256":  "A5BB46809A6626953F7B02F1B9068A10DD53923D7B475363FF488F55FC479D81"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__init__.py",
+                      "Bytes":  0,
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent1.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "9454E1B333DAF30153E800BB92F672B7CA24A69AA71F3AE7DDBAE04487329FE6"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent10.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "0CDC2CABFC57267B4025C52680D39C711C086BAA2654D979E2E5AF0DF1F27391"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent11.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "FE966E9FEA8399BC2C96F0B80993EE39C31A49E33AA3A86B82452DE62FBDEF1A"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent12.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "FD38EB3DF19E0C49AB9DEF9439040DCF065563FC461DD29AAF22EBA1FDE3B52D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent13.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "BA46E1F2FEDCD90981698E782B4C7E37E9AFBDE3D2DED18CD4E6465DBAE1A0D3"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent14.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "0696B2F81948F89347F84AEED8ADAE0571F2D3418B11C50C1E85FA559DC77BD7"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent15.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "A5473C4CEE366C1CCA6E22EFC6C0936274BAC5D3FEA31C6968C80E011C06290B"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent16.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "B179D8840A56B1F4DF7980F68F4C75CBDC7DED5129FF0B5A96EB4DD1AA19EF15"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent17.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "DA9BB9A651938DA2A68A302ED259F96C0A90F3AF823A2207D222DAEE28F0745D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent18.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "ADA8391E0FBCE2B8EAA57ECA23F1EDD50FD3EF523955FA011AEC4A05A6DACEBE"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent19.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "662D1304FF46DA8EB32CE57AC3C5361A13E001AFF00AB5AEE7F554895F3664AB"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent2.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "FE7AF6AA5173993C96E65130D1EE3E5EC912D9BA93DF0C41F89B766CFA72F899"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent20.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "B97B6772A8B42452F375A85288C0D44B32B18C3271873E28111712F23932C439"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent21.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "E37C85796DD33892868E524CC1F46E8560A7D041E4152CB14B56BF0E0DD62731"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent22.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "F06287578F070B15AC6704C0E0A8157355FFC5C3BFD000E52B00E06C88EDA52F"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent23.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "B3E0501BC022781A438D05CC176E6D259BF220E3D38983F6E941ABA1A3668404"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent24.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "2A0A2053CD307C46F921B3366F46AE4F5943C8274EBC329BC5B83C8AF1996996"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent25.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "CFB00746C23F6E2DE2D9B47F23BB30B7F9EBA035F8FD1B5332ECA0C2C5F4E2EA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent26.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "BF4E319E394F0A754EE8DC83071C1CD4E21EB3425537123CD912F6F3BBF27A2D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent27.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "B4E453DFB3E6F762DD75551970F5900F7B1F3641392DBA17EA580C78C20C909C"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent28.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "8A8B4B557CAE7B22B6C4D38D0E30712E01FA2373917CAEE9DF35E2E6469B1406"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent29.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "9CA15041F1FB4E445796CEE5A69FA307AE44C2A6D8CD43378C1FF7131F4C6C79"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent3.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "260FB06335AA235C83C232117CCB102077952DD809B9E26C558ED87094E7AB30"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent30.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "E27CD8C342A98082F340FD34D2C70120BD1AFB826726CE1072F2590E41B33E36"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent31.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "0516D6E7CFAD541A80675A296A46E7BE8EF476F39CE9906F53F61F9C94B30786"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent32.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "2C526CCAACC76A4B1881A0EDE865E9A9B2ED410C3479C521FD93131D9DE7DB7B"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent33.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "E42B5BC898D3B40069BCC3D3F2033A24B6D82D8FFC6B2A03BFB0F0FB69CDC93D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent34.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "D9A959962604F006702886D50DF753F0AB74E217B30E8B9D1B8EFA2748C1E52A"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent35.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "84D1EF24440DE24B6522A4C443194483B24E56825AA577788ACBA3CA2D992AC3"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent36.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "3A91CF0311F775CFB143631CC885542A32540930DF25DFC89059AEFC0A53366F"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent37.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "AB43452D04DF27AE94448F152FC512C31D0D7DC6C90F62DA7C9C29C713A0EAA9"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent38.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "750F800DFCB98BC61506DF1B780DFE1BC9C37DBFE856A01DBAA8297E979BEC10"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent39.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "5A44E8EE5B30366154D2A08B9C62B50DCAF8E4FD09E56415BDFB97510CF6E17D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent4.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "E49895ECDB7ABFA5D2B7C839FC14ACB599CA3113B1F6EEBF94863B59EACBAF61"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent40.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "F9F446E1A9827AF420329976BEA179334CA10E37E134925E96BA2ABE059F5488"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent41.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "8076DC6945C6C7FD49A1E7319A53BF3044A2B9B5D19C99D53C0BB912D1E49CB0"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent42.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "CC96657A318A5BD8ABD3A67AB562FE26ED362E0780B7381511038C357F2AC63D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent43.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "AF68532548B8C878E9687B0678D679EDCE92CD8C06EFE29A3498521271976A42"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent44.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "425D4FAAB3FA3EE59D868F2E1CA59BFD76BD1AE0C36AB1D80447EC21C29B18B1"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent45.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "E2AE67FE230D4474F85C7CB45AD35E97A3557D7415A9A1441A013F8DA4297A43"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent46.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "CCBDB4E235D8B31FF792329F6EE86D3F4614F9249F10C9453A7B928BC9A3F3CD"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent47.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "77B1451D819CE9ED2FAAA062C27FD6D25B4B387BBA22B42300F64137515F2E37"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent48.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "C7F45D99E8822FA283DA7E9B25732409843E8D711D6ECF2E805E353DC47B492C"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent49.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "870C995D44080BE2925E96FE343DE530077C40DEE583F580921EF3C646ECC0D1"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent5.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "9BA7810217070BA7CEF792B468E2350D31D18FDFB59CAAB09477F8924797DCF3"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent50.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "9B1A321F15C5E04BD8A2F6897B629A2E71D7B0263F2BF341B9FDDF1BA07ABCAA"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent51.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "2FC80B32BB96DC384B4D75CCF26BC4E838790106B553D1BF85FE602B616D9F58"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent52.cpython-313.pyc",
+                      "Bytes":  638,
+                      "SHA256":  "FF643368CABB07998BEF0EA1BA611DB1A85FA4F86B7CD1C1B87D6815B85F39EC"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent6.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "96159613914E9FE92B9130C074AFEFDC5E991A099AD401A9CBE2C4DC2E22895D"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent7.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "2E27604D6DDC5E803B56335BB3ED35D8F8D01AF6CCA9BA50F58E23011130C5F0"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent8.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "AD6D8E163B59EA57DAC93A1758DAD9AAFA4FAD0CEEF60EEECD701628FCB6DA94"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\agent9.cpython-313.pyc",
+                      "Bytes":  635,
+                      "SHA256":  "962C80B10C1310D8455E29596119AE13A07D779799226D4084ED16D0ED4E013E"
+                  },
+                  {
+                      "Path":  "telegrambot\\agents\\__pycache__\\__init__.cpython-313.pyc",
+                      "Bytes":  180,
+                      "SHA256":  "545294FBABF527F599391E120A69732FE5890638F33A210AE17BB7BA17B72B91"
+                  },
+                  {
+                      "Path":  "__pycache__\\esp_agent.cpython-313.pyc",
+                      "Bytes":  3049,
+                      "SHA256":  "730E26D8B42B5FA4056B12A3D217B4E3A79DF3B7D5597188D85A32D9EDF6E33E"
+                  }
+              ]
+}

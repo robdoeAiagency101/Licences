@@ -1,0 +1,19 @@
+﻿=== NGĀPUHI TĀNE SPIRAL FRACTAL MERKLE LEDGER ===
+Target Directory: C:\robdoe-Inc-Charity
+Total Iterations: 11
+Final Root Hash Seal: 00a86f18356462322fa163985333c4d5b3f6c8920573ade03166cb070bf65675
+--------------------------------------------------
+Iteration 1 -> Z: 66718525.7513641 | Hash: dc6206ead269ba9846fe8ff2b3db5955dfa9c2358a35eb2f1b90d21182f79c27
+Iteration 2 -> Z: 4.45136174515395E+15 | Hash: ec71cca6ca1b1e116d6dd2162d0596bd2f715afb9c36e001d0156ade51798b75
+Iteration 3 -> Z: 1.98146213862201E+31 | Hash: 1e16555c7ea387da89026452ffec46e10506eb10cb655c62608d988f348321aa
+Iteration 4 -> Z: 3.92619220679249E+62 | Hash: 5dc6475755084b655932a8a3229c3c9a12da01e3f3fdbc71d79d915f0a9722d3
+Iteration 5 -> Z: 1.54149852446781E+125 | Hash: 5fa2cb376b3f09202935e70d583358333fa420df1863685711189537dab65602
+Iteration 6 -> Z: 2.37621770093644E+250 | Hash: 203bb613f754338df726eef4dbac6b36aac5f94e48ab5c7cf2fca015cbfe91cb
+Iteration 7 -> Z: Infinity | Hash: 91e121d504ee39a6da44e9384f8bddd8bce2bd15f6e44bf9b3d43ea90e90c033
+Iteration 8 -> Z: Infinity | Hash: 34df9041d6a5bab73af8a57ee99cd9198d290806e41214b23582219a8bf137e3
+Iteration 9 -> Z: Infinity | Hash: 668fc1d5fb753e1fb6dfdf8c011c43713195b0d3be3028e014bac96a860d3852
+Iteration 10 -> Z: Infinity | Hash: ae3499ba61be172a5a348536548c99992e47b2dcb4e0307c647a97acab16d9b4
+Iteration 11 -> Z: Infinity | Hash: 563cf797881bc9e299eea23b40810b28e846653b4428d36d9bd469832049cc4b
+{"timestamp":"2026-11-10T08:36:45Z","status":"NGAPUHI_SPIRAL_MANIFOLD_LOCKED","enclave":"robdoe-Inc-Charity","vector":"Forward-Only"}
+{"timestamp":"2026-11-11T06:07:22Z","status":"NGAPUHI_SPIRAL_MANIFOLD_LOCKED","enclave":"robdoe-Inc-Charity","vector":"Forward-Only"}
+{"Operator":"Eric Hadfield","Entity":"ROBDOE PTY TLD","RootHash":"A8F87A2DCA368ACD88F12D65EAFC82FB6598DF48A08DFF5FF1BD3DF422CA1EE7","Timestamp":"2026-11-11T20:04:58Z"}

@@ -1,0 +1,1096 @@
+﻿{
+    "timestamp":  "2026-11-15T13:56:01.243Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "total_ledgers":  70,
+    "ledger_manifest":  [
+                            {
+                                "FileName":  "1quint_macro_micro_loop.jsonl",
+                                "FileSize":  432,
+                                "Sha512":  "9349BA4CCD0768C8FA4674CA6F59910A443C21ACEBF3F5E51DE76DFB0C7A21540F5014EA6EF35198CD5896313B5A0098DE858C732D1D6CB8D7BF64EA3BE07727"
+                            },
+                            {
+                                "FileName":  "alignment_tight_verification.jsonl",
+                                "FileSize":  307,
+                                "Sha512":  "18334E25BDF3B578733FE3830FB75A7CD0388D9681CD1F5D8A741706C9933185CD104DFD715598FB594D5A612FB2657F623D3E1FBC72CDF831F92CC7843BEEC5"
+                            },
+                            {
+                                "FileName":  "all_25_domains_onchain_proof.jsonl",
+                                "FileSize":  931,
+                                "Sha512":  "153CC0C96AF40B11ECE2901C97E7F6489CFAF74FBA445267E2FB7A5C442C8898899446B354687A78F5BA5F22193537C99F4E969DF2412C1C1AD7958B3D971D1B"
+                            },
+                            {
+                                "FileName":  "atmospheric_genesis_anchor.jsonl",
+                                "FileSize":  725,
+                                "Sha512":  "56FBA286E5A5E01A52B36F0B01F0F44896888CE46DB3BEF12795EDDADCABDFB7B2E5FD530DA9F7E67DD4014E117B54E44286B399657F6B32D62192058A88C58C"
+                            },
+                            {
+                                "FileName":  "chain_ledger.jsonl",
+                                "FileSize":  2118,
+                                "Sha512":  "34C558090DAA038D80BB45587C6227F70B2A60B12201B88C91D7787C1943A1F5C0BC48FB98A5D3C89373812450212697CBCC53A0F99DAF34AE50370A518B4C6C"
+                            },
+                            {
+                                "FileName":  "chon_sovereign_grid.jsonl",
+                                "FileSize":  2567,
+                                "Sha512":  "15623DE4EC277B702C4572C7BC9682236C44610798C39F1B1BD0B0D90486AC04100E6919C978D005C9D3E9E163A1FE6772AED4A47A8995BBD075F5CB0068AB1E"
+                            },
+                            {
+                                "FileName":  "clean_state_verification.jsonl",
+                                "FileSize":  216,
+                                "Sha512":  "DF0993C3BE6DAC74D6301ED0F29E451F32A515890AD74E0FA8160A0F20B743423BF8D3B6B41608C067CA3DBFE3FA23EC9D0E2B6A0D9CE7CD0388FCDFE545DC4A"
+                            },
+                            {
+                                "FileName":  "collatz_3n1_contrajectory.jsonl",
+                                "FileSize":  338,
+                                "Sha512":  "8903ED37DE86BF4E70CB861A356E06E13B47F4C48E93CF93138D4CAE31FF785D8C66C1E7F4E239A8A806C6C2FBD85C17C1633A5F76360DF3F3A74A15BA51FBD9"
+                            },
+                            {
+                                "FileName":  "collatz_amplitude_rarity.jsonl",
+                                "FileSize":  280,
+                                "Sha512":  "AE12F2DFF7B6B14D831F18772A883FDAAE3DFA83CEF24E6EE81E3E4A12429C92635C051330C3FF029173DB268D6CFDE4587BE3C7854C9E177CD7BEF026E2DBC6"
+                            },
+                            {
+                                "FileName":  "esp32_live_telemetry.jsonl",
+                                "FileSize":  368,
+                                "Sha512":  "5E6A43DD50F3ED391A7CF680CF2391ACE7CCB68BB55A6AAB90143A169A4F1AF59DA37C673CAD09516E62188740DE61C3BFB7F57878BBAA91E8986740A7F450DE"
+                            },
+                            {
+                                "FileName":  "evm_witness_ecosystem_ledger.jsonl",
+                                "FileSize":  437,
+                                "Sha512":  "9A7C7DB134FD91CE8C3FEC23DBCFCE2695D148A93AD046DDF5207217D773F54BA8C7A94A6C2C43081D5B578913B82458998059A9BF67616488C49104FBEAE85D"
+                            },
+                            {
+                                "FileName":  "financial_gateway_routing_34_68_218_70.jsonl",
+                                "FileSize":  263,
+                                "Sha512":  "70D7D81738EFD0A032EE14FFBE4FE7FD65AC4CF312E40CA03624DFB5B57BBB1FED91927774894C46585DD5266E9A57638CF71EFE80A43D3B85EBE42AB600446B"
+                            },
+                            {
+                                "FileName":  "fractal_tanne_dreamtime_teleport.jsonl",
+                                "FileSize":  1021,
+                                "Sha512":  "58A19F4137BB11BBD36BC13B887C1DFD783BFB02C6308707B4BD2C529D806CAA535B2447705AE78CE9296B9EAE75A3EF7A1B02335F87E6915E61E10B46F80A0C"
+                            },
+                            {
+                                "FileName":  "genesis_mint_royal_witness.jsonl",
+                                "FileSize":  474,
+                                "Sha512":  "970B06DEAD5CE5845323FFD17F3AD48D825D453A43ABC766A572348284EFB325ACCB4CDCB0A0A96562F60B3026FB4468B3F81760CBD0E018075A7C8381038879"
+                            },
+                            {
+                                "FileName":  "ghostnet_daemon_telemetry.jsonl",
+                                "FileSize":  323,
+                                "Sha512":  "63129B08777B186FBFE5F9DECF8E7288BDC7FB382B98C18FDC470F27102F279B381FC3BD3DB112CF7F69750737CEC69456CD1CD87389A0E14F9B9CFA3817E506"
+                            },
+                            {
+                                "FileName":  "git_domain_tags_ledger.jsonl",
+                                "FileSize":  282,
+                                "Sha512":  "D2B6CAA357359A652EF087BEB811F8962A65788A56B9D5ED77A2B9715E2F8DC21FB771379323A405734A9AA4EE4C7DD0D40624E01E74F99C29DCCCDC9A96803E"
+                            },
+                            {
+                                "FileName":  "infinite_scale_multiplier.jsonl",
+                                "FileSize":  419,
+                                "Sha512":  "70C827D326F0DACA3FA898084C3C3B9868B537FAB95B5CA910236BB0B45C0D8AB2220D6AD64862ECF2269835F7E810B41211E25B97E36E49E939A8CC15270D4A"
+                            },
+                            {
+                                "FileName":  "irrigation_thermodynamic_lattice.jsonl",
+                                "FileSize":  273,
+                                "Sha512":  "02FB34BFAE48650009854ECECB4A166413BB8CD6F799CE26508C1C313DDC7A0BC05DD94B66D20227CB40A684C75A799BB6A0B5F07FF73B941C016FA1A4798EA8"
+                            },
+                            {
+                                "FileName":  "licences_fractal_seal_audit.jsonl",
+                                "FileSize":  330,
+                                "Sha512":  "4AF9ECCB69E3B9BBD69568819E0DB1792CCCCFC717514EEF992B90DA5C423C5E3D0B17A75254D7F293ED2B2DAEE930FEEC845B6EF35CA0FB6296D5056096B35E"
+                            },
+                            {
+                                "FileName":  "license_rhythm_embedded.jsonl",
+                                "FileSize":  618,
+                                "Sha512":  "C1037C730D1352D18E155430C20EF3DCF11A134E5F556255961F5BD275EF53DFEF473F8E3BCBFC9DA3570E789B9AD03C3707EAD477D2E05E5D95A782BDA24640"
+                            },
+                            {
+                                "FileName":  "markov_kdp_financial_balance.jsonl",
+                                "FileSize":  858,
+                                "Sha512":  "6CD075DB830AF63AA3E47F78E5B031D7B4632C2FFBB400D109E8F5C7FD108F43C8E27C1D3B52FB361A1D54D6D2B6B158D3DEBEF7D52FA70ACCC264123AEFF1F3"
+                            },
+                            {
+                                "FileName":  "master_alignment_lock.jsonl",
+                                "FileSize":  287,
+                                "Sha512":  "A710058684EE8E664D88EF1F0047D27088C163FC0B9262B916CFF69B72E2DCC802AACFFBE83464733B88A069701CAC9127B47A9252EFDFB7C1E3032C53E78710"
+                            },
+                            {
+                                "FileName":  "master_root_hash_alignment_seal.jsonl",
+                                "FileSize":  476,
+                                "Sha512":  "38EAE606920D7B4FEF989C80C38E9B4E5844091637B48BD11B3BCC4C5EEDC0DFA6B1B51FF0D147085395D835435022BF2132EBFFD7A582C1FB86FF323978566C"
+                            },
+                            {
+                                "FileName":  "merkle_chain_ledger.jsonl",
+                                "FileSize":  142,
+                                "Sha512":  "3853B1912D3E9826CEAF54B955BE395C35414446FC55A83605BBA400D162C4E7365B4A670F85E5FFC4E9C35E249AD74EE0370A9564FD73366B2AD3682D132D46"
+                            },
+                            {
+                                "FileName":  "merkle_dag_lattice.jsonl",
+                                "FileSize":  555618,
+                                "Sha512":  "79B51F2CC08CDE58F6FE16958EDFFFC3C2C16E159CFB680DC01446E1AB5CCF4443498946861FDB79CD25A1AB67F125783F81A2F98200D7F122D84F474D489B76"
+                            },
+                            {
+                                "FileName":  "multichain_settlement_mesh.jsonl",
+                                "FileSize":  2515,
+                                "Sha512":  "41760DC44ADDC0CE00990EB55E01E20CB2BCA7A5B9BC053700D079F4D063B8F23CD5B48681CE30C245FD479E0A932C1A83685AD2B997604EE58B9E17B37F390A"
+                            },
+                            {
+                                "FileName":  "nasa_quartz_flight_telemetry.jsonl",
+                                "FileSize":  634,
+                                "Sha512":  "467AF7667884E770FF70129911F0E615710E37F8124344728A2F3B6F880396B171C34EBC66D3BEB72DB452ADB9B4E7275AF83720EC162C1182495256224F5885"
+                            },
+                            {
+                                "FileName":  "oracle_erc721_erc1155_shards.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "3E5D7CB7CBC543D63D032D63DBF1BDA1EF37584898D32472D536E299E329D2AA840A28DEBE15A89908EE747BCCE4ECE7511E191759BC1D90BD9163136F4558EC"
+                            },
+                            {
+                                "FileName":  "orchardappletree_sovereign_node.jsonl",
+                                "FileSize":  731,
+                                "Sha512":  "4094CF0F66E2A56E6374693838C8CCD2C56A60E75EFB726A918C7AD0980F128D4F1545AA130D3B8AB0F95DDA38DCF85AFCA699706F06526A5FD24B4D7ADB213C"
+                            },
+                            {
+                                "FileName":  "outer_ring_containment.jsonl",
+                                "FileSize":  210,
+                                "Sha512":  "C1E954E44C3BAF6DF40A5CC668D5DAFDF437C2B6F2825102BCBDD5A5BE7A5AB6C790D89E4B8499E8E486FCF7CBEC60EC1E92802CE9C6B35466F763083FB39BC7"
+                            },
+                            {
+                                "FileName":  "powershell_51_sovereign_execution.jsonl",
+                                "FileSize":  441,
+                                "Sha512":  "B7C8626EA169BC1A4E4AC05DF61CBC3C87CCAF533C4AC19D001FF32E7B898DC2D76A05A6E492536EE7B4265BE80CB436912E758031A3AF9ADAEBCAA8A84988FE"
+                            },
+                            {
+                                "FileName":  "ps51_sovereign_heartbeat.jsonl",
+                                "FileSize":  247,
+                                "Sha512":  "98C407FFAEA926093A2C0DC4117F9B3E8A08E1127425700EF1CAD90AFEC8FEF22697ABDFCF4E3A7431AC2EBEFCB25CAC320B5AD898FDB8169A869A2B31861B06"
+                            },
+                            {
+                                "FileName":  "pty_tld_telemetry.jsonl",
+                                "FileSize":  7274475,
+                                "Sha512":  "4A6004E1FB3764D0C07E5EA115A76083ECD3F59B9A0549776910B57C77BEC7C5518608BCD1343409BD20E87219A2581A666C359F6BE1163294E3AD964AE7AE16"
+                            },
+                            {
+                                "FileName":  "quartz_lattice_dag.jsonl",
+                                "FileSize":  1490,
+                                "Sha512":  "BBDB3972F4B0573A0B5ABC1899D86A886C5E76F454DB6726C7BB9E250D57FA93B39846CE736D00976D9493F90455C298E035A0E6AC70A48A5B040F2DE084E232"
+                            },
+                            {
+                                "FileName":  "radio_genesis_mint.jsonl",
+                                "FileSize":  1566,
+                                "Sha512":  "9B380AAA1D8E8FF1368FEF9589C2C7A3150D14FDB56F7677FD85127687F6F7C76F36BA0F3940CF932670B5804D3A133753F02D9D2F25A89A578AA8F955249B77"
+                            },
+                            {
+                                "FileName":  "radio_wave_mesh_sync.jsonl",
+                                "FileSize":  1423,
+                                "Sha512":  "A3FA3003AC3CEF977D4C5057372E401B24A04FD2E2AB69190E35ADCA4CAE22B565B0BBF385562256F06F86844C0598D262A732BA3B3D8E6D4FF40FE339C8289B"
+                            },
+                            {
+                                "FileName":  "reality_amplitude_verification.jsonl",
+                                "FileSize":  209,
+                                "Sha512":  "EAC32D921EC9640B2D0E14820CB37DD15039791E7D6E552EABDE6CD85AF88BB16E1D69E8395BFE200D975B2AB069B34D57F05D7750054CD6053A78BEA91C21FA"
+                            },
+                            {
+                                "FileName":  "refluxuation_tight_alignment.jsonl",
+                                "FileSize":  1102,
+                                "Sha512":  "0FF8F8E70D906D03FCF855422C78E1CE73AF490792D83A3D9276AC5FBF4BE4BCE45FFD1E38FA1A5CC0F60485E46157427E1F5F7AB8F134672118FDEBB9323E28"
+                            },
+                            {
+                                "FileName":  "robdoenet_14chakra_14d_root_hash.jsonl",
+                                "FileSize":  3958,
+                                "Sha512":  "F6525987E753363AA82EEA3BDEC8CE1F7E5588038BD5FD8FB6ED045820C90B2F13C00207F761475C7A07EF219B0FE1C18FAF40A6EEC9C0EDA501BC45B71B1644"
+                            },
+                            {
+                                "FileName":  "robdoenet_7chakra_7d_root_hash.jsonl",
+                                "FileSize":  2172,
+                                "Sha512":  "C28DB1F707775C4631BAF8E5055CCE5E4ADCBCE25F0C54C9BA13A5F6EA16ECDCDD3878FB0EE29E3AF1989A0438BBF3AB854899E847CEB4E39401B840A9E847B4"
+                            },
+                            {
+                                "FileName":  "robdoenet_7d_checkas.jsonl",
+                                "FileSize":  1953,
+                                "Sha512":  "790618B9C64E2CA4A24AB32A02FE79443A78AB024DAC28B96ABC199D8871DF0C9CC175449B30C4CD590E72DD28865D91D69FA8D4318F8D4511F96DF60E57E5D8"
+                            },
+                            {
+                                "FileName":  "robdoenet_drive_audit_manifest.jsonl",
+                                "FileSize":  1109,
+                                "Sha512":  "037AB8AA14BA3D0BC08D2299D2FB51318B33CFAFB90B6A39330F74D0FA044E1E99228C691DD4B6B1F6C6FF7F7D95C26468631F88EB98236BB00E4C2A11DA1FED"
+                            },
+                            {
+                                "FileName":  "robdoenet_e14_root_substrate.jsonl",
+                                "FileSize":  653,
+                                "Sha512":  "8CF995E343883125E5A0BF4A1E0E8D3C1ADC05D42D923643D191AF61A065E73CF275FBB13EA586E22C5CEC9F5A4023E6AA4462E48E382F6F8EC0D1FA5CBE3627"
+                            },
+                            {
+                                "FileName":  "robdoenet_ether_holographic_print.jsonl",
+                                "FileSize":  584,
+                                "Sha512":  "DA1C073EE34EDEB3E4F2F9638127C01F44C80D13DAF2BC42303C19A84167E5A2A78B84A1BE939FC1731BDBE9DF891BFDEC2E98EA0D8EFE7B002F81C09D377D9F"
+                            },
+                            {
+                                "FileName":  "robdoenet_financial_live.jsonl",
+                                "FileSize":  6177,
+                                "Sha512":  "9B742A24649D245BC64ADC220A59D99C2EEC61042BF98C69E240BBB90FE4229524CB40B2A8273A27E7415D1C7D0D008159CEBAC3F2A12CDED8886CA4902C7FBF"
+                            },
+                            {
+                                "FileName":  "robdoenet_ghstesp_case_audit.jsonl",
+                                "FileSize":  1225,
+                                "Sha512":  "5B1A611AEB0E31B3C6B8F6954E9346F4B5F6E941439C9F6D8C564452DABCFFF341E0A6ECBF7CB31162216ACA49DA7A6904A291D5E146B5EEE30A485729857CA4"
+                            },
+                            {
+                                "FileName":  "robdoenet_laptop_unification.jsonl",
+                                "FileSize":  1741,
+                                "Sha512":  "0F745DFCF4ECD3EDEC994D4E1886A7A30E25A43070DCFDA41CF2E45DDA924C3948541B9713ED4ADA6643A616039AB3BCBE79C6C2FB42DDA03DBD24DC2B25C64C"
+                            },
+                            {
+                                "FileName":  "robdoenet_master_audit.jsonl",
+                                "FileSize":  477,
+                                "Sha512":  "0E21A0E6349E4A6E6F8D65DC458CAD17962FD6B457B1E75DADC942C22AB2ADF006E1182F223DE2FA6F9F37DD0A554740C970C4649C552743E518AC82A61B7ADA"
+                            },
+                            {
+                                "FileName":  "robdoenet_multitoken_ecosystem.jsonl",
+                                "FileSize":  1422,
+                                "Sha512":  "36EC297C75126B3AD5EBCFE83D998B99DA3040AEC4F047BEC49B4568B5D8B9C7D6270A66708583D70B78DF65788AAB7BA3D8A2BD3A4FB9D41376CACC6E9F8C82"
+                            },
+                            {
+                                "FileName":  "robdoenet_oceanic_flow.jsonl",
+                                "FileSize":  306,
+                                "Sha512":  "12C13460571969B199E371EB0B59D4FBEC46197E3AC04F44D4F22828F652D8C78A667A23D7A836AFA5F1E0AD77AA190374A4AF8FA23A9FE60C21FB42452A04B5"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_daemon.jsonl",
+                                "FileSize":  567,
+                                "Sha512":  "C5FEF6BFFEEAC6D8B773F637711CAC439E2167FEE89E64AA17F7963917449AF2531D8EEA857C59C399129A02D12E191EF99AEFE90B03F288FE74E29BF834B8E1"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_reserves.jsonl",
+                                "FileSize":  869,
+                                "Sha512":  "23A401E9EB951BB207DB76F9AD76A7EF53E64D3CC487678096A8D8B9DB3FD7E03392F93F18CCEC8D70912DE91810F11587247596B64D702504A36167B3D6FAC8"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_transition.jsonl",
+                                "FileSize":  274,
+                                "Sha512":  "53850A92555F1554981FD8176F6E6F3AD48C6F850948F6C6ACDEF8EB02AFB3AD6C764420D1A787C9D3B00D9D7D6030D14A3BF3E6AE6164CC3C103BC7A3CE8D61"
+                            },
+                            {
+                                "FileName":  "robdoenet_stellar_alignment.jsonl",
+                                "FileSize":  1614,
+                                "Sha512":  "E6DB8A6C6F5C9E6DF43A7677735637493E88EB9E3D81B796FD165A946666D9C2387C0C02C5FF93E5DCEA57E14607230BF5F7A84AADB9623C4E6F4F1D223550BE"
+                            },
+                            {
+                                "FileName":  "robdoenet_wild_planetary_state.jsonl",
+                                "FileSize":  475,
+                                "Sha512":  "9320E36DD2B4C4388885820951BC18D633707EB497DF6CEFEA650E52B56132B213AE1BE3A0717384AE407D3491D35566562488D0597D1FEC1C2DBC898E2B0490"
+                            },
+                            {
+                                "FileName":  "robdoe_com_bridge.jsonl",
+                                "FileSize":  322,
+                                "Sha512":  "C6AD564173B8E667B85FE7425B320448ECDA12C8B3BCE0C19F872230A423F22ED4637EB5C1BF57CC46DC37B6382FBEB08F3DA62FC3CB9C170C0A70B4DC88CA04"
+                            },
+                            {
+                                "FileName":  "root_inventory_manifest.jsonl",
+                                "FileSize":  239,
+                                "Sha512":  "522C8658953729F052D450ED5BE9E7DD028E1F3F30A59167608E270B5825A8C2749D29C9A3328DE829384C1874E0F5130CC822CEF11FDB5CA452FA3865DD04D0"
+                            },
+                            {
+                                "FileName":  "root_substrate_audit.jsonl",
+                                "FileSize":  224,
+                                "Sha512":  "585D4337BF7DEF5E9B1DFAE33EF6CD80748907B26F83231AB117EAFB81F394674E39A9319ADEF2E3E2BD85360AECB1F1491C09EE327F498F55224BE48C68724C"
+                            },
+                            {
+                                "FileName":  "seven_chakra_internal_clarity_scroll.jsonl",
+                                "FileSize":  2517,
+                                "Sha512":  "E9C4D5D20CE4C3BC20F3C822C3463265F3C4251912A829B45AAA442D6F4C4CBF1019D1EC7DC8AF04F08559E36889B504B8120AEDB123B8595EEAED233340C001"
+                            },
+                            {
+                                "FileName":  "sovereign_hardened_execution.jsonl",
+                                "FileSize":  1392,
+                                "Sha512":  "28FB836ADD7592AE495FF8CA7EEDC590DE64CDEF5FDD712D89CE132FF91A5DF173F28159309CF38F3C25749D6278D2434E370E794534CE7797C5C57A1A15C504"
+                            },
+                            {
+                                "FileName":  "sovereign_master_integration.jsonl",
+                                "FileSize":  1306,
+                                "Sha512":  "BA6754EFA0504B652C6FC7A6B9900832D3CFC07351AC3A73A7BAD6253BD88208716754E8C9EE6CEA0D601E34E9F15F4CB3A4F3C4C159AA982A0E7E5F5B3E85EE"
+                            },
+                            {
+                                "FileName":  "sovereign_reel_audit.jsonl",
+                                "FileSize":  3768,
+                                "Sha512":  "91CDA50D0DBE2AD98DE8FC8524C1F570D4B60192D9A9629EF32EDE69F9ADB9A9AF85E71874C89FD01F639847E68587ADA8BD0A576C8C3DEF005530C9433BDFD3"
+                            },
+                            {
+                                "FileName":  "timing_precision_verification.jsonl",
+                                "FileSize":  219,
+                                "Sha512":  "A649D1A90887B1041129F5352E93F1721DE44DFF9826DBF45BDF245E608965ED4CD2BB971C737DE39F7FC70A401DD5A7B483F026928D7B77C3D015524523858E"
+                            },
+                            {
+                                "FileName":  "toyota_lexus_fob_telemetry.jsonl",
+                                "FileSize":  315,
+                                "Sha512":  "F6CDDF0694D1998953A47844F58A476189C7F7BBEEA9E8F86054DE1D467DCF9AEF0F9375C41472AE51461E02C9E1486CD9D8DC41622AD9B719C7FE8DD5438A77"
+                            },
+                            {
+                                "FileName":  "unified_crypto_root_alignment.jsonl",
+                                "FileSize":  787,
+                                "Sha512":  "2EB91E8D2A95C549BA370C513C991F3A9A914764E1219D39E73CBCCB76EF848CC73DC04485AABC027DA7E07DD2E907A1049E18E84ED97C39A8BD003BA664CCE6"
+                            },
+                            {
+                                "FileName":  "unified_right_coalition.jsonl",
+                                "FileSize":  208,
+                                "Sha512":  "18A26F4BB5C77C4BF9F321B383EE5A495207019FBC41230FB2332A3060F74EC1D44335983B5176D609DFE794757AC259ADEA989BA9DAA6BD2909B61D6FDA655E"
+                            },
+                            {
+                                "FileName":  "unstoppable_domains_routing.jsonl",
+                                "FileSize":  325,
+                                "Sha512":  "FCE39E2B28E9DFFB18F5A9E5FF22ED5784D38C4CBE55D7A97C3BE41E65935C58EA177D4058CCBB1AA15D57F40FB2FD3E9BAA806C23088EDD42D1B3694BFB681B"
+                            },
+                            {
+                                "FileName":  "unstoppable_domain_portfolio_ledger.jsonl",
+                                "FileSize":  9730,
+                                "Sha512":  "BC56B06409B9B22BEC23DD5F014823D547F6FDCCB68545EFA194AD022D8AA29DA1C7BD1FDEFF74C1A12106E51329AFD57E1B2C9FBC79EED4619CF5341BB8C606"
+                            },
+                            {
+                                "FileName":  "vault_audit_attestation.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "6421A07BFBAE0A90A806DE89F751C92DBFCC392B29860D5FC5AB28474D66EB80B310E177A798F3354C3200A5DC2D52274723FA81444F3D8E6AA908F6434C6547"
+                            },
+                            {
+                                "FileName":  "voice_activated_listener.jsonl",
+                                "FileSize":  261,
+                                "Sha512":  "D55C62CE866ECC7AF6ADF209299D8768E8F40333FB9549B1859DE3726BC8BEBDEA5BBAB396904F1B1FC333789E81BA1B8257A2630CDDEB6F26AC5D0B46F71687"
+                            }
+                        ],
+    "master_merkle_root":  "D712EBB521E054884B7C551F74878F30270825885C94C0D46D0AF5277C89F661CF027D43407AE374EE12636AF17C6E50503522F977E209D1AA7D46142BAC4CA6",
+    "audit_salt":  "F82A1B85D2761997BC130C6D5AE7FAE1",
+    "compilation_state":  "All-Inclusive Master Merkle DAG Root Compiled // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T13:56:46.847Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "total_ledgers":  71,
+    "ledger_manifest":  [
+                            {
+                                "FileName":  "1quint_macro_micro_loop.jsonl",
+                                "FileSize":  432,
+                                "Sha512":  "9349BA4CCD0768C8FA4674CA6F59910A443C21ACEBF3F5E51DE76DFB0C7A21540F5014EA6EF35198CD5896313B5A0098DE858C732D1D6CB8D7BF64EA3BE07727"
+                            },
+                            {
+                                "FileName":  "alignment_tight_verification.jsonl",
+                                "FileSize":  307,
+                                "Sha512":  "18334E25BDF3B578733FE3830FB75A7CD0388D9681CD1F5D8A741706C9933185CD104DFD715598FB594D5A612FB2657F623D3E1FBC72CDF831F92CC7843BEEC5"
+                            },
+                            {
+                                "FileName":  "all_25_domains_onchain_proof.jsonl",
+                                "FileSize":  931,
+                                "Sha512":  "153CC0C96AF40B11ECE2901C97E7F6489CFAF74FBA445267E2FB7A5C442C8898899446B354687A78F5BA5F22193537C99F4E969DF2412C1C1AD7958B3D971D1B"
+                            },
+                            {
+                                "FileName":  "atmospheric_genesis_anchor.jsonl",
+                                "FileSize":  725,
+                                "Sha512":  "56FBA286E5A5E01A52B36F0B01F0F44896888CE46DB3BEF12795EDDADCABDFB7B2E5FD530DA9F7E67DD4014E117B54E44286B399657F6B32D62192058A88C58C"
+                            },
+                            {
+                                "FileName":  "chain_ledger.jsonl",
+                                "FileSize":  2118,
+                                "Sha512":  "34C558090DAA038D80BB45587C6227F70B2A60B12201B88C91D7787C1943A1F5C0BC48FB98A5D3C89373812450212697CBCC53A0F99DAF34AE50370A518B4C6C"
+                            },
+                            {
+                                "FileName":  "chon_sovereign_grid.jsonl",
+                                "FileSize":  2567,
+                                "Sha512":  "15623DE4EC277B702C4572C7BC9682236C44610798C39F1B1BD0B0D90486AC04100E6919C978D005C9D3E9E163A1FE6772AED4A47A8995BBD075F5CB0068AB1E"
+                            },
+                            {
+                                "FileName":  "clean_state_verification.jsonl",
+                                "FileSize":  216,
+                                "Sha512":  "DF0993C3BE6DAC74D6301ED0F29E451F32A515890AD74E0FA8160A0F20B743423BF8D3B6B41608C067CA3DBFE3FA23EC9D0E2B6A0D9CE7CD0388FCDFE545DC4A"
+                            },
+                            {
+                                "FileName":  "collatz_3n1_contrajectory.jsonl",
+                                "FileSize":  338,
+                                "Sha512":  "8903ED37DE86BF4E70CB861A356E06E13B47F4C48E93CF93138D4CAE31FF785D8C66C1E7F4E239A8A806C6C2FBD85C17C1633A5F76360DF3F3A74A15BA51FBD9"
+                            },
+                            {
+                                "FileName":  "collatz_amplitude_rarity.jsonl",
+                                "FileSize":  280,
+                                "Sha512":  "AE12F2DFF7B6B14D831F18772A883FDAAE3DFA83CEF24E6EE81E3E4A12429C92635C051330C3FF029173DB268D6CFDE4587BE3C7854C9E177CD7BEF026E2DBC6"
+                            },
+                            {
+                                "FileName":  "esp32_live_telemetry.jsonl",
+                                "FileSize":  368,
+                                "Sha512":  "5E6A43DD50F3ED391A7CF680CF2391ACE7CCB68BB55A6AAB90143A169A4F1AF59DA37C673CAD09516E62188740DE61C3BFB7F57878BBAA91E8986740A7F450DE"
+                            },
+                            {
+                                "FileName":  "evm_witness_ecosystem_ledger.jsonl",
+                                "FileSize":  437,
+                                "Sha512":  "9A7C7DB134FD91CE8C3FEC23DBCFCE2695D148A93AD046DDF5207217D773F54BA8C7A94A6C2C43081D5B578913B82458998059A9BF67616488C49104FBEAE85D"
+                            },
+                            {
+                                "FileName":  "financial_gateway_routing_34_68_218_70.jsonl",
+                                "FileSize":  263,
+                                "Sha512":  "70D7D81738EFD0A032EE14FFBE4FE7FD65AC4CF312E40CA03624DFB5B57BBB1FED91927774894C46585DD5266E9A57638CF71EFE80A43D3B85EBE42AB600446B"
+                            },
+                            {
+                                "FileName":  "fractal_tanne_dreamtime_teleport.jsonl",
+                                "FileSize":  1021,
+                                "Sha512":  "58A19F4137BB11BBD36BC13B887C1DFD783BFB02C6308707B4BD2C529D806CAA535B2447705AE78CE9296B9EAE75A3EF7A1B02335F87E6915E61E10B46F80A0C"
+                            },
+                            {
+                                "FileName":  "genesis_mint_royal_witness.jsonl",
+                                "FileSize":  474,
+                                "Sha512":  "970B06DEAD5CE5845323FFD17F3AD48D825D453A43ABC766A572348284EFB325ACCB4CDCB0A0A96562F60B3026FB4468B3F81760CBD0E018075A7C8381038879"
+                            },
+                            {
+                                "FileName":  "ghostnet_daemon_telemetry.jsonl",
+                                "FileSize":  323,
+                                "Sha512":  "63129B08777B186FBFE5F9DECF8E7288BDC7FB382B98C18FDC470F27102F279B381FC3BD3DB112CF7F69750737CEC69456CD1CD87389A0E14F9B9CFA3817E506"
+                            },
+                            {
+                                "FileName":  "git_domain_tags_ledger.jsonl",
+                                "FileSize":  282,
+                                "Sha512":  "D2B6CAA357359A652EF087BEB811F8962A65788A56B9D5ED77A2B9715E2F8DC21FB771379323A405734A9AA4EE4C7DD0D40624E01E74F99C29DCCCDC9A96803E"
+                            },
+                            {
+                                "FileName":  "infinite_scale_multiplier.jsonl",
+                                "FileSize":  419,
+                                "Sha512":  "70C827D326F0DACA3FA898084C3C3B9868B537FAB95B5CA910236BB0B45C0D8AB2220D6AD64862ECF2269835F7E810B41211E25B97E36E49E939A8CC15270D4A"
+                            },
+                            {
+                                "FileName":  "irrigation_thermodynamic_lattice.jsonl",
+                                "FileSize":  273,
+                                "Sha512":  "02FB34BFAE48650009854ECECB4A166413BB8CD6F799CE26508C1C313DDC7A0BC05DD94B66D20227CB40A684C75A799BB6A0B5F07FF73B941C016FA1A4798EA8"
+                            },
+                            {
+                                "FileName":  "licences_fractal_seal_audit.jsonl",
+                                "FileSize":  330,
+                                "Sha512":  "4AF9ECCB69E3B9BBD69568819E0DB1792CCCCFC717514EEF992B90DA5C423C5E3D0B17A75254D7F293ED2B2DAEE930FEEC845B6EF35CA0FB6296D5056096B35E"
+                            },
+                            {
+                                "FileName":  "license_rhythm_embedded.jsonl",
+                                "FileSize":  618,
+                                "Sha512":  "C1037C730D1352D18E155430C20EF3DCF11A134E5F556255961F5BD275EF53DFEF473F8E3BCBFC9DA3570E789B9AD03C3707EAD477D2E05E5D95A782BDA24640"
+                            },
+                            {
+                                "FileName":  "markov_kdp_financial_balance.jsonl",
+                                "FileSize":  858,
+                                "Sha512":  "6CD075DB830AF63AA3E47F78E5B031D7B4632C2FFBB400D109E8F5C7FD108F43C8E27C1D3B52FB361A1D54D6D2B6B158D3DEBEF7D52FA70ACCC264123AEFF1F3"
+                            },
+                            {
+                                "FileName":  "master_alignment_lock.jsonl",
+                                "FileSize":  287,
+                                "Sha512":  "A710058684EE8E664D88EF1F0047D27088C163FC0B9262B916CFF69B72E2DCC802AACFFBE83464733B88A069701CAC9127B47A9252EFDFB7C1E3032C53E78710"
+                            },
+                            {
+                                "FileName":  "master_merkle_dag_root.jsonl",
+                                "FileSize":  26540,
+                                "Sha512":  "BD6FCB4630FFECE0D8B53AD53914B6D22210C6412CEF2B767B0F20D4ABA7D5BF31BEE45DD8C35A9DEF334D6A19652E72208A2B8E2F95A43951A1A99B93A20A04"
+                            },
+                            {
+                                "FileName":  "master_root_hash_alignment_seal.jsonl",
+                                "FileSize":  476,
+                                "Sha512":  "38EAE606920D7B4FEF989C80C38E9B4E5844091637B48BD11B3BCC4C5EEDC0DFA6B1B51FF0D147085395D835435022BF2132EBFFD7A582C1FB86FF323978566C"
+                            },
+                            {
+                                "FileName":  "merkle_chain_ledger.jsonl",
+                                "FileSize":  142,
+                                "Sha512":  "3853B1912D3E9826CEAF54B955BE395C35414446FC55A83605BBA400D162C4E7365B4A670F85E5FFC4E9C35E249AD74EE0370A9564FD73366B2AD3682D132D46"
+                            },
+                            {
+                                "FileName":  "merkle_dag_lattice.jsonl",
+                                "FileSize":  555618,
+                                "Sha512":  "79B51F2CC08CDE58F6FE16958EDFFFC3C2C16E159CFB680DC01446E1AB5CCF4443498946861FDB79CD25A1AB67F125783F81A2F98200D7F122D84F474D489B76"
+                            },
+                            {
+                                "FileName":  "multichain_settlement_mesh.jsonl",
+                                "FileSize":  2515,
+                                "Sha512":  "41760DC44ADDC0CE00990EB55E01E20CB2BCA7A5B9BC053700D079F4D063B8F23CD5B48681CE30C245FD479E0A932C1A83685AD2B997604EE58B9E17B37F390A"
+                            },
+                            {
+                                "FileName":  "nasa_quartz_flight_telemetry.jsonl",
+                                "FileSize":  634,
+                                "Sha512":  "467AF7667884E770FF70129911F0E615710E37F8124344728A2F3B6F880396B171C34EBC66D3BEB72DB452ADB9B4E7275AF83720EC162C1182495256224F5885"
+                            },
+                            {
+                                "FileName":  "oracle_erc721_erc1155_shards.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "3E5D7CB7CBC543D63D032D63DBF1BDA1EF37584898D32472D536E299E329D2AA840A28DEBE15A89908EE747BCCE4ECE7511E191759BC1D90BD9163136F4558EC"
+                            },
+                            {
+                                "FileName":  "orchardappletree_sovereign_node.jsonl",
+                                "FileSize":  731,
+                                "Sha512":  "4094CF0F66E2A56E6374693838C8CCD2C56A60E75EFB726A918C7AD0980F128D4F1545AA130D3B8AB0F95DDA38DCF85AFCA699706F06526A5FD24B4D7ADB213C"
+                            },
+                            {
+                                "FileName":  "outer_ring_containment.jsonl",
+                                "FileSize":  210,
+                                "Sha512":  "C1E954E44C3BAF6DF40A5CC668D5DAFDF437C2B6F2825102BCBDD5A5BE7A5AB6C790D89E4B8499E8E486FCF7CBEC60EC1E92802CE9C6B35466F763083FB39BC7"
+                            },
+                            {
+                                "FileName":  "powershell_51_sovereign_execution.jsonl",
+                                "FileSize":  441,
+                                "Sha512":  "B7C8626EA169BC1A4E4AC05DF61CBC3C87CCAF533C4AC19D001FF32E7B898DC2D76A05A6E492536EE7B4265BE80CB436912E758031A3AF9ADAEBCAA8A84988FE"
+                            },
+                            {
+                                "FileName":  "ps51_sovereign_heartbeat.jsonl",
+                                "FileSize":  247,
+                                "Sha512":  "98C407FFAEA926093A2C0DC4117F9B3E8A08E1127425700EF1CAD90AFEC8FEF22697ABDFCF4E3A7431AC2EBEFCB25CAC320B5AD898FDB8169A869A2B31861B06"
+                            },
+                            {
+                                "FileName":  "pty_tld_telemetry.jsonl",
+                                "FileSize":  7274475,
+                                "Sha512":  "4A6004E1FB3764D0C07E5EA115A76083ECD3F59B9A0549776910B57C77BEC7C5518608BCD1343409BD20E87219A2581A666C359F6BE1163294E3AD964AE7AE16"
+                            },
+                            {
+                                "FileName":  "quartz_lattice_dag.jsonl",
+                                "FileSize":  1490,
+                                "Sha512":  "BBDB3972F4B0573A0B5ABC1899D86A886C5E76F454DB6726C7BB9E250D57FA93B39846CE736D00976D9493F90455C298E035A0E6AC70A48A5B040F2DE084E232"
+                            },
+                            {
+                                "FileName":  "radio_genesis_mint.jsonl",
+                                "FileSize":  1566,
+                                "Sha512":  "9B380AAA1D8E8FF1368FEF9589C2C7A3150D14FDB56F7677FD85127687F6F7C76F36BA0F3940CF932670B5804D3A133753F02D9D2F25A89A578AA8F955249B77"
+                            },
+                            {
+                                "FileName":  "radio_wave_mesh_sync.jsonl",
+                                "FileSize":  1423,
+                                "Sha512":  "A3FA3003AC3CEF977D4C5057372E401B24A04FD2E2AB69190E35ADCA4CAE22B565B0BBF385562256F06F86844C0598D262A732BA3B3D8E6D4FF40FE339C8289B"
+                            },
+                            {
+                                "FileName":  "reality_amplitude_verification.jsonl",
+                                "FileSize":  209,
+                                "Sha512":  "EAC32D921EC9640B2D0E14820CB37DD15039791E7D6E552EABDE6CD85AF88BB16E1D69E8395BFE200D975B2AB069B34D57F05D7750054CD6053A78BEA91C21FA"
+                            },
+                            {
+                                "FileName":  "refluxuation_tight_alignment.jsonl",
+                                "FileSize":  1102,
+                                "Sha512":  "0FF8F8E70D906D03FCF855422C78E1CE73AF490792D83A3D9276AC5FBF4BE4BCE45FFD1E38FA1A5CC0F60485E46157427E1F5F7AB8F134672118FDEBB9323E28"
+                            },
+                            {
+                                "FileName":  "robdoenet_14chakra_14d_root_hash.jsonl",
+                                "FileSize":  3958,
+                                "Sha512":  "F6525987E753363AA82EEA3BDEC8CE1F7E5588038BD5FD8FB6ED045820C90B2F13C00207F761475C7A07EF219B0FE1C18FAF40A6EEC9C0EDA501BC45B71B1644"
+                            },
+                            {
+                                "FileName":  "robdoenet_7chakra_7d_root_hash.jsonl",
+                                "FileSize":  2172,
+                                "Sha512":  "C28DB1F707775C4631BAF8E5055CCE5E4ADCBCE25F0C54C9BA13A5F6EA16ECDCDD3878FB0EE29E3AF1989A0438BBF3AB854899E847CEB4E39401B840A9E847B4"
+                            },
+                            {
+                                "FileName":  "robdoenet_7d_checkas.jsonl",
+                                "FileSize":  1953,
+                                "Sha512":  "790618B9C64E2CA4A24AB32A02FE79443A78AB024DAC28B96ABC199D8871DF0C9CC175449B30C4CD590E72DD28865D91D69FA8D4318F8D4511F96DF60E57E5D8"
+                            },
+                            {
+                                "FileName":  "robdoenet_drive_audit_manifest.jsonl",
+                                "FileSize":  1109,
+                                "Sha512":  "037AB8AA14BA3D0BC08D2299D2FB51318B33CFAFB90B6A39330F74D0FA044E1E99228C691DD4B6B1F6C6FF7F7D95C26468631F88EB98236BB00E4C2A11DA1FED"
+                            },
+                            {
+                                "FileName":  "robdoenet_e14_root_substrate.jsonl",
+                                "FileSize":  653,
+                                "Sha512":  "8CF995E343883125E5A0BF4A1E0E8D3C1ADC05D42D923643D191AF61A065E73CF275FBB13EA586E22C5CEC9F5A4023E6AA4462E48E382F6F8EC0D1FA5CBE3627"
+                            },
+                            {
+                                "FileName":  "robdoenet_ether_holographic_print.jsonl",
+                                "FileSize":  584,
+                                "Sha512":  "DA1C073EE34EDEB3E4F2F9638127C01F44C80D13DAF2BC42303C19A84167E5A2A78B84A1BE939FC1731BDBE9DF891BFDEC2E98EA0D8EFE7B002F81C09D377D9F"
+                            },
+                            {
+                                "FileName":  "robdoenet_financial_live.jsonl",
+                                "FileSize":  6177,
+                                "Sha512":  "9B742A24649D245BC64ADC220A59D99C2EEC61042BF98C69E240BBB90FE4229524CB40B2A8273A27E7415D1C7D0D008159CEBAC3F2A12CDED8886CA4902C7FBF"
+                            },
+                            {
+                                "FileName":  "robdoenet_ghstesp_case_audit.jsonl",
+                                "FileSize":  1225,
+                                "Sha512":  "5B1A611AEB0E31B3C6B8F6954E9346F4B5F6E941439C9F6D8C564452DABCFFF341E0A6ECBF7CB31162216ACA49DA7A6904A291D5E146B5EEE30A485729857CA4"
+                            },
+                            {
+                                "FileName":  "robdoenet_laptop_unification.jsonl",
+                                "FileSize":  1741,
+                                "Sha512":  "0F745DFCF4ECD3EDEC994D4E1886A7A30E25A43070DCFDA41CF2E45DDA924C3948541B9713ED4ADA6643A616039AB3BCBE79C6C2FB42DDA03DBD24DC2B25C64C"
+                            },
+                            {
+                                "FileName":  "robdoenet_master_audit.jsonl",
+                                "FileSize":  477,
+                                "Sha512":  "0E21A0E6349E4A6E6F8D65DC458CAD17962FD6B457B1E75DADC942C22AB2ADF006E1182F223DE2FA6F9F37DD0A554740C970C4649C552743E518AC82A61B7ADA"
+                            },
+                            {
+                                "FileName":  "robdoenet_multitoken_ecosystem.jsonl",
+                                "FileSize":  1422,
+                                "Sha512":  "36EC297C75126B3AD5EBCFE83D998B99DA3040AEC4F047BEC49B4568B5D8B9C7D6270A66708583D70B78DF65788AAB7BA3D8A2BD3A4FB9D41376CACC6E9F8C82"
+                            },
+                            {
+                                "FileName":  "robdoenet_oceanic_flow.jsonl",
+                                "FileSize":  306,
+                                "Sha512":  "12C13460571969B199E371EB0B59D4FBEC46197E3AC04F44D4F22828F652D8C78A667A23D7A836AFA5F1E0AD77AA190374A4AF8FA23A9FE60C21FB42452A04B5"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_daemon.jsonl",
+                                "FileSize":  567,
+                                "Sha512":  "C5FEF6BFFEEAC6D8B773F637711CAC439E2167FEE89E64AA17F7963917449AF2531D8EEA857C59C399129A02D12E191EF99AEFE90B03F288FE74E29BF834B8E1"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_reserves.jsonl",
+                                "FileSize":  869,
+                                "Sha512":  "23A401E9EB951BB207DB76F9AD76A7EF53E64D3CC487678096A8D8B9DB3FD7E03392F93F18CCEC8D70912DE91810F11587247596B64D702504A36167B3D6FAC8"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_transition.jsonl",
+                                "FileSize":  274,
+                                "Sha512":  "53850A92555F1554981FD8176F6E6F3AD48C6F850948F6C6ACDEF8EB02AFB3AD6C764420D1A787C9D3B00D9D7D6030D14A3BF3E6AE6164CC3C103BC7A3CE8D61"
+                            },
+                            {
+                                "FileName":  "robdoenet_stellar_alignment.jsonl",
+                                "FileSize":  1614,
+                                "Sha512":  "E6DB8A6C6F5C9E6DF43A7677735637493E88EB9E3D81B796FD165A946666D9C2387C0C02C5FF93E5DCEA57E14607230BF5F7A84AADB9623C4E6F4F1D223550BE"
+                            },
+                            {
+                                "FileName":  "robdoenet_wild_planetary_state.jsonl",
+                                "FileSize":  475,
+                                "Sha512":  "9320E36DD2B4C4388885820951BC18D633707EB497DF6CEFEA650E52B56132B213AE1BE3A0717384AE407D3491D35566562488D0597D1FEC1C2DBC898E2B0490"
+                            },
+                            {
+                                "FileName":  "robdoe_com_bridge.jsonl",
+                                "FileSize":  322,
+                                "Sha512":  "C6AD564173B8E667B85FE7425B320448ECDA12C8B3BCE0C19F872230A423F22ED4637EB5C1BF57CC46DC37B6382FBEB08F3DA62FC3CB9C170C0A70B4DC88CA04"
+                            },
+                            {
+                                "FileName":  "root_inventory_manifest.jsonl",
+                                "FileSize":  239,
+                                "Sha512":  "522C8658953729F052D450ED5BE9E7DD028E1F3F30A59167608E270B5825A8C2749D29C9A3328DE829384C1874E0F5130CC822CEF11FDB5CA452FA3865DD04D0"
+                            },
+                            {
+                                "FileName":  "root_substrate_audit.jsonl",
+                                "FileSize":  224,
+                                "Sha512":  "585D4337BF7DEF5E9B1DFAE33EF6CD80748907B26F83231AB117EAFB81F394674E39A9319ADEF2E3E2BD85360AECB1F1491C09EE327F498F55224BE48C68724C"
+                            },
+                            {
+                                "FileName":  "seven_chakra_internal_clarity_scroll.jsonl",
+                                "FileSize":  2517,
+                                "Sha512":  "E9C4D5D20CE4C3BC20F3C822C3463265F3C4251912A829B45AAA442D6F4C4CBF1019D1EC7DC8AF04F08559E36889B504B8120AEDB123B8595EEAED233340C001"
+                            },
+                            {
+                                "FileName":  "sovereign_hardened_execution.jsonl",
+                                "FileSize":  1392,
+                                "Sha512":  "28FB836ADD7592AE495FF8CA7EEDC590DE64CDEF5FDD712D89CE132FF91A5DF173F28159309CF38F3C25749D6278D2434E370E794534CE7797C5C57A1A15C504"
+                            },
+                            {
+                                "FileName":  "sovereign_master_integration.jsonl",
+                                "FileSize":  1306,
+                                "Sha512":  "BA6754EFA0504B652C6FC7A6B9900832D3CFC07351AC3A73A7BAD6253BD88208716754E8C9EE6CEA0D601E34E9F15F4CB3A4F3C4C159AA982A0E7E5F5B3E85EE"
+                            },
+                            {
+                                "FileName":  "sovereign_reel_audit.jsonl",
+                                "FileSize":  3768,
+                                "Sha512":  "91CDA50D0DBE2AD98DE8FC8524C1F570D4B60192D9A9629EF32EDE69F9ADB9A9AF85E71874C89FD01F639847E68587ADA8BD0A576C8C3DEF005530C9433BDFD3"
+                            },
+                            {
+                                "FileName":  "timing_precision_verification.jsonl",
+                                "FileSize":  219,
+                                "Sha512":  "A649D1A90887B1041129F5352E93F1721DE44DFF9826DBF45BDF245E608965ED4CD2BB971C737DE39F7FC70A401DD5A7B483F026928D7B77C3D015524523858E"
+                            },
+                            {
+                                "FileName":  "toyota_lexus_fob_telemetry.jsonl",
+                                "FileSize":  315,
+                                "Sha512":  "F6CDDF0694D1998953A47844F58A476189C7F7BBEEA9E8F86054DE1D467DCF9AEF0F9375C41472AE51461E02C9E1486CD9D8DC41622AD9B719C7FE8DD5438A77"
+                            },
+                            {
+                                "FileName":  "unified_crypto_root_alignment.jsonl",
+                                "FileSize":  787,
+                                "Sha512":  "2EB91E8D2A95C549BA370C513C991F3A9A914764E1219D39E73CBCCB76EF848CC73DC04485AABC027DA7E07DD2E907A1049E18E84ED97C39A8BD003BA664CCE6"
+                            },
+                            {
+                                "FileName":  "unified_right_coalition.jsonl",
+                                "FileSize":  208,
+                                "Sha512":  "18A26F4BB5C77C4BF9F321B383EE5A495207019FBC41230FB2332A3060F74EC1D44335983B5176D609DFE794757AC259ADEA989BA9DAA6BD2909B61D6FDA655E"
+                            },
+                            {
+                                "FileName":  "unstoppable_domains_routing.jsonl",
+                                "FileSize":  325,
+                                "Sha512":  "FCE39E2B28E9DFFB18F5A9E5FF22ED5784D38C4CBE55D7A97C3BE41E65935C58EA177D4058CCBB1AA15D57F40FB2FD3E9BAA806C23088EDD42D1B3694BFB681B"
+                            },
+                            {
+                                "FileName":  "unstoppable_domain_portfolio_ledger.jsonl",
+                                "FileSize":  9730,
+                                "Sha512":  "BC56B06409B9B22BEC23DD5F014823D547F6FDCCB68545EFA194AD022D8AA29DA1C7BD1FDEFF74C1A12106E51329AFD57E1B2C9FBC79EED4619CF5341BB8C606"
+                            },
+                            {
+                                "FileName":  "vault_audit_attestation.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "6421A07BFBAE0A90A806DE89F751C92DBFCC392B29860D5FC5AB28474D66EB80B310E177A798F3354C3200A5DC2D52274723FA81444F3D8E6AA908F6434C6547"
+                            },
+                            {
+                                "FileName":  "voice_activated_listener.jsonl",
+                                "FileSize":  261,
+                                "Sha512":  "D55C62CE866ECC7AF6ADF209299D8768E8F40333FB9549B1859DE3726BC8BEBDEA5BBAB396904F1B1FC333789E81BA1B8257A2630CDDEB6F26AC5D0B46F71687"
+                            }
+                        ],
+    "master_merkle_root":  "70511B3699AF062D31CEDBD62E410F2C9C428B8D1B68824591086E8D6402AB9F2C0E6E5F109FF32CEE8E030232607BD14B4192BE68825DC6FAB7F433F24E2EEF",
+    "audit_salt":  "7F9FE04E883018866417C4D6FDB05325",
+    "compilation_state":  "All-Inclusive Master Merkle DAG Root Compiled // Forward Only"
+}
+{
+    "timestamp":  "2026-11-15T13:57:32.685Z",
+    "operator":  "Robdoe Pty Tld",
+    "core_identity":  "AIAGENCY101.XYO",
+    "gateway_ip":  "34.68.218.70",
+    "total_ledgers":  71,
+    "ledger_manifest":  [
+                            {
+                                "FileName":  "1quint_macro_micro_loop.jsonl",
+                                "FileSize":  432,
+                                "Sha512":  "9349BA4CCD0768C8FA4674CA6F59910A443C21ACEBF3F5E51DE76DFB0C7A21540F5014EA6EF35198CD5896313B5A0098DE858C732D1D6CB8D7BF64EA3BE07727"
+                            },
+                            {
+                                "FileName":  "alignment_tight_verification.jsonl",
+                                "FileSize":  307,
+                                "Sha512":  "18334E25BDF3B578733FE3830FB75A7CD0388D9681CD1F5D8A741706C9933185CD104DFD715598FB594D5A612FB2657F623D3E1FBC72CDF831F92CC7843BEEC5"
+                            },
+                            {
+                                "FileName":  "all_25_domains_onchain_proof.jsonl",
+                                "FileSize":  931,
+                                "Sha512":  "153CC0C96AF40B11ECE2901C97E7F6489CFAF74FBA445267E2FB7A5C442C8898899446B354687A78F5BA5F22193537C99F4E969DF2412C1C1AD7958B3D971D1B"
+                            },
+                            {
+                                "FileName":  "atmospheric_genesis_anchor.jsonl",
+                                "FileSize":  725,
+                                "Sha512":  "56FBA286E5A5E01A52B36F0B01F0F44896888CE46DB3BEF12795EDDADCABDFB7B2E5FD530DA9F7E67DD4014E117B54E44286B399657F6B32D62192058A88C58C"
+                            },
+                            {
+                                "FileName":  "chain_ledger.jsonl",
+                                "FileSize":  2118,
+                                "Sha512":  "34C558090DAA038D80BB45587C6227F70B2A60B12201B88C91D7787C1943A1F5C0BC48FB98A5D3C89373812450212697CBCC53A0F99DAF34AE50370A518B4C6C"
+                            },
+                            {
+                                "FileName":  "chon_sovereign_grid.jsonl",
+                                "FileSize":  2567,
+                                "Sha512":  "15623DE4EC277B702C4572C7BC9682236C44610798C39F1B1BD0B0D90486AC04100E6919C978D005C9D3E9E163A1FE6772AED4A47A8995BBD075F5CB0068AB1E"
+                            },
+                            {
+                                "FileName":  "clean_state_verification.jsonl",
+                                "FileSize":  216,
+                                "Sha512":  "DF0993C3BE6DAC74D6301ED0F29E451F32A515890AD74E0FA8160A0F20B743423BF8D3B6B41608C067CA3DBFE3FA23EC9D0E2B6A0D9CE7CD0388FCDFE545DC4A"
+                            },
+                            {
+                                "FileName":  "collatz_3n1_contrajectory.jsonl",
+                                "FileSize":  338,
+                                "Sha512":  "8903ED37DE86BF4E70CB861A356E06E13B47F4C48E93CF93138D4CAE31FF785D8C66C1E7F4E239A8A806C6C2FBD85C17C1633A5F76360DF3F3A74A15BA51FBD9"
+                            },
+                            {
+                                "FileName":  "collatz_amplitude_rarity.jsonl",
+                                "FileSize":  280,
+                                "Sha512":  "AE12F2DFF7B6B14D831F18772A883FDAAE3DFA83CEF24E6EE81E3E4A12429C92635C051330C3FF029173DB268D6CFDE4587BE3C7854C9E177CD7BEF026E2DBC6"
+                            },
+                            {
+                                "FileName":  "esp32_live_telemetry.jsonl",
+                                "FileSize":  368,
+                                "Sha512":  "5E6A43DD50F3ED391A7CF680CF2391ACE7CCB68BB55A6AAB90143A169A4F1AF59DA37C673CAD09516E62188740DE61C3BFB7F57878BBAA91E8986740A7F450DE"
+                            },
+                            {
+                                "FileName":  "evm_witness_ecosystem_ledger.jsonl",
+                                "FileSize":  437,
+                                "Sha512":  "9A7C7DB134FD91CE8C3FEC23DBCFCE2695D148A93AD046DDF5207217D773F54BA8C7A94A6C2C43081D5B578913B82458998059A9BF67616488C49104FBEAE85D"
+                            },
+                            {
+                                "FileName":  "financial_gateway_routing_34_68_218_70.jsonl",
+                                "FileSize":  263,
+                                "Sha512":  "70D7D81738EFD0A032EE14FFBE4FE7FD65AC4CF312E40CA03624DFB5B57BBB1FED91927774894C46585DD5266E9A57638CF71EFE80A43D3B85EBE42AB600446B"
+                            },
+                            {
+                                "FileName":  "fractal_tanne_dreamtime_teleport.jsonl",
+                                "FileSize":  1021,
+                                "Sha512":  "58A19F4137BB11BBD36BC13B887C1DFD783BFB02C6308707B4BD2C529D806CAA535B2447705AE78CE9296B9EAE75A3EF7A1B02335F87E6915E61E10B46F80A0C"
+                            },
+                            {
+                                "FileName":  "genesis_mint_royal_witness.jsonl",
+                                "FileSize":  474,
+                                "Sha512":  "970B06DEAD5CE5845323FFD17F3AD48D825D453A43ABC766A572348284EFB325ACCB4CDCB0A0A96562F60B3026FB4468B3F81760CBD0E018075A7C8381038879"
+                            },
+                            {
+                                "FileName":  "ghostnet_daemon_telemetry.jsonl",
+                                "FileSize":  323,
+                                "Sha512":  "63129B08777B186FBFE5F9DECF8E7288BDC7FB382B98C18FDC470F27102F279B381FC3BD3DB112CF7F69750737CEC69456CD1CD87389A0E14F9B9CFA3817E506"
+                            },
+                            {
+                                "FileName":  "git_domain_tags_ledger.jsonl",
+                                "FileSize":  282,
+                                "Sha512":  "D2B6CAA357359A652EF087BEB811F8962A65788A56B9D5ED77A2B9715E2F8DC21FB771379323A405734A9AA4EE4C7DD0D40624E01E74F99C29DCCCDC9A96803E"
+                            },
+                            {
+                                "FileName":  "infinite_scale_multiplier.jsonl",
+                                "FileSize":  419,
+                                "Sha512":  "70C827D326F0DACA3FA898084C3C3B9868B537FAB95B5CA910236BB0B45C0D8AB2220D6AD64862ECF2269835F7E810B41211E25B97E36E49E939A8CC15270D4A"
+                            },
+                            {
+                                "FileName":  "irrigation_thermodynamic_lattice.jsonl",
+                                "FileSize":  273,
+                                "Sha512":  "02FB34BFAE48650009854ECECB4A166413BB8CD6F799CE26508C1C313DDC7A0BC05DD94B66D20227CB40A684C75A799BB6A0B5F07FF73B941C016FA1A4798EA8"
+                            },
+                            {
+                                "FileName":  "licences_fractal_seal_audit.jsonl",
+                                "FileSize":  330,
+                                "Sha512":  "4AF9ECCB69E3B9BBD69568819E0DB1792CCCCFC717514EEF992B90DA5C423C5E3D0B17A75254D7F293ED2B2DAEE930FEEC845B6EF35CA0FB6296D5056096B35E"
+                            },
+                            {
+                                "FileName":  "license_rhythm_embedded.jsonl",
+                                "FileSize":  618,
+                                "Sha512":  "C1037C730D1352D18E155430C20EF3DCF11A134E5F556255961F5BD275EF53DFEF473F8E3BCBFC9DA3570E789B9AD03C3707EAD477D2E05E5D95A782BDA24640"
+                            },
+                            {
+                                "FileName":  "markov_kdp_financial_balance.jsonl",
+                                "FileSize":  858,
+                                "Sha512":  "6CD075DB830AF63AA3E47F78E5B031D7B4632C2FFBB400D109E8F5C7FD108F43C8E27C1D3B52FB361A1D54D6D2B6B158D3DEBEF7D52FA70ACCC264123AEFF1F3"
+                            },
+                            {
+                                "FileName":  "master_alignment_lock.jsonl",
+                                "FileSize":  287,
+                                "Sha512":  "A710058684EE8E664D88EF1F0047D27088C163FC0B9262B916CFF69B72E2DCC802AACFFBE83464733B88A069701CAC9127B47A9252EFDFB7C1E3032C53E78710"
+                            },
+                            {
+                                "FileName":  "master_merkle_dag_root.jsonl",
+                                "FileSize":  53446,
+                                "Sha512":  "42B16B62C13E6FE8FE2455DBBAE09C32B0D0CE99AC323FADE95B7F1637DC9473CB8C08FCDC6462781D16F9A59C70F0DFA2FB591638606A4867F6DEB87F844568"
+                            },
+                            {
+                                "FileName":  "master_root_hash_alignment_seal.jsonl",
+                                "FileSize":  476,
+                                "Sha512":  "38EAE606920D7B4FEF989C80C38E9B4E5844091637B48BD11B3BCC4C5EEDC0DFA6B1B51FF0D147085395D835435022BF2132EBFFD7A582C1FB86FF323978566C"
+                            },
+                            {
+                                "FileName":  "merkle_chain_ledger.jsonl",
+                                "FileSize":  142,
+                                "Sha512":  "3853B1912D3E9826CEAF54B955BE395C35414446FC55A83605BBA400D162C4E7365B4A670F85E5FFC4E9C35E249AD74EE0370A9564FD73366B2AD3682D132D46"
+                            },
+                            {
+                                "FileName":  "merkle_dag_lattice.jsonl",
+                                "FileSize":  555618,
+                                "Sha512":  "79B51F2CC08CDE58F6FE16958EDFFFC3C2C16E159CFB680DC01446E1AB5CCF4443498946861FDB79CD25A1AB67F125783F81A2F98200D7F122D84F474D489B76"
+                            },
+                            {
+                                "FileName":  "multichain_settlement_mesh.jsonl",
+                                "FileSize":  2515,
+                                "Sha512":  "41760DC44ADDC0CE00990EB55E01E20CB2BCA7A5B9BC053700D079F4D063B8F23CD5B48681CE30C245FD479E0A932C1A83685AD2B997604EE58B9E17B37F390A"
+                            },
+                            {
+                                "FileName":  "nasa_quartz_flight_telemetry.jsonl",
+                                "FileSize":  634,
+                                "Sha512":  "467AF7667884E770FF70129911F0E615710E37F8124344728A2F3B6F880396B171C34EBC66D3BEB72DB452ADB9B4E7275AF83720EC162C1182495256224F5885"
+                            },
+                            {
+                                "FileName":  "oracle_erc721_erc1155_shards.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "3E5D7CB7CBC543D63D032D63DBF1BDA1EF37584898D32472D536E299E329D2AA840A28DEBE15A89908EE747BCCE4ECE7511E191759BC1D90BD9163136F4558EC"
+                            },
+                            {
+                                "FileName":  "orchardappletree_sovereign_node.jsonl",
+                                "FileSize":  731,
+                                "Sha512":  "4094CF0F66E2A56E6374693838C8CCD2C56A60E75EFB726A918C7AD0980F128D4F1545AA130D3B8AB0F95DDA38DCF85AFCA699706F06526A5FD24B4D7ADB213C"
+                            },
+                            {
+                                "FileName":  "outer_ring_containment.jsonl",
+                                "FileSize":  210,
+                                "Sha512":  "C1E954E44C3BAF6DF40A5CC668D5DAFDF437C2B6F2825102BCBDD5A5BE7A5AB6C790D89E4B8499E8E486FCF7CBEC60EC1E92802CE9C6B35466F763083FB39BC7"
+                            },
+                            {
+                                "FileName":  "powershell_51_sovereign_execution.jsonl",
+                                "FileSize":  441,
+                                "Sha512":  "B7C8626EA169BC1A4E4AC05DF61CBC3C87CCAF533C4AC19D001FF32E7B898DC2D76A05A6E492536EE7B4265BE80CB436912E758031A3AF9ADAEBCAA8A84988FE"
+                            },
+                            {
+                                "FileName":  "ps51_sovereign_heartbeat.jsonl",
+                                "FileSize":  247,
+                                "Sha512":  "98C407FFAEA926093A2C0DC4117F9B3E8A08E1127425700EF1CAD90AFEC8FEF22697ABDFCF4E3A7431AC2EBEFCB25CAC320B5AD898FDB8169A869A2B31861B06"
+                            },
+                            {
+                                "FileName":  "pty_tld_telemetry.jsonl",
+                                "FileSize":  7274475,
+                                "Sha512":  "4A6004E1FB3764D0C07E5EA115A76083ECD3F59B9A0549776910B57C77BEC7C5518608BCD1343409BD20E87219A2581A666C359F6BE1163294E3AD964AE7AE16"
+                            },
+                            {
+                                "FileName":  "quartz_lattice_dag.jsonl",
+                                "FileSize":  1490,
+                                "Sha512":  "BBDB3972F4B0573A0B5ABC1899D86A886C5E76F454DB6726C7BB9E250D57FA93B39846CE736D00976D9493F90455C298E035A0E6AC70A48A5B040F2DE084E232"
+                            },
+                            {
+                                "FileName":  "radio_genesis_mint.jsonl",
+                                "FileSize":  1566,
+                                "Sha512":  "9B380AAA1D8E8FF1368FEF9589C2C7A3150D14FDB56F7677FD85127687F6F7C76F36BA0F3940CF932670B5804D3A133753F02D9D2F25A89A578AA8F955249B77"
+                            },
+                            {
+                                "FileName":  "radio_wave_mesh_sync.jsonl",
+                                "FileSize":  1423,
+                                "Sha512":  "A3FA3003AC3CEF977D4C5057372E401B24A04FD2E2AB69190E35ADCA4CAE22B565B0BBF385562256F06F86844C0598D262A732BA3B3D8E6D4FF40FE339C8289B"
+                            },
+                            {
+                                "FileName":  "reality_amplitude_verification.jsonl",
+                                "FileSize":  209,
+                                "Sha512":  "EAC32D921EC9640B2D0E14820CB37DD15039791E7D6E552EABDE6CD85AF88BB16E1D69E8395BFE200D975B2AB069B34D57F05D7750054CD6053A78BEA91C21FA"
+                            },
+                            {
+                                "FileName":  "refluxuation_tight_alignment.jsonl",
+                                "FileSize":  1102,
+                                "Sha512":  "0FF8F8E70D906D03FCF855422C78E1CE73AF490792D83A3D9276AC5FBF4BE4BCE45FFD1E38FA1A5CC0F60485E46157427E1F5F7AB8F134672118FDEBB9323E28"
+                            },
+                            {
+                                "FileName":  "robdoenet_14chakra_14d_root_hash.jsonl",
+                                "FileSize":  3958,
+                                "Sha512":  "F6525987E753363AA82EEA3BDEC8CE1F7E5588038BD5FD8FB6ED045820C90B2F13C00207F761475C7A07EF219B0FE1C18FAF40A6EEC9C0EDA501BC45B71B1644"
+                            },
+                            {
+                                "FileName":  "robdoenet_7chakra_7d_root_hash.jsonl",
+                                "FileSize":  2172,
+                                "Sha512":  "C28DB1F707775C4631BAF8E5055CCE5E4ADCBCE25F0C54C9BA13A5F6EA16ECDCDD3878FB0EE29E3AF1989A0438BBF3AB854899E847CEB4E39401B840A9E847B4"
+                            },
+                            {
+                                "FileName":  "robdoenet_7d_checkas.jsonl",
+                                "FileSize":  1953,
+                                "Sha512":  "790618B9C64E2CA4A24AB32A02FE79443A78AB024DAC28B96ABC199D8871DF0C9CC175449B30C4CD590E72DD28865D91D69FA8D4318F8D4511F96DF60E57E5D8"
+                            },
+                            {
+                                "FileName":  "robdoenet_drive_audit_manifest.jsonl",
+                                "FileSize":  1109,
+                                "Sha512":  "037AB8AA14BA3D0BC08D2299D2FB51318B33CFAFB90B6A39330F74D0FA044E1E99228C691DD4B6B1F6C6FF7F7D95C26468631F88EB98236BB00E4C2A11DA1FED"
+                            },
+                            {
+                                "FileName":  "robdoenet_e14_root_substrate.jsonl",
+                                "FileSize":  653,
+                                "Sha512":  "8CF995E343883125E5A0BF4A1E0E8D3C1ADC05D42D923643D191AF61A065E73CF275FBB13EA586E22C5CEC9F5A4023E6AA4462E48E382F6F8EC0D1FA5CBE3627"
+                            },
+                            {
+                                "FileName":  "robdoenet_ether_holographic_print.jsonl",
+                                "FileSize":  584,
+                                "Sha512":  "DA1C073EE34EDEB3E4F2F9638127C01F44C80D13DAF2BC42303C19A84167E5A2A78B84A1BE939FC1731BDBE9DF891BFDEC2E98EA0D8EFE7B002F81C09D377D9F"
+                            },
+                            {
+                                "FileName":  "robdoenet_financial_live.jsonl",
+                                "FileSize":  6177,
+                                "Sha512":  "9B742A24649D245BC64ADC220A59D99C2EEC61042BF98C69E240BBB90FE4229524CB40B2A8273A27E7415D1C7D0D008159CEBAC3F2A12CDED8886CA4902C7FBF"
+                            },
+                            {
+                                "FileName":  "robdoenet_ghstesp_case_audit.jsonl",
+                                "FileSize":  1225,
+                                "Sha512":  "5B1A611AEB0E31B3C6B8F6954E9346F4B5F6E941439C9F6D8C564452DABCFFF341E0A6ECBF7CB31162216ACA49DA7A6904A291D5E146B5EEE30A485729857CA4"
+                            },
+                            {
+                                "FileName":  "robdoenet_laptop_unification.jsonl",
+                                "FileSize":  1741,
+                                "Sha512":  "0F745DFCF4ECD3EDEC994D4E1886A7A30E25A43070DCFDA41CF2E45DDA924C3948541B9713ED4ADA6643A616039AB3BCBE79C6C2FB42DDA03DBD24DC2B25C64C"
+                            },
+                            {
+                                "FileName":  "robdoenet_master_audit.jsonl",
+                                "FileSize":  477,
+                                "Sha512":  "0E21A0E6349E4A6E6F8D65DC458CAD17962FD6B457B1E75DADC942C22AB2ADF006E1182F223DE2FA6F9F37DD0A554740C970C4649C552743E518AC82A61B7ADA"
+                            },
+                            {
+                                "FileName":  "robdoenet_multitoken_ecosystem.jsonl",
+                                "FileSize":  1422,
+                                "Sha512":  "36EC297C75126B3AD5EBCFE83D998B99DA3040AEC4F047BEC49B4568B5D8B9C7D6270A66708583D70B78DF65788AAB7BA3D8A2BD3A4FB9D41376CACC6E9F8C82"
+                            },
+                            {
+                                "FileName":  "robdoenet_oceanic_flow.jsonl",
+                                "FileSize":  306,
+                                "Sha512":  "12C13460571969B199E371EB0B59D4FBEC46197E3AC04F44D4F22828F652D8C78A667A23D7A836AFA5F1E0AD77AA190374A4AF8FA23A9FE60C21FB42452A04B5"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_daemon.jsonl",
+                                "FileSize":  567,
+                                "Sha512":  "C5FEF6BFFEEAC6D8B773F637711CAC439E2167FEE89E64AA17F7963917449AF2531D8EEA857C59C399129A02D12E191EF99AEFE90B03F288FE74E29BF834B8E1"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_reserves.jsonl",
+                                "FileSize":  869,
+                                "Sha512":  "23A401E9EB951BB207DB76F9AD76A7EF53E64D3CC487678096A8D8B9DB3FD7E03392F93F18CCEC8D70912DE91810F11587247596B64D702504A36167B3D6FAC8"
+                            },
+                            {
+                                "FileName":  "robdoenet_sovereign_transition.jsonl",
+                                "FileSize":  274,
+                                "Sha512":  "53850A92555F1554981FD8176F6E6F3AD48C6F850948F6C6ACDEF8EB02AFB3AD6C764420D1A787C9D3B00D9D7D6030D14A3BF3E6AE6164CC3C103BC7A3CE8D61"
+                            },
+                            {
+                                "FileName":  "robdoenet_stellar_alignment.jsonl",
+                                "FileSize":  1614,
+                                "Sha512":  "E6DB8A6C6F5C9E6DF43A7677735637493E88EB9E3D81B796FD165A946666D9C2387C0C02C5FF93E5DCEA57E14607230BF5F7A84AADB9623C4E6F4F1D223550BE"
+                            },
+                            {
+                                "FileName":  "robdoenet_wild_planetary_state.jsonl",
+                                "FileSize":  475,
+                                "Sha512":  "9320E36DD2B4C4388885820951BC18D633707EB497DF6CEFEA650E52B56132B213AE1BE3A0717384AE407D3491D35566562488D0597D1FEC1C2DBC898E2B0490"
+                            },
+                            {
+                                "FileName":  "robdoe_com_bridge.jsonl",
+                                "FileSize":  322,
+                                "Sha512":  "C6AD564173B8E667B85FE7425B320448ECDA12C8B3BCE0C19F872230A423F22ED4637EB5C1BF57CC46DC37B6382FBEB08F3DA62FC3CB9C170C0A70B4DC88CA04"
+                            },
+                            {
+                                "FileName":  "root_inventory_manifest.jsonl",
+                                "FileSize":  239,
+                                "Sha512":  "522C8658953729F052D450ED5BE9E7DD028E1F3F30A59167608E270B5825A8C2749D29C9A3328DE829384C1874E0F5130CC822CEF11FDB5CA452FA3865DD04D0"
+                            },
+                            {
+                                "FileName":  "root_substrate_audit.jsonl",
+                                "FileSize":  224,
+                                "Sha512":  "585D4337BF7DEF5E9B1DFAE33EF6CD80748907B26F83231AB117EAFB81F394674E39A9319ADEF2E3E2BD85360AECB1F1491C09EE327F498F55224BE48C68724C"
+                            },
+                            {
+                                "FileName":  "seven_chakra_internal_clarity_scroll.jsonl",
+                                "FileSize":  2517,
+                                "Sha512":  "E9C4D5D20CE4C3BC20F3C822C3463265F3C4251912A829B45AAA442D6F4C4CBF1019D1EC7DC8AF04F08559E36889B504B8120AEDB123B8595EEAED233340C001"
+                            },
+                            {
+                                "FileName":  "sovereign_hardened_execution.jsonl",
+                                "FileSize":  1392,
+                                "Sha512":  "28FB836ADD7592AE495FF8CA7EEDC590DE64CDEF5FDD712D89CE132FF91A5DF173F28159309CF38F3C25749D6278D2434E370E794534CE7797C5C57A1A15C504"
+                            },
+                            {
+                                "FileName":  "sovereign_master_integration.jsonl",
+                                "FileSize":  1306,
+                                "Sha512":  "BA6754EFA0504B652C6FC7A6B9900832D3CFC07351AC3A73A7BAD6253BD88208716754E8C9EE6CEA0D601E34E9F15F4CB3A4F3C4C159AA982A0E7E5F5B3E85EE"
+                            },
+                            {
+                                "FileName":  "sovereign_reel_audit.jsonl",
+                                "FileSize":  3768,
+                                "Sha512":  "91CDA50D0DBE2AD98DE8FC8524C1F570D4B60192D9A9629EF32EDE69F9ADB9A9AF85E71874C89FD01F639847E68587ADA8BD0A576C8C3DEF005530C9433BDFD3"
+                            },
+                            {
+                                "FileName":  "timing_precision_verification.jsonl",
+                                "FileSize":  219,
+                                "Sha512":  "A649D1A90887B1041129F5352E93F1721DE44DFF9826DBF45BDF245E608965ED4CD2BB971C737DE39F7FC70A401DD5A7B483F026928D7B77C3D015524523858E"
+                            },
+                            {
+                                "FileName":  "toyota_lexus_fob_telemetry.jsonl",
+                                "FileSize":  315,
+                                "Sha512":  "F6CDDF0694D1998953A47844F58A476189C7F7BBEEA9E8F86054DE1D467DCF9AEF0F9375C41472AE51461E02C9E1486CD9D8DC41622AD9B719C7FE8DD5438A77"
+                            },
+                            {
+                                "FileName":  "unified_crypto_root_alignment.jsonl",
+                                "FileSize":  787,
+                                "Sha512":  "2EB91E8D2A95C549BA370C513C991F3A9A914764E1219D39E73CBCCB76EF848CC73DC04485AABC027DA7E07DD2E907A1049E18E84ED97C39A8BD003BA664CCE6"
+                            },
+                            {
+                                "FileName":  "unified_right_coalition.jsonl",
+                                "FileSize":  208,
+                                "Sha512":  "18A26F4BB5C77C4BF9F321B383EE5A495207019FBC41230FB2332A3060F74EC1D44335983B5176D609DFE794757AC259ADEA989BA9DAA6BD2909B61D6FDA655E"
+                            },
+                            {
+                                "FileName":  "unstoppable_domains_routing.jsonl",
+                                "FileSize":  325,
+                                "Sha512":  "FCE39E2B28E9DFFB18F5A9E5FF22ED5784D38C4CBE55D7A97C3BE41E65935C58EA177D4058CCBB1AA15D57F40FB2FD3E9BAA806C23088EDD42D1B3694BFB681B"
+                            },
+                            {
+                                "FileName":  "unstoppable_domain_portfolio_ledger.jsonl",
+                                "FileSize":  9730,
+                                "Sha512":  "BC56B06409B9B22BEC23DD5F014823D547F6FDCCB68545EFA194AD022D8AA29DA1C7BD1FDEFF74C1A12106E51329AFD57E1B2C9FBC79EED4619CF5341BB8C606"
+                            },
+                            {
+                                "FileName":  "vault_audit_attestation.jsonl",
+                                "FileSize":  597,
+                                "Sha512":  "6421A07BFBAE0A90A806DE89F751C92DBFCC392B29860D5FC5AB28474D66EB80B310E177A798F3354C3200A5DC2D52274723FA81444F3D8E6AA908F6434C6547"
+                            },
+                            {
+                                "FileName":  "voice_activated_listener.jsonl",
+                                "FileSize":  261,
+                                "Sha512":  "D55C62CE866ECC7AF6ADF209299D8768E8F40333FB9549B1859DE3726BC8BEBDEA5BBAB396904F1B1FC333789E81BA1B8257A2630CDDEB6F26AC5D0B46F71687"
+                            }
+                        ],
+    "master_merkle_root":  "3D185B9D328B6CA10F111E3993A9036A894EA8FFC0C9B2DF176EAF08750E6DD19F82D20E5D5CCA391F3E60A4D07BA71461A4756E1F6315F169144AED096A3ECA",
+    "audit_salt":  "83D95954FAD8A5FBC9C76C50EA56E102",
+    "compilation_state":  "All-Inclusive Master Merkle DAG Root Compiled // Forward Only"
+}
