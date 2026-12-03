@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-12-03T18:22:24.128024+11:00",
+  "price_source": "coingecko_live",
+  "prev_history_sha256": "b717a1394343e25e4f9bf74804913474a5ef42160d95ec25af65c40e78a43e6c",
+  "sub_portfolios_summary": {
+    "total_usd": 54960720916.12,
+    "est_24h_change_usd": 636885816.17,
+    "est_24h_change_pct": 1.1588,
+    "items": [
+      {
+        "name": "My Main Portfolio",
+        "usd": 35337225938.34,
+        "change_24h_pct": 1.1
+      },
+      {
+        "name": "Portfolio 2",
+        "usd": 4316311760.39,
+        "change_24h_pct": 1.77
+      },
+      {
+        "name": "Portfolio 3",
+        "usd": 517609928.79,
+        "change_24h_pct": 2.07
+      },
+      {
+        "name": "Portfolio 4",
+        "usd": 14137257474.18,
+        "change_24h_pct": 1.08
+      },
+      {
+        "name": "robdoe.com infur...",
+        "usd": 0.0,
+        "change_24h_pct": 0.0
+      },
+      {
+        "name": "Robdoe.Operator",
+        "usd": 0.0,
+        "change_24h_pct": 0.0
+      },
+      {
+        "name": "Portfolio 7",
+        "usd": 9716046.56,
+        "change_24h_pct": 0.92
+      },
+      {
+        "name": "Portfolio 8",
+        "usd": 341195521.62,
+        "change_24h_pct": 0.84
+      },
+      {
+        "name": "Portfolio 9",
+        "usd": 301404246.24,
+        "change_24h_pct": 1.8
+      }
+    ]
+  },
+  "token_positions_summary": {
+    "total_usd": 51013952511.89,
+    "shannon_entropy_bits": 0.584862,
+    "normalized_entropy": 0.251886,
+    "positions": [
+      {
+        "symbol": "BTC",
+        "amount": 814540.0,
+        "price_usd": 56325.0,
+        "change_24h_pct": -5.768974271612764,
+        "value_usd": 45878965500.0,
+        "price_source": "live",
+        "weight_pct": 89.9341518171973
+      },
+      {
+        "symbol": "BNB",
+        "amount": 6850000.0,
+        "price_usd": 538.38,
+        "change_24h_pct": -4.759106879895756,
+        "value_usd": 3687903000.0,
+        "price_source": "live",
+        "weight_pct": 7.229204596801499
+      },
+      {
+        "symbol": "ETH",
+        "amount": 555286.0,
+        "price_usd": 1581.16,
+        "change_24h_pct": -5.002334517782027,
+        "value_usd": 877996011.76,
+        "price_source": "live",
+        "weight_pct": 1.7210899538813182
+      },
+      {
+        "symbol": "SOL",
+        "amount": 8550000.0,
+        "price_usd": 66.56,
+        "change_24h_pct": -7.993020805323998,
+        "value_usd": 569088000.0,
+        "price_source": "live",
+        "weight_pct": 1.1155536318565242
+      },
+      {
+        "symbol": "TRX",
+        "amount": 0.0,
+        "price_usd": 0.288973,
+        "change_24h_pct": -0.48543938477238135,
+        "value_usd": 0.0,
+        "price_source": "live",
+        "weight_pct": 0.0
+      },
+      {
+        "symbol": "XYO",
+        "amount": 60.71394,
+        "price_usd": 0.00221282,
+        "change_24h_pct": -4.222567126406231,
+        "value_usd": 0.1343490207108,
+        "price_source": "live",
+        "weight_pct": 2.633574034073822e-10
+      }
+    ]
+  },
+  "limit_order_check": {
+    "pair": "XYO -> mUSD",
+    "to_address_short": "0xacaA9...35DA",
+    "target_musd_per_xyo": 0.00233946,
+    "ui_approx_usd": 0.002341,
+    "ui_vs_market_pct": 0.57,
+    "current_xyo_spot_usd": 0.00221282,
+    "implied_vs_spot_pct": 5.723
+  }
+}

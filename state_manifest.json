@@ -7,5 +7,15 @@
   "ActiveChannels": 24,
   "TimestampUtc": "2026-12-02T09:11:01Z",
   "StateHashHex": "ae609bf40153a37356bf069490a76b36260c3f091d837b2876ba9d655ed593e7",
-  "StateHashBase64": "rmCb9AFTo3NWvwaUkKdrNiYMPwkdg3sodrqdZV7Vk+c="
+  "StateHashBase64": "rmCb9AFTo3NWvwaUkKdrNiYMPwkdg3sodrqdZV7Vk+c=",
+  "updated_at": "2026-12-03T18:22:42.970209+11:00",
+  "workspace": "/data/data/com.termux/files/home/Tron-grid",
+  "concat_stack_sha256": "7aab3794e8a7702da4aadc59fb76b078ab2d87d7caa713d31d33984534f29904",
+  "merkle_root_sha256": "2684cbdb4f6e6e7bdbe22b1bdab2acc86a74493856dcbf7d28329ad6190a86d9",
+  "latest_witness_sha256": "5886c88fda8a793fd418fa5d8044debb9ee6e601f3c5003612ab164d902b68cb",
+  "artifacts": {
+    "licence-stack.erc.json": "8f8add52f0b6bd291b1afa16f91975418b039053218c2f139efeca98705a50ea",
+    "evm_tx_ledger.jsonl": "305f60e97cc4c4783aa37421c7bc0c2241f53e3f5d0c4a24415a5c81c44eead3",
+    "rpc_sink.log": "cda2e928037f1511cf6dba719a5af361b1d061906b8e879041a0a5430b488563"
+  }
 }
