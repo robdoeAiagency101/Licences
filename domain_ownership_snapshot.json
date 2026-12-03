@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-03T18:27:24.605722+11:00",
+  "timestamp": "2026-12-03T18:44:59.329989+11:00",
   "owner_entity": "Robdoe Pty Tld",
   "portfolio_id": "robdoe.com+1.com",
   "operator_wallet": "0xC21dfD4f3D9726686E25e92048f6963dc9711863",
-  "prev_history_sha256": "187421883af815ce3b9d59215355c822d9fceba25aa1ec7ac8bf11dfec1f8fb1",
+  "prev_history_sha256": "1ffe72c53a25923ae3588be18ca0e43a76fef9ed5c11cfa59be67b466e6fbe6a",
   "total_tracked_domains": 16,
   "resolved_count": 16,
   "domains": [

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-03T18:28:02.030535+11:00",
+  "timestamp": "2026-12-03T18:46:05.404555+11:00",
   "entity": "Robdoe Pty Tld",
   "portfolio_id": "robdoe.com+1.com",
   "external_resonance": 0.93,
-  "internal_resistance": 0.2191,
-  "net_resonance": 0.7109,
+  "internal_resistance": 0.1815,
+  "net_resonance": 0.7485,
   "q_factor": 1.0,
   "regime": "external_resonance_dominant",
   "components": {
@@ -14,10 +14,10 @@
       "external_feed_coupling": 0.65
     },
     "internal": {
-      "entropy_drag": 0.3471,
-      "cycle_resistance": 0.2294,
+      "entropy_drag": 0.3475,
+      "cycle_resistance": 0.1215,
       "quorum_friction": 0.0,
-      "ledger_entries": 336
+      "ledger_entries": 366
     }
   }
 }

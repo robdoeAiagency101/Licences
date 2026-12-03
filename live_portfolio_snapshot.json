@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-03T18:27:36.703444+11:00",
+  "timestamp": "2026-12-03T18:45:21.399913+11:00",
   "price_source": "coingecko_live",
-  "prev_history_sha256": "b54cb4f4494973b552a7dab3be733e8b1329e44c58d02ab7b2f158a1a833f60c",
+  "prev_history_sha256": "27949ec80f08e0c779e1f7d0009cabaa8f36ce7c383e1a4060896c710c23ff72",
   "sub_portfolios_summary": {
     "total_usd": 54960720916.12,
     "est_24h_change_usd": 636885816.17,
@@ -55,51 +55,51 @@
     ]
   },
   "token_positions_summary": {
-    "total_usd": 50813498182.18,
-    "shannon_entropy_bits": 0.585297,
-    "normalized_entropy": 0.252074,
+    "total_usd": 50879090918.93,
+    "shannon_entropy_bits": 0.584665,
+    "normalized_entropy": 0.251802,
     "positions": [
       {
         "symbol": "BTC",
         "amount": 814540.0,
-        "price_usd": 56098.0,
-        "change_24h_pct": -6.146198775387198,
-        "value_usd": 45694064920.0,
+        "price_usd": 56181.0,
+        "change_24h_pct": -6.257227707605803,
+        "value_usd": 45761671740.0,
         "price_source": "live",
-        "weight_pct": 89.92505250510196
+        "weight_pct": 89.94199957879178
       },
       {
         "symbol": "BNB",
         "amount": 6850000.0,
-        "price_usd": 536.61,
-        "change_24h_pct": -5.143272071210051,
-        "value_usd": 3675778500.0,
+        "price_usd": 536.15,
+        "change_24h_pct": -5.500653940519208,
+        "value_usd": 3672627500.0,
         "price_source": "live",
-        "weight_pct": 7.233862323002646
+        "weight_pct": 7.218343397392219
       },
       {
         "symbol": "ETH",
         "amount": 555286.0,
-        "price_usd": 1577.14,
-        "change_24h_pct": -5.242595693081904,
-        "value_usd": 875763762.0400001,
+        "price_usd": 1575.8,
+        "change_24h_pct": -5.5893159407071265,
+        "value_usd": 875019678.8,
         "price_source": "live",
-        "weight_pct": 1.7234864620031407
+        "weight_pct": 1.7198021092676128
       },
       {
         "symbol": "SOL",
         "amount": 8550000.0,
-        "price_usd": 66.42,
-        "change_24h_pct": -8.216475842670077,
-        "value_usd": 567891000.0,
+        "price_usd": 66.64,
+        "change_24h_pct": -8.168699771899547,
+        "value_usd": 569772000.0,
         "price_source": "live",
-        "weight_pct": 1.117598709626354
+        "weight_pct": 1.119854914286559
       },
       {
         "symbol": "TRX",
         "amount": 0.0,
-        "price_usd": 0.288793,
-        "change_24h_pct": -0.5744396532910171,
+        "price_usd": 0.288438,
+        "change_24h_pct": -0.7019198236890869,
         "value_usd": 0.0,
         "price_source": "live",
         "weight_pct": 0.0
@@ -107,11 +107,11 @@
       {
         "symbol": "XYO",
         "amount": 60.71394,
-        "price_usd": 0.00222542,
-        "change_24h_pct": -3.7622837706709413,
-        "value_usd": 0.1351140163548,
+        "price_usd": 0.00219417,
+        "change_24h_pct": -5.426241647661931,
+        "value_usd": 0.13321670572980002,
         "price_source": "live",
-        "weight_pct": 2.659018197692138e-10
+        "weight_pct": 2.618299645763269e-10
       }
     ]
   },
@@ -121,7 +121,7 @@
     "target_musd_per_xyo": 0.00233946,
     "ui_approx_usd": 0.002341,
     "ui_vs_market_pct": 0.57,
-    "current_xyo_spot_usd": 0.00222542,
-    "implied_vs_spot_pct": 5.1244
+    "current_xyo_spot_usd": 0.00219417,
+    "implied_vs_spot_pct": 6.6216
   }
 }

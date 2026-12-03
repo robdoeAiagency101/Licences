@@ -46,3 +46,9 @@
 {"timestamp":"2026-12-03T18:22:44.493752+11:00","aligned":"7/7","mean_alignment":0.9447,"balance_index":0.8957,"state_sha256":"5b04de6f234f46fd3a037113cfdc9d7a5315e48fca6ce5a7b5dfd427c0f614fe"}
 {"timestamp":"2026-12-03T18:25:21.982547+11:00","aligned":"7/7","mean_alignment":0.9471,"balance_index":0.9013,"state_sha256":"4964fd47818add734635cea455f7087e7b6ef1a464d1db53f676181cca7f3949"}
 {"timestamp":"2026-12-03T18:28:02.216744+11:00","aligned":"7/7","mean_alignment":0.9548,"balance_index":0.919,"state_sha256":"569cf1c54fc4ab60920e3b676c7217b64768aedb04e6c49ee5b95f8f2d025789"}
+{"timestamp":"2026-12-03T18:30:56.087201+11:00","aligned":"7/7","mean_alignment":0.9674,"balance_index":0.9465,"state_sha256":"e461526ba187368973a5642ef1bc5659638b877c91138316fc38baedbe6ac9ee"}
+{"timestamp":"2026-12-03T18:33:47.597625+11:00","aligned":"7/7","mean_alignment":0.9836,"balance_index":0.9696,"state_sha256":"35934276cd1bbd8d396fd91d1605577747cfeb89e77f19e08ab67320dd434a38"}
+{"timestamp":"2026-12-03T18:36:50.564137+11:00","aligned":"7/7","mean_alignment":0.9771,"balance_index":0.9636,"state_sha256":"008e0a78ae538dba04b495aae9054de35c121b7388af16a3fd5d13b0de760f8a"}
+{"timestamp":"2026-12-03T18:39:52.544548+11:00","aligned":"7/7","mean_alignment":0.9676,"balance_index":0.9469,"state_sha256":"ae6fbffcc6f8cb653a13f88afd87779dc49738aecdae87f4864fb15a6b6ad441"}
+{"timestamp":"2026-12-03T18:42:56.621075+11:00","aligned":"7/7","mean_alignment":0.9658,"balance_index":0.9432,"state_sha256":"76bb986d549e1f35fa1803983d6afdaf2eb0c4f09b0bde99f9e253bd434192cf"}
+{"timestamp":"2026-12-03T18:46:05.572501+11:00","aligned":"7/7","mean_alignment":0.9702,"balance_index":0.952,"state_sha256":"1770976b81c1b08916ea5f133d954590661dd61d20cda78bb7110abb0f7e5d37"}
