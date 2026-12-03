@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-03T18:22:44.493752+11:00",
+  "timestamp": "2026-12-03T18:28:02.216744+11:00",
   "entity": "Robdoe Pty Tld",
   "portfolio_id": "robdoe.com+1.com",
   "chakras_total": 7,
   "chakras_aligned": 7,
-  "mean_alignment": 0.9447,
-  "balance_index": 0.8957,
+  "mean_alignment": 0.9548,
+  "balance_index": 0.919,
   "all_seven_aligned": true,
   "chakras": [
     {
@@ -23,7 +23,7 @@
       "color_name": "Orange",
       "hex": "#FF7A00",
       "hz_band": "417 Hz",
-      "alignment": 0.7,
+      "alignment": 0.7706,
       "aligned": true
     },
     {

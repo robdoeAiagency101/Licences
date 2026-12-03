@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-03T18:22:44.709196+11:00",
+  "timestamp": "2026-12-03T18:28:02.421167+11:00",
   "protocol": "PBFT-Lite-3f+1",
   "entity": "Robdoe Pty Tld",
   "portfolio_id": "robdoe.com+1.com",
-  "round": 50,
+  "round": 52,
   "n_validators": 8,
   "max_byzantine_faults_f": 2,
   "quorum_required": 5,
   "approvals": 8,
   "quorum_reached": true,
-  "bft_state_root_sha256": "6855c4d79805eb2af33f6bb70732072937104c896e81086989863fa2e3e13380",
-  "prev_bft_sha256": "bd41b965283078ca69d00c443e0c1de94d5b17f11a61de3189b67076428fe3a5",
+  "bft_state_root_sha256": "a89eccd7420ba63c72065a479d1011a229b883abc454d8d1c9333f27d11f214b",
+  "prev_bft_sha256": "c903ea9342ad0338496f36b70ee2a7bde3a11f183b7b1855aec114eea78a7fe7",
   "artifacts": {
-    "ledger_sha256": "305f60e97cc4c4783aa37421c7bc0c2241f53e3f5d0c4a24415a5c81c44eead3",
-    "manifest_sha256": "078ca8648ee7a22d9538bf32adc8798fb693804af29d8705ee822a5255bb837d",
-    "domains_sha256": "b552269ce1c3cf6bbcb576a7ed43d0aef062cf4d923f88df30bae559e53a0485",
-    "portfolio_sha256": "da9d3eb0d658022b74a7533775152bbcd594b21c86c6aef8cd9184202e6eb63d",
-    "kaggle_games_sha256": "97605dcb29c0c38e579becaad75ca01fa68d2f56d91890e2d2e2ae4602f8b841",
-    "robdoe_scraper_sha256": "faaf35dc1db2f9bc86c4c79999e837b1c3b6860773df9ac3da9be6c45bbc9b4c",
-    "seven_chakras_sha256": "5b04de6f234f46fd3a037113cfdc9d7a5315e48fca6ce5a7b5dfd427c0f614fe",
-    "resonance_resistance_sha256": "281841b21ddf391a5e5ef74b7039d3bd52db1ff720e24cf3847339c3dd427b84"
+    "ledger_sha256": "8fa2b14ff3605be31fe8bcc7cbf486cdf39c2837f8f95e2b4ca7988b3a6dbafc",
+    "manifest_sha256": "4055d63980454482361d2dde1b3d8849d8b6222cab2fa17e27eccef44feb4060",
+    "domains_sha256": "4df087819b6bc39521ad8b2817277013acb286a06e80c4b3027b00e41c75e4b6",
+    "portfolio_sha256": "2c223d374140f4d3ecdd5b298ab61950e0ce54c834cc5b17f3bfe29ca12f25cd",
+    "kaggle_games_sha256": "8cb755adc70fd676dc3df4e48c13fa30ada231e5c8e5bbd197a964a7db4478cd",
+    "robdoe_scraper_sha256": "ecfe7ae2a917580b6f9a1b3f952f928e2ef38b919953f3692176e22e0e260393",
+    "seven_chakras_sha256": "569cf1c54fc4ab60920e3b676c7217b64768aedb04e6c49ee5b95f8f2d025789",
+    "resonance_resistance_sha256": "baad67e9f120b86185c288bb942b319832573c2a0a41a57df020dd8e9bf7feb0"
   },
   "votes": [
     {
       "id": "V1_LEDGER_CRYPTO",
       "vote": "APPROVE",
-      "entries": 326,
+      "entries": 336,
       "malformed": 0,
       "broken_links": 0,
-      "head_sha256": "23d3ff4790fb7e32db303aaab80a780c1f16392ee23f27fea1dc7a33a2105fd7",
+      "head_sha256": "80959f942970f33e27cbe1d8266e05ebc0457fbbb9c92ebe11d9f9f66990cfd8",
       "sidecars_ok": true
     },
     {
       "id": "V2_IPFS_DAG",
       "vote": "APPROVE",
-      "manifest_cid_v0": "QmTma7HKk3itRzgEjxogqtyXiwqYe8hB88UnP728Zynj2f",
-      "ledger_cid_v0": "QmXp4q21zwHa5eNYusWLDgg8FLxS82Sfz8uGdVSsZ3LZWe",
+      "manifest_cid_v0": "QmQhG3TMNGckRDNzW4EUc57cdSCNjaAdcRafyA211xjgfS",
+      "ledger_cid_v0": "Qmeou4Csvu4aPX4BxaKdjQaD5c4Yh3fueWNNEktTAwjXYC",
       "pinned_verified": true
     },
     {
@@ -48,8 +48,8 @@
       "id": "V4_PORTFOLIO_ENTROPY",
       "vote": "APPROVE",
       "sub_total_usd": 54960720916.12,
-      "token_total_usd": 51013952511.89,
-      "normalized_entropy": 0.251886
+      "token_total_usd": 50813498182.18,
+      "normalized_entropy": 0.252074
     },
     {
       "id": "V5_KAGGLE_GAMES",
@@ -62,7 +62,7 @@
       "id": "V6_CIRCADIAN_BIOELECTRIC",
       "vote": "APPROVE",
       "cycle_mode": "light_pulse",
-      "coherence_index": 0.7,
+      "coherence_index": 0.7706,
       "reachable": "4/4",
       "sha256_verified": true
     },
@@ -70,16 +70,16 @@
       "id": "V7_SEVEN_CHAKRAS",
       "vote": "APPROVE",
       "aligned": "7/7",
-      "mean_alignment": 0.9447,
-      "balance_index": 0.8957,
+      "mean_alignment": 0.9548,
+      "balance_index": 0.919,
       "sha256_verified": true
     },
     {
       "id": "V8_RESONANCE_RESISTANCE",
       "vote": "APPROVE",
       "external_resonance": 0.93,
-      "internal_resistance": 0.2439,
-      "net_resonance": 0.6861,
+      "internal_resistance": 0.2191,
+      "net_resonance": 0.7109,
       "q_factor": 1.0,
       "regime": "external_resonance_dominant",
       "sha256_verified": true
